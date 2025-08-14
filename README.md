@@ -12,7 +12,7 @@
 
 > _**SD Maid 2/SE is actively being worked on and not feature complete. Feature requests are welcome!**_
 
-[SD Maid SE](https://github.com/d4rken-org/cleanerx) (AKA SD Maid 2) is a file management tool for Android that
+[Cleanerx](https://github.com/d4rken-org/cleanerx) (AKA SD Maid 2) is a file management tool for Android that
 specialises in maintenance. Its core purpose is freeing up space and removing unwanted data.
 
 Features include:
@@ -26,10 +26,10 @@ Features include:
 * Find duplicate data (Deduplicator)
 * Root and Shizuku support
 
-[SD Maid SE](https://github.com/d4rken-org/cleanerx) is the successor
+[Cleanerx](https://github.com/d4rken-org/cleanerx) is the successor
 to [SD Maid](https://play.google.com/store/apps/details?id=eu.thedarken.sdm). A complete rewrite, optimized for newer
 Android versions, with a focus on [SD Maid's](https://play.google.com/store/apps/details?id=eu.thedarken.sdm) most
-popular features. More details about SD Maid vs SD Maid SE can be found in
+popular features. More details about SD Maid vs Cleanerx can be found in
 the [FAQ](https://github.com/d4rken-org/cleanerx/wiki/FAQ).
 
 ## Download
@@ -50,7 +50,7 @@ SD Maid has no ads and doesn't sell your data.
 Development is financed by individual user contributions, i.e. you buying the upgrade on Google Play or becoming a
 sponsor ❤️.
 
-* Upgrade to **SD Maid SE Pro** on [Google Play](https://play.google.com/store/apps/details?id=com.cleanerx.app)
+* Upgrade to **Cleanerx Pro** on [Google Play](https://play.google.com/store/apps/details?id=com.cleanerx.app)
 * [Become a sponsor](https://github.com/sponsors/d4rken) on GitHub
 
 ## Get help
@@ -65,11 +65,11 @@ sponsor ❤️.
 
 ## License
 
-SD Maid SE's code is available under a GPL v3 license, this excludes:
+Cleanerx's code is available under a GPL v3 license, this excludes:
 
-* SD Maid SE icons, logos, mascots, marketing materials and assets.
-* SD Maid SE animations and videos.
-* SD Maid SE documentation.
+* Cleanerx icons, logos, mascots, marketing materials and assets.
+* Cleanerx animations and videos.
+* Cleanerx documentation.
 * Google Play screenshots.
 * Google Play texts & descriptions.
 * Translations.

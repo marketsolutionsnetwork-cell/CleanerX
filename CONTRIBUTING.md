@@ -10,7 +10,7 @@ If you are unsure about something, come [chat on Discord](https://discord.gg/8Fj
 Do you speak multiple languages?
 Making SD Maid accessible to more people is absolutely awesome!
 
-Consider joining SD Maid SE's translation project on Crowdin:
+Consider joining Cleanerx's translation project on Crowdin:
 https://crowdin.com/project/cleanerx
 
 If your target language is not yet available, create an issue ticket about adding support.

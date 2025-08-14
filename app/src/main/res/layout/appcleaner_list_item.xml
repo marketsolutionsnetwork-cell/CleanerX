@@ -31,7 +31,7 @@
         app:layout_constraintEnd_toStartOf="@id/details_action"
         app:layout_constraintStart_toEndOf="@id/icon"
         app:layout_constraintTop_toTopOf="parent"
-        tools:text="SD Maid SE" />
+        tools:text="Cleanerx" />
 
     <com.google.android.material.textview.MaterialTextView
         android:id="@+id/secondary"

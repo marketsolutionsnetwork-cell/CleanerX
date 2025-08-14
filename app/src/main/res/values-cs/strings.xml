@@ -33,12 +33,12 @@
     <string name="tasks_result_notification_channel_label">Výsledky úlohy</string>
     <string name="tasks_result_subtext">Výsledek úlohy</string>
     <string name="onboarding_welcome_title">Vítejte</string>
-    <string name="onboarding_welcome_body1">SD Maid SE spravuje soubory, aplikace a úložiště.</string>
+    <string name="onboarding_welcome_body1">Cleanerx spravuje soubory, aplikace a úložiště.</string>
     <string name="onboarding_welcome_body2">Získejte místo v úložišti úklidem po ostatních aplikacích. Smažte nepotřebné soubory a odstraňte zbytky dat.</string>
     <string name="onboarding_welcome_body_beta">Toto je Beta (testovací) verze. Postupujte se smyslem pro humor a záložním plánem. Nahlaste problémy, se kterými se setkáte.</string>
     <string name="onboarding_welcome_continue_action">Pokračovat</string>
-    <string name="onboarding_versus_title">SD Maid / SD Maid SE</string>
-    <string name="onboarding_versus_body1">Aplikace SD Maid SE (SD Maid 2) je nástupcem SD Maid (SD Maid 1). Nová aplikace optimalizovaná pro moderní systém Android.</string>
+    <string name="onboarding_versus_title">SD Maid / Cleanerx</string>
+    <string name="onboarding_versus_body1">Aplikace Cleanerx (SD Maid 2) je nástupcem SD Maid (SD Maid 1). Nová aplikace optimalizovaná pro moderní systém Android.</string>
     <string name="onboarding_versus_body2">Architektura jejího předchůdce je více než 7 let stará a není navržena pro výzvy novějších verzí systému Android. Aby bylo možné pokračovat ve vývoji, bylo nutné provést kompletní redesign.</string>
     <string name="onboarding_versus_body3">Zvažte přechod na SD Maid SE, abyste dosáhli lepších výsledků.</string>
     <string name="onboarding_versus_body4">\"Profesionální status\" SD Maid 1 bohužel nelze přenést na SD Maid 2/SE. Po 12 letech bezplatných aktualizací je pro udržení vývoje nutný nový nákup (podpořit vývojáře).</string>

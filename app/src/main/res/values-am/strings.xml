@@ -29,13 +29,13 @@
     <string name="tasks_result_notification_channel_label">የተግባር ውጤቶች</string>
     <string name="tasks_result_subtext">የተግባር ውጤት</string>
     <string name="onboarding_welcome_title">እንኳን ደህና መጡ</string>
-    <string name="onboarding_welcome_body1">SD Maid SE ፋይሎችን፣ መተግበሪያዎችንና ማከማቻን ያስተዳድራል።</string>
+    <string name="onboarding_welcome_body1">Cleanerx ፋይሎችን፣ መተግበሪያዎችንና ማከማቻን ያስተዳድራል።</string>
     <string name="onboarding_welcome_body2">ከሌሎች መተግበሪያዎች በኋላ በማጽዳት የማከማቻ ቦታ ያገኙ። የሚወገዱ ፋይሎችን ሰርዝና የቀሩ ውሂቦችን ያስወግዱ።</string>
     <string name="onboarding_welcome_body_beta">ይህ የቤታ (ሙከራ) ግንባታ ነው። ከመዝናኛ ስሜትና ከመጠባበቂያ እቅድ ጋር ይቀጥሉ። የሚያገኟቸውን ችግሮች እባክዎ ያሳውቁ።</string>
     <string name="onboarding_welcome_continue_action">ቀጥል</string>
-    <string name="onboarding_versus_body1">SD Maid SE (ወይም SD Maid 2) የSD Maid (ወይም SD Maid 1) ተተኪ ነው። አዲስ መተግበሪያ፣ ለዘመናዊ አንድሮይድ የተሻሻለ።</string>
+    <string name="onboarding_versus_body1">Cleanerx (ወይም SD Maid 2) የSD Maid (ወይም SD Maid 1) ተተኪ ነው። አዲስ መተግበሪያ፣ ለዘመናዊ አንድሮይድ የተሻሻለ።</string>
     <string name="onboarding_versus_body2">የቀደምተኛው አርክቴክቸር ከ7 አመት በላይ እድሜ ያለው ሲሆን ለአዲሶቹ አንድሮይድ ስሪቶች ፈተናዎች የተነደፈ አይደለም። ልማትን ለመቀጠል ሙሉ በሙሉ እንደገና መንደፍ አስፈላጊ ነበር።</string>
-    <string name="onboarding_versus_body3">ለተሻሻሉ ውጤቶች ወደ SD Maid SE መቀየርን ያስቡበት።</string>
+    <string name="onboarding_versus_body3">ለተሻሻሉ ውጤቶች ወደ Cleanerx መቀየርን ያስቡበት።</string>
     <string name="onboarding_versus_body4">የSD Maid 1 \"ፕሮ ደረጃ\" ስለሚያስተላልፍ ወደ SD Maid 2/SE ሊተላለፍ አይችልም። ከ12 አመታት ነፃ ማሻሻያዎች በኋላ፣ ልማትን ለመቀጠል (ገንቢውን ለመመገብ) አዲስ ግዢ ያስፈልጋል።</string>
     <string name="onboarding_versus_continue_action">ቀጥል</string>
     <string name="onboarding_privacy_title">ግላዊነት</string>

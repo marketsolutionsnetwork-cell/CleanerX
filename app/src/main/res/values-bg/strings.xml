@@ -29,13 +29,13 @@
     <string name="tasks_result_notification_channel_label">Резултати от задачи</string>
     <string name="tasks_result_subtext">Резултат от задача</string>
     <string name="onboarding_welcome_title">Добре дошли</string>
-    <string name="onboarding_welcome_body1">SD Maid SE управлява файлове, приложения и хранилище.</string>
+    <string name="onboarding_welcome_body1">Cleanerx управлява файлове, приложения и хранилище.</string>
     <string name="onboarding_welcome_body2">Спечелете място за съхранение чрез почистване след други приложения. Изтрийте разходни файлове и премахнете останали данни.</string>
     <string name="onboarding_welcome_body_beta">Това е бета (тестова) версия. Продължете с чувство за хумор и план за резервно копие. Моля, докладвайте проблемите, които срещнете.</string>
     <string name="onboarding_welcome_continue_action">Продължи</string>
-    <string name="onboarding_versus_body1">SD Maid SE (известен като SD Maid 2) е наследникът на SD Maid (известен като SD Maid 1). Ново приложение, оптимизирано за съвременен Android.</string>
+    <string name="onboarding_versus_body1">Cleanerx (известен като SD Maid 2) е наследникът на SD Maid (известен като SD Maid 1). Ново приложение, оптимизирано за съвременен Android.</string>
     <string name="onboarding_versus_body2">Архитектурата на предшественика му е на над 7 години и не е проектирана за предизвикателствата на по-новите Android версии. Необходимо беше пълно преработване, за да продължи развитието.</string>
-    <string name="onboarding_versus_body3">Помислете за преминаване към SD Maid SE за подобрени резултати.</string>
+    <string name="onboarding_versus_body3">Помислете за преминаване към Cleanerx за подобрени резултати.</string>
     <string name="onboarding_versus_body4">За съжаление \"про статусът\" на SD Maid 1 не може да бъде прехвърлен към SD Maid 2/SE. След 12 години безплатни актуализации е необходима нова покупка за поддържане на развитието (да се храни разработчикът).</string>
     <string name="onboarding_versus_continue_action">Продължи</string>
     <string name="onboarding_privacy_title">Поверителност</string>

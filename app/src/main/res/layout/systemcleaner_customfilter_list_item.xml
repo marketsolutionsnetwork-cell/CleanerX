@@ -29,7 +29,7 @@
         app:layout_constraintStart_toEndOf="@id/icon"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_chainStyle="packed"
-        tools:text="SD Maid SE" />
+        tools:text="Cleanerx" />
 
     <com.google.android.material.textview.MaterialTextView
         android:id="@+id/secondary"

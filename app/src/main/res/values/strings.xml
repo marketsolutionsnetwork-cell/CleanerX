@@ -31,15 +31,15 @@
     <string name="tasks_result_subtext">Task result</string>
 
     <string name="onboarding_welcome_title">Welcome</string>
-    <string name="onboarding_welcome_body1">SD Maid SE manages files, apps and storage.</string>
+    <string name="onboarding_welcome_body1">Cleanerx manages files, apps and storage.</string>
     <string name="onboarding_welcome_body2">Gain storage space by cleaning up behind other apps. Delete expendable files and remove leftover data.</string>
     <string name="onboarding_welcome_body_beta">This is a beta (testing) build. Proceed with a sense of humor and a backup plan. Please report issues you encounter.</string>
     <string name="onboarding_welcome_continue_action">Continue</string>
 
-    <string name="onboarding_versus_title">SD Maid / SD Maid SE</string>
-    <string name="onboarding_versus_body1">SD Maid SE (aka. SD Maid 2) is the successor to SD Maid (aka. SD Maid 1). A new app, optimized for modern Android.</string>
+    <string name="onboarding_versus_title">SD Maid / Cleanerx</string>
+    <string name="onboarding_versus_body1">Cleanerx (aka. SD Maid 2) is the successor to SD Maid (aka. SD Maid 1). A new app, optimized for modern Android.</string>
     <string name="onboarding_versus_body2">It\'s predecessor\'s architecture is over 7 years old and not designed for the challenges of newer Android versions. A complete redesign was necessary to continue development.</string>
-    <string name="onboarding_versus_body3">Consider switching to SD Maid SE for improved results.</string>
+    <string name="onboarding_versus_body3">Consider switching to Cleanerx for improved results.</string>
     <string name="onboarding_versus_body4">SD Maid 1\'s \"pro status\" is unfortunately not transferable to SD Maid 2/SE. After 12 years of free updates, a new purchase is required to sustain development (feed the developer).</string>
     <string name="onboarding_versus_continue_action">Continue</string>
 
@@ -629,7 +629,7 @@
     <string name="exclusion_manager_title">Exclusion manager</string>
     <string name="exclusion_manager_desc">Manage file and app exclusions.</string>
     <string name="exclusion_explanation_body1">Exclude files and apps from SD Maid\'s operations.</string>
-    <string name="exclusion_add_new_hint">Add new exclusions by first letting SD Maid search and then using the context menu on the result you want to exclude.</string>
+    <string name="exclusion_add_new_hint">Add new exclusions by first letting Cleanerxarch and then using the context menu on the result you want to exclude.</string>
     <string name="exclusion_create_action">Create exclusion</string>
     <string name="exclusion_edit_action">Edit exclusion</string>
     <string name="exclusion_type_package">App exclusion</string>

@@ -29,14 +29,14 @@
     <string name="tasks_result_notification_channel_label">Resultats de la tasca</string>
     <string name="tasks_result_subtext">Resultat de la tasca</string>
     <string name="onboarding_welcome_title">Us donem la benvinguda</string>
-    <string name="onboarding_welcome_body1">L\'SD Maid SE gestiona fitxers, aplicacions i l\'emmagatzematge.</string>
+    <string name="onboarding_welcome_body1">L\'Cleanerx gestiona fitxers, aplicacions i l\'emmagatzematge.</string>
     <string name="onboarding_welcome_body2">Allibereu espai d\'emmagatzematge netejant darrere d\'altres aplicacions. Suprimiu els fitxers prescindibles i elimineu les dades sobrants.</string>
     <string name="onboarding_welcome_body_beta">Aquesta és una versió beta (de prova). Continueu amb sentit de l\'humor i un pla de seguretat. Informeu dels problemes que trobeu.</string>
     <string name="onboarding_welcome_continue_action">Continua</string>
-    <string name="onboarding_versus_title">SD Maid / SD Maid SE</string>
-    <string name="onboarding_versus_body1">L\'SD Maid SE (també coneguda com a SD Maid 2) és la successora de l\'SD Maid (també coneguda com a SD Maid 1). Una nova aplicació optimitzada per a l\'Android modern.</string>
+    <string name="onboarding_versus_title">SD Maid / Cleanerx</string>
+    <string name="onboarding_versus_body1">L\'Cleanerx (també coneguda com a SD Maid 2) és la successora de l\'SD Maid (també coneguda com a SD Maid 1). Una nova aplicació optimitzada per a l\'Android modern.</string>
     <string name="onboarding_versus_body2">L\'arquitectura de la seva predecessora té més de 7 anys i no està dissenyada per als reptes de les versions més noves d\'Android. Va ser necessari un redisseny complet per continuar el desenvolupament.</string>
-    <string name="onboarding_versus_body3">Penseu a canviar a l\'SD Maid SE per millorar els resultats.</string>
+    <string name="onboarding_versus_body3">Penseu a canviar a l\'Cleanerx per millorar els resultats.</string>
     <string name="onboarding_versus_body4">Malauradament, l\'estat \"Pro\" de l\'SD Maid 1 no es pot transferir a l\'SD Maid 2/SE. Després de 12 anys d\'actualitzacions gratuïtes, cal una nova compra per mantenir el desenvolupament (per alimentar al desenvolupador).</string>
     <string name="onboarding_versus_continue_action">Continua</string>
     <string name="onboarding_privacy_title">Privadesa</string>
@@ -612,7 +612,7 @@
         <item quantity="other">S\'han creat %d exclusions</item>
     </plurals>
     <string name="exclusion_show_defaults_action">Mostra els valors per defecte</string>
-    <string name="automation_accessibility_service_description">Els usuaris amb necessitats especials d\'accessibilitat poden habilitar aquest servei per permetre que l\'SD Maid automatitzi tasques que d\'altra manera requeririen una interacció manual de l\'usuari tediosa (p. ex. l\'eliminació de la memòria cau).\n\nExemple: si indiqueu a l\'SD Maid que aturi diverses aplicacions, l\'SD Maid pot utilitzar aquest servei per obrir la pantalla de configuració de cada aplicació, cerqueu el botó «Força l\'aturada» i toqueu-lo. \n\nL\'SD Maid sempre es mostrarà de manera destacada quan utilitzeu aquest servei i proporcionarà una manera fàcil perquè l\'usuari cancel·li qualsevol interacció immediatament.\n\n\nNo es realitzarà cap acció sense l\'aprovació prèvia de l\'usuari. Aquest servei es pot tornar a desactivar en qualsevol moment sense efectes adversos.</string>
+    <string name="automation_accessibility_service_description">Els usuaris amb necessitats especials d\'accessibilitat poden habilitar aquest servei per permetre que l\'SD Maid automatitzi tasques que d\'altra manera requeririen una interacció manual de l\'usuari tediosa (p. ex. l\'eliminació de la memòria cau).\n\nExemple: si indiqueu a l\'SD Maid que aturi diverses aplicacions, l\'SD Maid pot utilitzar aquest servei per obrir la pantalla de configuració de cada aplicació, cerqueu el botó «Força l\'aturada» i toqueu-lo. \n\nL\'Cleanerxmpre es mostrarà de manera destacada quan utilitzeu aquest servei i proporcionarà una manera fàcil perquè l\'usuari cancel·li qualsevol interacció immediatament.\n\n\nNo es realitzarà cap acció sense l\'aprovació prèvia de l\'usuari. Aquest servei es pot tornar a desactivar en qualsevol moment sense efectes adversos.</string>
     <string name="automation_screenoverlay_explanation">L\'SD Maid està interactuant amb el vostre dispositiu. No és possible utilitzar la pantalla al mateix temps. Espereu fins que finalitzi l\'operació o cancel·leu-la.</string>
     <string name="automation_active_title">L\'SD Maid està en execució</string>
     <string name="automation_error_no_consent_title">Error d\'automatització</string>
