@@ -1,4 +1,4 @@
--keep class eu.darken.sdmse.BuildConfig { *; }
+-keep class com.cleanerx.app.BuildConfig { *; }
 -dontobfuscate
 
 -dontwarn org.bouncycastle.jsse.BCSSLParameters

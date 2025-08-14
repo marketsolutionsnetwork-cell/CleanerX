@@ -1,3 +1,3 @@
--keepclassmembers class eu.darken.sdmse.common.root.service.RootServiceConnection {
+-keepclassmembers class com.cleanerx.app.common.root.service.RootServiceConnection {
     public static final java.lang.String DESCRIPTOR;
 }

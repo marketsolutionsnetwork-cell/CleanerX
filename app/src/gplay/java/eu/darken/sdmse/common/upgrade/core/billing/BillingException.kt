@@ -1,9 +1,9 @@
-package eu.darken.sdmse.common.upgrade.core.billing
+package com.cleanerx.app.common.upgrade.core.billing
 
-import eu.darken.sdmse.R
-import eu.darken.sdmse.common.ca.toCaString
-import eu.darken.sdmse.common.error.HasLocalizedError
-import eu.darken.sdmse.common.error.LocalizedError
+import com.cleanerx.app.R
+import com.cleanerx.app.common.ca.toCaString
+import com.cleanerx.app.common.error.HasLocalizedError
+import com.cleanerx.app.common.error.LocalizedError
 
 open class BillingException(
     override val message: String? = null,

@@ -45,7 +45,7 @@
         app:layout_constraintStart_toStartOf="@id/label"
         app:layout_constraintTop_toBottomOf="@id/label"
         app:layout_constraintVertical_chainStyle="packed"
-        tools:text="eu.darken.sdmse" />
+        tools:text="com.cleanerx.app" />
 
     <com.google.android.material.textview.MaterialTextView
         android:id="@+id/extra_info"
@@ -77,7 +77,7 @@
         tools:text="345 MB"
         tools:visibility="visible" />
 
-    <eu.darken.sdmse.appcontrol.ui.AppInfoTagView
+    <com.cleanerx.app.appcontrol.ui.AppInfoTagView
         android:id="@+id/tag_container"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

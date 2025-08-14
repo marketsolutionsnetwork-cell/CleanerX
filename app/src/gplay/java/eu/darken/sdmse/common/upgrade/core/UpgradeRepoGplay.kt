@@ -1,22 +1,22 @@
-package eu.darken.sdmse.common.upgrade.core
+package com.cleanerx.app.common.upgrade.core
 
 import android.app.Activity
-import eu.darken.sdmse.common.coroutine.AppScope
-import eu.darken.sdmse.common.coroutine.DispatcherProvider
-import eu.darken.sdmse.common.datastore.value
-import eu.darken.sdmse.common.debug.logging.Logging.Priority.ERROR
-import eu.darken.sdmse.common.debug.logging.Logging.Priority.VERBOSE
-import eu.darken.sdmse.common.debug.logging.asLog
-import eu.darken.sdmse.common.debug.logging.log
-import eu.darken.sdmse.common.debug.logging.logTag
-import eu.darken.sdmse.common.error.asErrorDialogBuilder
-import eu.darken.sdmse.common.flow.setupCommonEventHandlers
-import eu.darken.sdmse.common.upgrade.UpgradeRepo
-import eu.darken.sdmse.common.upgrade.core.billing.BillingData
-import eu.darken.sdmse.common.upgrade.core.billing.BillingManager
-import eu.darken.sdmse.common.upgrade.core.billing.PurchasedSku
-import eu.darken.sdmse.common.upgrade.core.billing.Sku
-import eu.darken.sdmse.common.upgrade.core.billing.SkuDetails
+import com.cleanerx.app.common.coroutine.AppScope
+import com.cleanerx.app.common.coroutine.DispatcherProvider
+import com.cleanerx.app.common.datastore.value
+import com.cleanerx.app.common.debug.logging.Logging.Priority.ERROR
+import com.cleanerx.app.common.debug.logging.Logging.Priority.VERBOSE
+import com.cleanerx.app.common.debug.logging.asLog
+import com.cleanerx.app.common.debug.logging.log
+import com.cleanerx.app.common.debug.logging.logTag
+import com.cleanerx.app.common.error.asErrorDialogBuilder
+import com.cleanerx.app.common.flow.setupCommonEventHandlers
+import com.cleanerx.app.common.upgrade.UpgradeRepo
+import com.cleanerx.app.common.upgrade.core.billing.BillingData
+import com.cleanerx.app.common.upgrade.core.billing.BillingManager
+import com.cleanerx.app.common.upgrade.core.billing.PurchasedSku
+import com.cleanerx.app.common.upgrade.core.billing.Sku
+import com.cleanerx.app.common.upgrade.core.billing.SkuDetails
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
@@ -141,7 +141,7 @@ class UpgradeRepoGplay @Inject constructor(
 
 
     companion object {
-        private const val SITE = "https://play.google.com/store/apps/details?id=eu.darken.sdmse"
+        private const val SITE = "https://play.google.com/store/apps/details?id=com.cleanerx.app"
         val TAG: String = logTag("Upgrade", "Gplay", "Repo")
     }
 }

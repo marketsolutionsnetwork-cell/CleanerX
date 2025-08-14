@@ -1,4 +1,4 @@
-package eu.darken.sdmse.common.review
+package com.cleanerx.app.common.review
 
 import android.app.Activity
 import android.content.Context
@@ -7,18 +7,18 @@ import com.google.android.play.core.ktx.requestReview
 import com.google.android.play.core.review.ReviewInfo
 import com.google.android.play.core.review.ReviewManagerFactory
 import dagger.hilt.android.qualifiers.ApplicationContext
-import eu.darken.sdmse.common.coroutine.AppScope
-import eu.darken.sdmse.common.datastore.value
-import eu.darken.sdmse.common.debug.logging.Logging.Priority.ERROR
-import eu.darken.sdmse.common.debug.logging.Logging.Priority.INFO
-import eu.darken.sdmse.common.debug.logging.Logging.Priority.WARN
-import eu.darken.sdmse.common.debug.logging.asLog
-import eu.darken.sdmse.common.debug.logging.log
-import eu.darken.sdmse.common.debug.logging.logTag
-import eu.darken.sdmse.common.flow.replayingShare
-import eu.darken.sdmse.common.flow.throttleLatest
-import eu.darken.sdmse.common.upgrade.UpgradeRepo
-import eu.darken.sdmse.main.core.release.ReleaseSettings
+import com.cleanerx.app.common.coroutine.AppScope
+import com.cleanerx.app.common.datastore.value
+import com.cleanerx.app.common.debug.logging.Logging.Priority.ERROR
+import com.cleanerx.app.common.debug.logging.Logging.Priority.INFO
+import com.cleanerx.app.common.debug.logging.Logging.Priority.WARN
+import com.cleanerx.app.common.debug.logging.asLog
+import com.cleanerx.app.common.debug.logging.log
+import com.cleanerx.app.common.debug.logging.logTag
+import com.cleanerx.app.common.flow.replayingShare
+import com.cleanerx.app.common.flow.throttleLatest
+import com.cleanerx.app.common.upgrade.UpgradeRepo
+import com.cleanerx.app.main.core.release.ReleaseSettings
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow

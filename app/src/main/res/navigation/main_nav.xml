@@ -7,7 +7,7 @@
 
     <fragment
         android:id="@+id/onboardingWelcomeFragment"
-        android:name="eu.darken.sdmse.main.ui.onboarding.welcome.OnboardingWelcomeFragment"
+        android:name="com.cleanerx.app.main.ui.onboarding.welcome.OnboardingWelcomeFragment"
         tools:layout="@layout/onboarding_welcome_fragment">
         <action
             android:id="@+id/action_onboardingWelcomeFragment_to_onboardingPrivacyFragment"
@@ -18,7 +18,7 @@
     </fragment>
     <fragment
         android:id="@+id/versusSetupFragment"
-        android:name="eu.darken.sdmse.main.ui.onboarding.versus.VersusSetupFragment"
+        android:name="com.cleanerx.app.main.ui.onboarding.versus.VersusSetupFragment"
         tools:layout="@layout/onboarding_versus_fragment">
         <action
             android:id="@+id/action_versusSetupFragment_to_onboardingPrivacyFragment"
@@ -26,7 +26,7 @@
     </fragment>
     <fragment
         android:id="@+id/onboardingPrivacyFragment"
-        android:name="eu.darken.sdmse.main.ui.onboarding.privacy.OnboardingPrivacyFragment"
+        android:name="com.cleanerx.app.main.ui.onboarding.privacy.OnboardingPrivacyFragment"
         tools:layout="@layout/onboarding_privacy_fragment">
         <action
             android:id="@+id/action_onboardingPrivacyFragment_to_onboardingSetupFragment"
@@ -34,7 +34,7 @@
     </fragment>
     <fragment
         android:id="@+id/onboardingSetupFragment"
-        android:name="eu.darken.sdmse.main.ui.onboarding.setup.OnboardingSetupFragment"
+        android:name="com.cleanerx.app.main.ui.onboarding.setup.OnboardingSetupFragment"
         tools:layout="@layout/setup_fragment">
         <action
             android:id="@+id/action_onboardingSetupFragment_to_setupFragment"
@@ -47,7 +47,7 @@
         app:popUpTo="@id/dashboardFragment" />
     <fragment
         android:id="@+id/dashboardFragment"
-        android:name="eu.darken.sdmse.main.ui.dashboard.DashboardFragment"
+        android:name="com.cleanerx.app.main.ui.dashboard.DashboardFragment"
         tools:layout="@layout/dashboard_fragment">
         <action
             android:id="@+id/action_dashboardFragment_to_settingsContainerFragment"
@@ -107,12 +107,12 @@
 
     <fragment
         android:id="@+id/setupFragment"
-        android:name="eu.darken.sdmse.setup.SetupFragment"
+        android:name="com.cleanerx.app.setup.SetupFragment"
         tools:layout="@layout/setup_fragment">
         <argument
             android:name="options"
             android:defaultValue="@null"
-            app:argType="eu.darken.sdmse.setup.SetupScreenOptions"
+            app:argType="com.cleanerx.app.setup.SetupScreenOptions"
             app:nullable="true" />
         <action
             android:id="@+id/action_setupFragment_to_dashboardFragment"
@@ -126,7 +126,7 @@
 
     <fragment
         android:id="@+id/settingsContainerFragment"
-        android:name="eu.darken.sdmse.main.ui.settings.SettingsFragment"
+        android:name="com.cleanerx.app.main.ui.settings.SettingsFragment"
         tools:layout="@layout/settings_fragment">
         <action
             android:id="@+id/action_settingsContainerFragment_to_exclusionsListFragment"
@@ -141,7 +141,7 @@
         app:destination="@id/upgradeFragment" />
     <fragment
         android:id="@+id/upgradeFragment"
-        android:name="eu.darken.sdmse.common.upgrade.ui.UpgradeFragment"
+        android:name="com.cleanerx.app.common.upgrade.ui.UpgradeFragment"
         tools:layout="@layout/upgrade_fragment">
         <argument
             android:name="forced"
@@ -150,15 +150,15 @@
     </fragment>
     <fragment
         android:id="@+id/corpseFragment"
-        android:name="eu.darken.sdmse.corpsefinder.ui.details.corpse.CorpseFragment"
+        android:name="com.cleanerx.app.corpsefinder.ui.details.corpse.CorpseFragment"
         tools:layout="@layout/corpsefinder_corpse_fragment">
         <argument
             android:name="identifier"
-            app:argType="eu.darken.sdmse.common.files.APath" />
+            app:argType="com.cleanerx.app.common.files.APath" />
     </fragment>
     <fragment
         android:id="@+id/corpseFinderListFragment"
-        android:name="eu.darken.sdmse.corpsefinder.ui.list.CorpseFinderListFragment"
+        android:name="com.cleanerx.app.corpsefinder.ui.list.CorpseFinderListFragment"
         tools:layout="@layout/corpsefinder_list_fragment">
         <action
             android:id="@+id/action_corpseFinderListFragment_to_corpseFinderDetailsFragment"
@@ -166,18 +166,18 @@
     </fragment>
     <fragment
         android:id="@+id/corpseFinderDetailsFragment"
-        android:name="eu.darken.sdmse.corpsefinder.ui.details.CorpseDetailsFragment"
+        android:name="com.cleanerx.app.corpsefinder.ui.details.CorpseDetailsFragment"
         tools:layout="@layout/corpsefinder_details_fragment">
         <argument
             android:name="corpsePath"
             android:defaultValue="@null"
-            app:argType="eu.darken.sdmse.common.files.APath"
+            app:argType="com.cleanerx.app.common.files.APath"
             app:nullable="true" />
     </fragment>
 
     <fragment
         android:id="@+id/systemCleanerListFragment"
-        android:name="eu.darken.sdmse.systemcleaner.ui.list.SystemCleanerListFragment"
+        android:name="com.cleanerx.app.systemcleaner.ui.list.SystemCleanerListFragment"
         tools:layout="@layout/systemcleaner_list_fragment">
         <action
             android:id="@+id/action_systemCleanerListFragment_to_systemCleanerDetailsFragment"
@@ -185,7 +185,7 @@
     </fragment>
     <fragment
         android:id="@+id/systemCleanerDetailsFragment"
-        android:name="eu.darken.sdmse.systemcleaner.ui.details.FilterContentDetailsFragment"
+        android:name="com.cleanerx.app.systemcleaner.ui.details.FilterContentDetailsFragment"
         tools:layout="@layout/systemcleaner_details_fragment">
         <argument
             android:name="filterIdentifier"
@@ -195,7 +195,7 @@
     </fragment>
     <fragment
         android:id="@+id/filterContentFragment"
-        android:name="eu.darken.sdmse.systemcleaner.ui.details.filtercontent.FilterContentFragment"
+        android:name="com.cleanerx.app.systemcleaner.ui.details.filtercontent.FilterContentFragment"
         tools:layout="@layout/systemcleaner_filtercontent_fragment">
         <argument
             android:name="identifier"
@@ -204,7 +204,7 @@
 
     <fragment
         android:id="@+id/appCleanerListFragment"
-        android:name="eu.darken.sdmse.appcleaner.ui.list.AppCleanerListFragment"
+        android:name="com.cleanerx.app.appcleaner.ui.list.AppCleanerListFragment"
         tools:layout="@layout/appcleaner_list_fragment">
         <action
             android:id="@+id/action_appCleanerListFragment_to_appCleanerDetailsFragment2"
@@ -213,21 +213,21 @@
 
     <fragment
         android:id="@+id/appCleanerDetailsFragment"
-        android:name="eu.darken.sdmse.appcleaner.ui.details.AppJunkDetailsFragment"
+        android:name="com.cleanerx.app.appcleaner.ui.details.AppJunkDetailsFragment"
         tools:layout="@layout/appcleaner_details_fragment">
         <argument
             android:name="identifier"
             android:defaultValue="@null"
-            app:argType="eu.darken.sdmse.common.pkgs.features.InstallId"
+            app:argType="com.cleanerx.app.common.pkgs.features.InstallId"
             app:nullable="true" />
     </fragment>
     <fragment
         android:id="@+id/appJunkFragment"
-        android:name="eu.darken.sdmse.appcleaner.ui.details.appjunk.AppJunkFragment"
+        android:name="com.cleanerx.app.appcleaner.ui.details.appjunk.AppJunkFragment"
         tools:layout="@layout/appcleaner_appjunk_fragment">
         <argument
             android:name="identifier"
-            app:argType="eu.darken.sdmse.common.pkgs.features.InstallId" />
+            app:argType="com.cleanerx.app.common.pkgs.features.InstallId" />
     </fragment>
 
     <action
@@ -235,7 +235,7 @@
         app:destination="@id/appControlListFragment" />
     <fragment
         android:id="@+id/appControlListFragment"
-        android:name="eu.darken.sdmse.appcontrol.ui.list.AppControlListFragment"
+        android:name="com.cleanerx.app.appcontrol.ui.list.AppControlListFragment"
         tools:layout="@layout/appcontrol_list_fragment">
         <action
             android:id="@+id/action_appControlListFragment_to_appActionDialog"
@@ -243,23 +243,23 @@
     </fragment>
     <dialog
         android:id="@+id/appActionDialog"
-        android:name="eu.darken.sdmse.appcontrol.ui.list.actions.AppActionDialog"
+        android:name="com.cleanerx.app.appcontrol.ui.list.actions.AppActionDialog"
         tools:layout="@layout/appcontrol_action_dialog">
         <argument
             android:name="pkgId"
-            app:argType="eu.darken.sdmse.common.pkgs.Pkg$Id" />
+            app:argType="com.cleanerx.app.common.pkgs.Pkg$Id" />
     </dialog>
     <fragment
         android:id="@+id/dataAreasFragment"
-        android:name="eu.darken.sdmse.main.ui.areas.DataAreasFragment"
+        android:name="com.cleanerx.app.main.ui.areas.DataAreasFragment"
         tools:layout="@layout/data_areas_fragment" />
     <fragment
         android:id="@+id/logViewFragment"
-        android:name="eu.darken.sdmse.common.debug.logviewer.ui.LogViewFragment"
+        android:name="com.cleanerx.app.common.debug.logviewer.ui.LogViewFragment"
         tools:layout="@layout/debug_logview_fragment" />
     <fragment
         android:id="@+id/schedulerManagerFragment"
-        android:name="eu.darken.sdmse.scheduler.ui.manager.SchedulerManagerFragment"
+        android:name="com.cleanerx.app.scheduler.ui.manager.SchedulerManagerFragment"
         tools:layout="@layout/scheduler_manager_fragment">
         <action
             android:id="@+id/action_schedulerManagerFragment_to_scheduleItemDialog"
@@ -267,7 +267,7 @@
     </fragment>
     <dialog
         android:id="@+id/scheduleItemDialog"
-        android:name="eu.darken.sdmse.scheduler.ui.manager.create.ScheduleItemDialog"
+        android:name="com.cleanerx.app.scheduler.ui.manager.create.ScheduleItemDialog"
         tools:layout="@layout/scheduler_manager_create_dialog">
         <argument
             android:name="scheduleId"
@@ -279,7 +279,7 @@
         app:destination="@id/deviceStorageFragment" />
     <fragment
         android:id="@+id/deviceStorageFragment"
-        android:name="eu.darken.sdmse.analyzer.ui.storage.device.DeviceStorageFragment"
+        android:name="com.cleanerx.app.analyzer.ui.storage.device.DeviceStorageFragment"
         tools:layout="@layout/analyzer_device_fragment">
         <action
             android:id="@+id/action_deviceStorageFragment_to_storageFragment"
@@ -287,11 +287,11 @@
     </fragment>
     <fragment
         android:id="@+id/storageFragment"
-        android:name="eu.darken.sdmse.analyzer.ui.storage.storage.StorageContentFragment"
+        android:name="com.cleanerx.app.analyzer.ui.storage.storage.StorageContentFragment"
         tools:layout="@layout/analyzer_storage_fragment">
         <argument
             android:name="storageId"
-            app:argType="eu.darken.sdmse.common.storage.StorageId" />
+            app:argType="com.cleanerx.app.common.storage.StorageId" />
         <action
             android:id="@+id/action_storageFragment_to_appsFragment"
             app:destination="@id/appsFragment" />
@@ -301,43 +301,43 @@
     </fragment>
     <fragment
         android:id="@+id/appsFragment"
-        android:name="eu.darken.sdmse.analyzer.ui.storage.apps.AppsFragment"
+        android:name="com.cleanerx.app.analyzer.ui.storage.apps.AppsFragment"
         tools:layout="@layout/analyzer_apps_fragment">
         <argument
             android:name="storageId"
-            app:argType="eu.darken.sdmse.common.storage.StorageId" />
+            app:argType="com.cleanerx.app.common.storage.StorageId" />
         <action
             android:id="@+id/action_appsFragment_to_appDetailsFragment"
             app:destination="@id/appDetailsFragment" />
     </fragment>
     <fragment
         android:id="@+id/appDetailsFragment"
-        android:name="eu.darken.sdmse.analyzer.ui.storage.app.AppDetailsFragment"
+        android:name="com.cleanerx.app.analyzer.ui.storage.app.AppDetailsFragment"
         tools:layout="@layout/analyzer_device_fragment">
         <argument
             android:name="storageId"
-            app:argType="eu.darken.sdmse.common.storage.StorageId" />
+            app:argType="com.cleanerx.app.common.storage.StorageId" />
         <argument
             android:name="installId"
-            app:argType="eu.darken.sdmse.common.pkgs.features.InstallId" />
+            app:argType="com.cleanerx.app.common.pkgs.features.InstallId" />
         <action
             android:id="@+id/action_appDetailsFragment_to_contentFragment"
             app:destination="@id/contentFragment" />
     </fragment>
     <fragment
         android:id="@+id/contentFragment"
-        android:name="eu.darken.sdmse.analyzer.ui.storage.content.ContentFragment"
+        android:name="com.cleanerx.app.analyzer.ui.storage.content.ContentFragment"
         tools:layout="@layout/analyzer_content_fragment">
         <argument
             android:name="storageId"
-            app:argType="eu.darken.sdmse.common.storage.StorageId" />
+            app:argType="com.cleanerx.app.common.storage.StorageId" />
         <argument
             android:name="groupId"
-            app:argType="eu.darken.sdmse.analyzer.core.content.ContentGroup$Id" />
+            app:argType="com.cleanerx.app.analyzer.core.content.ContentGroup$Id" />
         <argument
             android:name="installId"
             android:defaultValue="@null"
-            app:argType="eu.darken.sdmse.common.pkgs.features.InstallId"
+            app:argType="com.cleanerx.app.common.pkgs.features.InstallId"
             app:nullable="true" />
     </fragment>
 
@@ -346,7 +346,7 @@
         app:destination="@id/exclusionsListFragment" />
     <fragment
         android:id="@+id/exclusionsListFragment"
-        android:name="eu.darken.sdmse.exclusion.ui.list.ExclusionListFragment"
+        android:name="com.cleanerx.app.exclusion.ui.list.ExclusionListFragment"
         tools:layout="@layout/exclusion_list_fragment">
         <action
             android:id="@+id/action_exclusionsListFragment_to_pathExclusionFragment"
@@ -363,7 +363,7 @@
         app:destination="@id/pathExclusionFragment" />
     <fragment
         android:id="@+id/pathExclusionFragment"
-        android:name="eu.darken.sdmse.exclusion.ui.editor.path.PathExclusionFragment"
+        android:name="com.cleanerx.app.exclusion.ui.editor.path.PathExclusionFragment"
         tools:layout="@layout/exclusion_editor_path_fragment">
         <argument
             android:name="exclusionId"
@@ -373,7 +373,7 @@
         <argument
             android:name="initial"
             android:defaultValue="@null"
-            app:argType="eu.darken.sdmse.exclusion.ui.editor.path.PathExclusionEditorOptions"
+            app:argType="com.cleanerx.app.exclusion.ui.editor.path.PathExclusionEditorOptions"
             app:nullable="true" />
     </fragment>
 
@@ -382,7 +382,7 @@
         app:destination="@id/pkgExclusionFragment" />
     <fragment
         android:id="@+id/pkgExclusionFragment"
-        android:name="eu.darken.sdmse.exclusion.ui.editor.pkg.PkgExclusionFragment"
+        android:name="com.cleanerx.app.exclusion.ui.editor.pkg.PkgExclusionFragment"
         tools:layout="@layout/exclusion_editor_pkg_fragment">
         <argument
             android:name="exclusionId"
@@ -392,7 +392,7 @@
         <argument
             android:name="initial"
             android:defaultValue="@null"
-            app:argType="eu.darken.sdmse.exclusion.ui.editor.pkg.PkgExclusionEditorOptions"
+            app:argType="com.cleanerx.app.exclusion.ui.editor.pkg.PkgExclusionEditorOptions"
             app:nullable="true" />
     </fragment>
 
@@ -401,7 +401,7 @@
         app:destination="@id/segmentExclusionFragment" />
     <fragment
         android:id="@+id/segmentExclusionFragment"
-        android:name="eu.darken.sdmse.exclusion.ui.editor.segment.SegmentExclusionFragment"
+        android:name="com.cleanerx.app.exclusion.ui.editor.segment.SegmentExclusionFragment"
         tools:layout="@layout/exclusion_editor_segment_fragment">
         <argument
             android:name="exclusionId"
@@ -411,12 +411,12 @@
         <argument
             android:name="initial"
             android:defaultValue="@null"
-            app:argType="eu.darken.sdmse.exclusion.ui.editor.segment.SegmentExclusionEditorOptions"
+            app:argType="com.cleanerx.app.exclusion.ui.editor.segment.SegmentExclusionEditorOptions"
             app:nullable="true" />
     </fragment>
     <fragment
         android:id="@+id/customFilterListFragment"
-        android:name="eu.darken.sdmse.systemcleaner.ui.customfilter.list.CustomFilterListFragment"
+        android:name="com.cleanerx.app.systemcleaner.ui.customfilter.list.CustomFilterListFragment"
         tools:layout="@layout/systemcleaner_customfilter_list_fragment">
         <action
             android:id="@+id/action_customFilterListFragment_to_customFilterEditorFragment"
@@ -428,12 +428,12 @@
         app:destination="@id/customFilterEditorFragment" />
     <fragment
         android:id="@+id/customFilterEditorFragment"
-        android:name="eu.darken.sdmse.systemcleaner.ui.customfilter.editor.CustomFilterEditorFragment"
+        android:name="com.cleanerx.app.systemcleaner.ui.customfilter.editor.CustomFilterEditorFragment"
         tools:layout="@layout/systemcleaner_customfilter_editor_fragment">
         <argument
             android:name="initial"
             android:defaultValue="@null"
-            app:argType="eu.darken.sdmse.systemcleaner.ui.customfilter.editor.CustomFilterEditorOptions"
+            app:argType="com.cleanerx.app.systemcleaner.ui.customfilter.editor.CustomFilterEditorOptions"
             app:nullable="true" />
         <argument
             android:name="identifier"
@@ -443,7 +443,7 @@
     </fragment>
     <fragment
         android:id="@+id/deduplicatorListFragment"
-        android:name="eu.darken.sdmse.deduplicator.ui.list.DeduplicatorListFragment"
+        android:name="com.cleanerx.app.deduplicator.ui.list.DeduplicatorListFragment"
         tools:layout="@layout/deduplicator_list_fragment">
         <action
             android:id="@+id/action_deduplicatorListFragment_to_deduplicatorDetailsFragment"
@@ -451,21 +451,21 @@
     </fragment>
     <fragment
         android:id="@+id/deduplicatorDetailsFragment"
-        android:name="eu.darken.sdmse.deduplicator.ui.details.DeduplicatorDetailsFragment"
+        android:name="com.cleanerx.app.deduplicator.ui.details.DeduplicatorDetailsFragment"
         tools:layout="@layout/deduplicator_details_fragment">
         <argument
             android:name="identifier"
             android:defaultValue="@null"
-            app:argType="eu.darken.sdmse.deduplicator.core.Duplicate$Cluster$Id"
+            app:argType="com.cleanerx.app.deduplicator.core.Duplicate$Cluster$Id"
             app:nullable="true" />
     </fragment>
     <fragment
         android:id="@+id/clusterFragment"
-        android:name="eu.darken.sdmse.deduplicator.ui.details.cluster.ClusterFragment"
+        android:name="com.cleanerx.app.deduplicator.ui.details.cluster.ClusterFragment"
         tools:layout="@layout/deduplicator_cluster_fragment">
         <argument
             android:name="identifier"
-            app:argType="eu.darken.sdmse.deduplicator.core.Duplicate$Cluster$Id" />
+            app:argType="com.cleanerx.app.deduplicator.core.Duplicate$Cluster$Id" />
     </fragment>
 
     <action
@@ -474,23 +474,23 @@
 
     <dialog
         android:id="@+id/previewFragment"
-        android:name="eu.darken.sdmse.common.previews.PreviewFragment"
+        android:name="com.cleanerx.app.common.previews.PreviewFragment"
         tools:layout="@layout/preview_fragment">
         <argument
             android:name="options"
-            app:argType="eu.darken.sdmse.common.previews.PreviewOptions" />
+            app:argType="com.cleanerx.app.common.previews.PreviewOptions" />
     </dialog>
     <fragment
         android:id="@+id/previewItemFragment"
-        android:name="eu.darken.sdmse.common.previews.item.PreviewItemFragment"
+        android:name="com.cleanerx.app.common.previews.item.PreviewItemFragment"
         tools:layout="@layout/preview_item_fragment">
         <argument
             android:name="item"
-            app:argType="eu.darken.sdmse.common.previews.item.PreviewItem" />
+            app:argType="com.cleanerx.app.common.previews.item.PreviewItem" />
     </fragment>
     <fragment
         android:id="@+id/reportsFragment"
-        android:name="eu.darken.sdmse.stats.ui.reports.ReportsFragment"
+        android:name="com.cleanerx.app.stats.ui.reports.ReportsFragment"
         tools:layout="@layout/stats_reports_fragment">
         <action
             android:id="@+id/action_reportsFragment_to_affectedFilesFragment"
@@ -501,7 +501,7 @@
     </fragment>
     <fragment
         android:id="@+id/affectedFilesFragment"
-        android:name="eu.darken.sdmse.stats.ui.paths.AffectedPathsFragment"
+        android:name="com.cleanerx.app.stats.ui.paths.AffectedPathsFragment"
         tools:layout="@layout/stats_affected_paths_fragment">
         <argument
             android:name="reportId"
@@ -509,7 +509,7 @@
     </fragment>
     <fragment
         android:id="@+id/affectedPkgsFragment"
-        android:name="eu.darken.sdmse.stats.ui.pkgs.AffectedPkgsFragment"
+        android:name="com.cleanerx.app.stats.ui.pkgs.AffectedPkgsFragment"
         tools:layout="@layout/stats_affected_pkgs_fragment">
         <argument
             android:name="reportId"
@@ -520,11 +520,11 @@
         app:destination="@id/pickerFragment" />
     <fragment
         android:id="@+id/pickerFragment"
-        android:name="eu.darken.sdmse.common.picker.PickerFragment"
+        android:name="com.cleanerx.app.common.picker.PickerFragment"
         tools:layout="@layout/common_picker_fragment">
         <argument
             android:name="request"
-            app:argType="eu.darken.sdmse.common.picker.PickerRequest" />
+            app:argType="com.cleanerx.app.common.picker.PickerRequest" />
     </fragment>
 
 </navigation>

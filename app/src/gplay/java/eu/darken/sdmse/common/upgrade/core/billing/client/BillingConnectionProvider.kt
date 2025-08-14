@@ -1,4 +1,4 @@
-package eu.darken.sdmse.common.upgrade.core.billing.client
+package com.cleanerx.app.common.upgrade.core.billing.client
 
 import android.content.Context
 import com.android.billingclient.api.BillingClient
@@ -8,13 +8,13 @@ import com.android.billingclient.api.BillingResult
 import com.android.billingclient.api.PendingPurchasesParams
 import com.android.billingclient.api.Purchase
 import dagger.hilt.android.qualifiers.ApplicationContext
-import eu.darken.sdmse.common.debug.logging.Logging.Priority.VERBOSE
-import eu.darken.sdmse.common.debug.logging.Logging.Priority.WARN
-import eu.darken.sdmse.common.debug.logging.asLog
-import eu.darken.sdmse.common.debug.logging.log
-import eu.darken.sdmse.common.debug.logging.logTag
-import eu.darken.sdmse.common.flow.setupCommonEventHandlers
-import eu.darken.sdmse.common.upgrade.core.billing.BillingException
+import com.cleanerx.app.common.debug.logging.Logging.Priority.VERBOSE
+import com.cleanerx.app.common.debug.logging.Logging.Priority.WARN
+import com.cleanerx.app.common.debug.logging.asLog
+import com.cleanerx.app.common.debug.logging.log
+import com.cleanerx.app.common.debug.logging.logTag
+import com.cleanerx.app.common.flow.setupCommonEventHandlers
+import com.cleanerx.app.common.upgrade.core.billing.BillingException
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.channels.trySendBlocking

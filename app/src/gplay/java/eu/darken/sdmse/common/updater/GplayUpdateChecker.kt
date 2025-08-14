@@ -1,8 +1,8 @@
-package eu.darken.sdmse.common.updater
+package com.cleanerx.app.common.updater
 
 import dagger.Reusable
-import eu.darken.sdmse.common.debug.logging.log
-import eu.darken.sdmse.common.debug.logging.logTag
+import com.cleanerx.app.common.debug.logging.log
+import com.cleanerx.app.common.debug.logging.logTag
 import javax.inject.Inject
 
 @Reusable

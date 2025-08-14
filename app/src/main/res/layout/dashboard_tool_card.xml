@@ -69,7 +69,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/description">
 
-            <eu.darken.sdmse.common.progress.ProgressBarView
+            <com.cleanerx.app.common.progress.ProgressBarView
                 android:id="@+id/progress_bar"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"

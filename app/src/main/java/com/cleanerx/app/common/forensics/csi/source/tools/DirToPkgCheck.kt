@@ -1,0 +1,54 @@
+package com.cleanerx.app.common.forensics.csi.source.tools
+
+import dagger.Binds
+import dagger.Module
+import dagger.Reusable
+import dagger.hilt.InstallIn
+import dagger.hilt.components.SingletonComponent
+import dagger.multibindings.IntoSet
+import com.cleanerx.app.common.forensics.AreaInfo
+import com.cleanerx.app.common.forensics.Owner
+import com.cleanerx.app.common.forensics.csi.source.AppSourceCheck
+import com.cleanerx.app.common.pkgs.PkgRepo
+import com.cleanerx.app.common.pkgs.isInstalled
+import com.cleanerx.app.common.pkgs.toPkgId
+import javax.inject.Inject
+
+/**
+ * Match a dir and parse it to a packagename
+ * some_pkg-1234
+ * some_pkg-1234/something
+ * some_pkg--tmEGrx2zM5CeRFI72KWLSA==
+ * some_pkg--tmEGrx2zM5CeRFI72KWLSA==/something
+ */
+@Reusable
+class DirToPkgCheck @Inject constructor(
+    private val pkgRepo: PkgRepo,
+) : AppSourceCheck {
+
+    override suspend fun process(areaInfo: AreaInfo): AppSourceCheck.Result {
+        val potPkgNames = areaInfo.prefixFreeSegments
+        if (potPkgNames.isEmpty()) return AppSourceCheck.Result()
+        val userHandle = areaInfo.userHandle
+        val owners = listOf(CODESOURCE_DIR, APPDIR_ANDROIDO)
+            .asSequence()
+            .mapNotNull { it.matchEntire(potPkgNames[0]) }
+            .firstOrNull()
+            ?.groupValues?.get(1)
+            ?.toPkgId()
+            ?.takeIf { pkgRepo.isInstalled(it, userHandle) }
+            ?.let { setOf(Owner(it, userHandle)) }
+            ?: emptySet()
+        return AppSourceCheck.Result(owners)
+    }
+
+    @Module @InstallIn(SingletonComponent::class)
+    abstract class DIM {
+        @Binds @IntoSet abstract fun mod(mod: DirToPkgCheck): AppSourceCheck
+    }
+
+    companion object {
+        private val CODESOURCE_DIR by lazy { Regex("^([\\w.\\-]+)-[0-9]{1,4}$") }
+        private val APPDIR_ANDROIDO by lazy { Regex("^([\\w.\\-]+)-[a-zA-Z0-9=_-]{24}$") }
+    }
+}

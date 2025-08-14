@@ -17,7 +17,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <eu.darken.sdmse.common.MascotView
+    <com.cleanerx.app.common.MascotView
         android:id="@+id/click_screen_mascot_container"
         android:layout_width="0dp"
         android:layout_height="0dp"

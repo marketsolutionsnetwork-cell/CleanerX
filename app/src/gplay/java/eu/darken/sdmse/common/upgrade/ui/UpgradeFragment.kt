@@ -1,4 +1,4 @@
-package eu.darken.sdmse.common.upgrade.ui
+package com.cleanerx.app.common.upgrade.ui
 
 import android.os.Bundle
 import android.view.View
@@ -9,14 +9,14 @@ import androidx.navigation.fragment.findNavController
 import androidx.navigation.ui.setupWithNavController
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import dagger.hilt.android.AndroidEntryPoint
-import eu.darken.sdmse.R
-import eu.darken.sdmse.common.EdgeToEdgeHelper
-import eu.darken.sdmse.common.debug.logging.log
-import eu.darken.sdmse.common.debug.logging.logTag
-import eu.darken.sdmse.common.uix.Fragment3
-import eu.darken.sdmse.common.upgrade.core.OurSku
-import eu.darken.sdmse.common.viewbinding.viewBinding
-import eu.darken.sdmse.databinding.UpgradeFragmentBinding
+import com.cleanerx.app.R
+import com.cleanerx.app.common.EdgeToEdgeHelper
+import com.cleanerx.app.common.debug.logging.log
+import com.cleanerx.app.common.debug.logging.logTag
+import com.cleanerx.app.common.uix.Fragment3
+import com.cleanerx.app.common.upgrade.core.OurSku
+import com.cleanerx.app.common.viewbinding.viewBinding
+import com.cleanerx.app.databinding.UpgradeFragmentBinding
 
 @AndroidEntryPoint
 class UpgradeFragment : Fragment3(R.layout.upgrade_fragment) {
@@ -101,7 +101,7 @@ class UpgradeFragment : Fragment3(R.layout.upgrade_fragment) {
                         ${getString(R.string.upgrade_screen_restore_multiaccount_hint)}
                         """.trimIndent()
                     )
-                    setPositiveButton(eu.darken.sdmse.common.R.string.general_dismiss_action) { _, _ ->
+                    setPositiveButton(com.cleanerx.app.common.R.string.general_dismiss_action) { _, _ ->
 
                     }
                 }.show()

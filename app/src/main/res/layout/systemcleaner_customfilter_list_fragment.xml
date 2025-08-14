@@ -70,7 +70,7 @@
 
     </FrameLayout>
 
-    <eu.darken.sdmse.common.progress.ProgressOverlayView
+    <com.cleanerx.app.common.progress.ProgressOverlayView
         android:id="@+id/loading_overlay"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

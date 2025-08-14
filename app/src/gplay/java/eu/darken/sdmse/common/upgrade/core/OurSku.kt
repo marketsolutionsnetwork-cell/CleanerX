@@ -1,12 +1,12 @@
-package eu.darken.sdmse.common.upgrade.core
+package com.cleanerx.app.common.upgrade.core
 
-import eu.darken.sdmse.common.upgrade.core.billing.Sku
+import com.cleanerx.app.common.upgrade.core.billing.Sku
 
 @Suppress("ClassName")
 interface OurSku {
     interface Iap : OurSku {
         object PRO_UPGRADE : Sku.Iap, Iap {
-            override val id: String = "eu.darken.sdmse.iap.upgrade.pro"
+            override val id: String = "com.cleanerx.app.iap.upgrade.pro"
         }
     }
 

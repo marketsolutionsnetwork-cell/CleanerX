@@ -1,0 +1,109 @@
+package com.cleanerx.app.appcleaner.core.automation.specs.flyme
+
+import dagger.Binds
+import dagger.Module
+import dagger.Reusable
+import dagger.hilt.InstallIn
+import dagger.hilt.components.SingletonComponent
+import dagger.multibindings.IntoSet
+import com.cleanerx.app.R
+import com.cleanerx.app.appcleaner.core.automation.specs.AppCleanerSpecGenerator
+import com.cleanerx.app.appcleaner.core.automation.specs.defaultFindAndClickClearCache
+import com.cleanerx.app.automation.core.common.idContains
+import com.cleanerx.app.automation.core.common.stepper.AutomationStep
+import com.cleanerx.app.automation.core.common.stepper.Stepper
+import com.cleanerx.app.automation.core.common.textMatchesAny
+import com.cleanerx.app.automation.core.specs.AutomationExplorer
+import com.cleanerx.app.automation.core.specs.AutomationSpec
+import com.cleanerx.app.automation.core.specs.defaultNodeRecovery
+import com.cleanerx.app.automation.core.specs.windowCheckDefaultSettings
+import com.cleanerx.app.automation.core.specs.windowLauncherDefaultSettings
+import com.cleanerx.app.common.ca.toCaString
+import com.cleanerx.app.common.datastore.value
+import com.cleanerx.app.common.debug.Bugs
+import com.cleanerx.app.common.debug.logging.Logging.Priority.INFO
+import com.cleanerx.app.common.debug.logging.Logging.Priority.WARN
+import com.cleanerx.app.common.debug.logging.log
+import com.cleanerx.app.common.debug.logging.logTag
+import com.cleanerx.app.common.debug.toVisualStrings
+import com.cleanerx.app.common.device.DeviceDetective
+import com.cleanerx.app.common.device.RomType
+import com.cleanerx.app.common.funnel.IPCFunnel
+import com.cleanerx.app.common.pkgs.features.Installed
+import com.cleanerx.app.common.pkgs.toPkgId
+import com.cleanerx.app.common.progress.withProgress
+import com.cleanerx.app.main.core.GeneralSettings
+import javax.inject.Inject
+
+@Reusable
+class FlymeSpecs @Inject constructor(
+    private val ipcFunnel: IPCFunnel,
+    private val deviceDetective: DeviceDetective,
+    private val flymeLabels: FlymeLabels,
+    private val generalSettings: GeneralSettings,
+    private val stepper: Stepper,
+) : AppCleanerSpecGenerator {
+
+    override val tag: String = TAG
+
+    // https://github.com/d4rken/sdmaid-public/issues/2910
+    override suspend fun isResponsible(pkg: Installed): Boolean {
+        val romType = generalSettings.romTypeDetection.value()
+        if (romType == RomType.FLYMEOS) return true
+        if (romType != RomType.AUTO) return false
+
+        // Meizu/meizu_M8/meizuM8:8.1.0/O11019/1540458380:user/release-keys
+        return deviceDetective.getROMType() == RomType.FLYMEOS
+    }
+
+    override suspend fun getClearCache(pkg: Installed): AutomationSpec = object : AutomationSpec.Explorer {
+        override val tag: String = TAG
+        override suspend fun createPlan(): suspend AutomationExplorer.Context.() -> Unit = {
+            mainPlan(pkg)
+        }
+    }
+
+    private val mainPlan: suspend AutomationExplorer.Context.(Installed) -> Unit = plan@{ pkg ->
+        log(TAG, INFO) { "Executing plan for ${pkg.installId} with context $this" }
+
+        run {
+            // Do this beforehand so we crash early if unsupported
+            val clearCacheButtonLabels =
+                flymeLabels.getClearCacheDynamic(this) + flymeLabels.getClearCacheLabels(this)
+            log(TAG) { "clearCacheButtonLabels=${clearCacheButtonLabels.toVisualStrings()}" }
+
+            if (clearCacheButtonLabels.isNotEmpty()) {
+                log(TAG, WARN) { "clearCacheButtonLabels was empty" }
+                throw UnsupportedOperationException("This system language is not supported")
+            }
+
+            val action = defaultFindAndClickClearCache(isDryRun = Bugs.isDryRun, pkg) { node ->
+                if (!node.isClickable) return@defaultFindAndClickClearCache false
+                // viewIdResName: com.android.settings:id/right_text
+                if (!node.idContains("right_text")) return@defaultFindAndClickClearCache false
+                node.textMatchesAny(clearCacheButtonLabels)
+            }
+
+            val step = AutomationStep(
+                source = TAG,
+                descriptionInternal = "Clear cache button for $pkg",
+                label = R.string.appcleaner_automation_progress_find_clear_cache.toCaString(clearCacheButtonLabels),
+                windowLaunch = windowLauncherDefaultSettings(pkg),
+                windowCheck = windowCheckDefaultSettings(SETTINGS_PKG, ipcFunnel, pkg),
+                nodeRecovery = defaultNodeRecovery(pkg),
+                nodeAction = action,
+            )
+            stepper.withProgress(this) { process(this@plan, step) }
+        }
+    }
+
+    @Module @InstallIn(SingletonComponent::class)
+    abstract class DIM {
+        @Binds @IntoSet abstract fun mod(mod: FlymeSpecs): AppCleanerSpecGenerator
+    }
+
+    companion object {
+        val TAG: String = logTag("AppCleaner", "Automation", "Flyme", "Specs")
+        val SETTINGS_PKG = "com.android.settings".toPkgId()
+    }
+}

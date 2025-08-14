@@ -2,7 +2,7 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
-    <eu.darken.sdmse.common.preferences.Preference2
+    <com.cleanerx.app.common.preferences.Preference2
         app:icon="@drawable/ic_folder_search_24"
         app:key="scan.location.paths"
         app:persistent="false"

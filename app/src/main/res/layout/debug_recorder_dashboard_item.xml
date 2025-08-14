@@ -44,7 +44,7 @@
             app:layout_constraintEnd_toEndOf="@id/title"
             app:layout_constraintStart_toStartOf="@id/title"
             app:layout_constraintTop_toBottomOf="@id/title"
-            tools:text="/storage/emulated/0/Android/data/eu.darken.sdmse/cache/some.file" />
+            tools:text="/storage/emulated/0/Android/data/com.cleanerx.app/cache/some.file" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/toggle_recording_action"

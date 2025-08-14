@@ -1,0 +1,66 @@
+package com.cleanerx.app.stats.ui.reports
+
+import android.os.Bundle
+import android.view.View
+import androidx.core.view.isGone
+import androidx.fragment.app.viewModels
+import androidx.navigation.fragment.findNavController
+import androidx.navigation.ui.setupWithNavController
+import androidx.recyclerview.widget.GridLayoutManager
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import dagger.hilt.android.AndroidEntryPoint
+import com.cleanerx.app.R
+import com.cleanerx.app.common.EdgeToEdgeHelper
+import com.cleanerx.app.common.lists.differ.update
+import com.cleanerx.app.common.lists.setupDefaults
+import com.cleanerx.app.common.navigation.getQuantityString2
+import com.cleanerx.app.common.navigation.getSpanCount
+import com.cleanerx.app.common.uix.Fragment3
+import com.cleanerx.app.common.viewbinding.viewBinding
+import com.cleanerx.app.databinding.StatsReportsFragmentBinding
+
+@AndroidEntryPoint
+class ReportsFragment : Fragment3(R.layout.stats_reports_fragment) {
+
+    override val vm: ReportsViewModel by viewModels()
+    override val ui: StatsReportsFragmentBinding by viewBinding()
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        EdgeToEdgeHelper(requireActivity()).apply {
+            insetsPadding(ui.root, left = true, right = true)
+            insetsPadding(ui.appbarlayout, top = true)
+            insetsPadding(ui.list, bottom = true)
+            insetsPadding(ui.loadingOverlay, bottom = true)
+        }
+
+        ui.toolbar.setupWithNavController(findNavController())
+
+        val adapter = ReportsAdapter()
+        ui.list.setupDefaults(
+            adapter = adapter,
+            layouter = GridLayoutManager(context, getSpanCount(), GridLayoutManager.VERTICAL, false)
+        )
+
+        vm.items.observe2(ui) { state ->
+            adapter.update(state.listItems)
+            loadingOverlay.isGone = state.listItems != null
+            list.isGone = state.listItems == null
+            state.listItems?.let {
+                toolbar.subtitle = getQuantityString2(com.cleanerx.app.common.R.plurals.result_x_items, it.size)
+            }
+        }
+
+        vm.event.observe2 { event ->
+            when (event) {
+                is ReportsEvent.ShowError -> MaterialAlertDialogBuilder(requireContext()).apply {
+                    setTitle(com.cleanerx.app.common.R.string.general_error_label)
+                    setMessage(event.msg)
+                    setPositiveButton(com.cleanerx.app.common.R.string.general_dismiss_action) { _, _ -> }
+                }.show()
+            }
+        }
+
+        super.onViewCreated(view, savedInstanceState)
+    }
+
+}

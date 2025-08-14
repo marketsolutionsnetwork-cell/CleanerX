@@ -1,6 +1,6 @@
 package testhelper
 
-import eu.darken.sdmse.common.debug.logging.Logging
+import com.cleanerx.app.common.debug.logging.Logging
 
 class JUnitLogger(private val minLogLevel: Logging.Priority = Logging.Priority.VERBOSE) : Logging.Logger {
 

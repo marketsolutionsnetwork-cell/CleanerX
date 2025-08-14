@@ -1,4 +1,4 @@
-package eu.darken.sdmse.common.updater
+package com.cleanerx.app.common.updater
 
 import dagger.Binds
 import dagger.Module

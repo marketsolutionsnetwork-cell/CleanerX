@@ -35,7 +35,7 @@
         android:layout_height="match_parent"
         app:layout_behavior="@string/appbar_scrolling_view_behavior" />
 
-    <eu.darken.sdmse.common.progress.ProgressOverlayView
+    <com.cleanerx.app.common.progress.ProgressOverlayView
         android:id="@+id/loading_overlay"
         android:layout_width="match_parent"
         android:layout_height="match_parent"

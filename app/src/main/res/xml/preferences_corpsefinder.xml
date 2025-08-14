@@ -59,42 +59,42 @@
             app:singleLineTitle="false"
             app:summary="@string/corpsefinder_filter_publicobb_summary"
             app:title="@string/corpsefinder_filter_publicobb_label" />
-        <eu.darken.sdmse.common.preferences.BadgedCheckboxPreference
+        <com.cleanerx.app.common.preferences.BadgedCheckboxPreference
             app:enabled="false"
             app:icon="@drawable/ic_incognito_circle_24"
             app:key="filter.privatedata.enabled"
             app:singleLineTitle="false"
             app:summary="@string/corpsefinder_filter_privatedata_summary"
             app:title="@string/corpsefinder_filter_privatedata_label" />
-        <eu.darken.sdmse.common.preferences.BadgedCheckboxPreference
+        <com.cleanerx.app.common.preferences.BadgedCheckboxPreference
             app:enabled="false"
             app:icon="@drawable/ic_turbine_24"
             app:key="filter.dalvikcache.enabled"
             app:singleLineTitle="false"
             app:summary="@string/corpsefinder_filter_dalvik_summary"
             app:title="@string/corpsefinder_filter_dalvik_label" />
-        <eu.darken.sdmse.common.preferences.BadgedCheckboxPreference
+        <com.cleanerx.app.common.preferences.BadgedCheckboxPreference
             app:enabled="false"
             app:icon="@drawable/ic_baseline_local_library_24"
             app:key="filter.applib.enabled"
             app:singleLineTitle="false"
             app:summary="@string/corpsefinder_filter_applib_summary"
             app:title="@string/corpsefinder_filter_applib_label" />
-        <eu.darken.sdmse.common.preferences.BadgedCheckboxPreference
+        <com.cleanerx.app.common.preferences.BadgedCheckboxPreference
             app:enabled="false"
             app:icon="@drawable/ic_app_extra_24"
             app:key="filter.appsource.enabled"
             app:singleLineTitle="false"
             app:summary="@string/corpsefinder_filter_appsource_summary"
             app:title="@string/corpsefinder_filter_appsource_label" />
-        <eu.darken.sdmse.common.preferences.BadgedCheckboxPreference
+        <com.cleanerx.app.common.preferences.BadgedCheckboxPreference
             app:enabled="false"
             app:icon="@drawable/ic_folder_key_24"
             app:key="filter.appsourceprivate.enabled"
             app:singleLineTitle="false"
             app:summary="@string/corpsefinder_filter_appsource_private_summary"
             app:title="@string/corpsefinder_filter_appsource_private_label" />
-        <eu.darken.sdmse.common.preferences.BadgedCheckboxPreference
+        <com.cleanerx.app.common.preferences.BadgedCheckboxPreference
             app:enabled="false"
             app:icon="@drawable/ic_folder_key_24"
             app:key="filter.appasec.enabled"

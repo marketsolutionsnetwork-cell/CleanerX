@@ -22,14 +22,14 @@
     </PreferenceCategory>
     <PreferenceCategory android:title="@string/settings_category_ui_label">
 
-        <eu.darken.sdmse.common.preferences.ListPreference2
+        <com.cleanerx.app.common.preferences.ListPreference2
             android:icon="@drawable/ic_theme_onsurface"
             android:key="core.ui.theme.mode"
             android:title="@string/ui_theme_mode_setting_label"
             app:persistent="false"
             app:summary="@string/ui_theme_mode_setting_explanation" />
 
-        <eu.darken.sdmse.common.preferences.ListPreference2
+        <com.cleanerx.app.common.preferences.ListPreference2
             android:icon="@drawable/baseline_palette_24"
             android:key="core.ui.theme.style"
             android:title="@string/ui_theme_style_setting_label"
@@ -56,7 +56,7 @@
 
     <PreferenceCategory android:title="@string/device_settings_category">
 
-        <eu.darken.sdmse.common.preferences.ListPreference2
+        <com.cleanerx.app.common.preferences.ListPreference2
             android:icon="@drawable/ic_baseline_accessibility_new_24"
             android:key="core.romtype.detection"
             android:title="@string/appcleaner_automation_romtype_detection_label"

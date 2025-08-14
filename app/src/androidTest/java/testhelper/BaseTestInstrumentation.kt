@@ -1,8 +1,8 @@
 package testhelper
 
-import eu.darken.sdmse.common.debug.logging.Logging
-import eu.darken.sdmse.common.debug.logging.Logging.Priority.VERBOSE
-import eu.darken.sdmse.common.debug.logging.log
+import com.cleanerx.app.common.debug.logging.Logging
+import com.cleanerx.app.common.debug.logging.Logging.Priority.VERBOSE
+import com.cleanerx.app.common.debug.logging.log
 import io.mockk.unmockkAll
 import org.junit.AfterClass
 

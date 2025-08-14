@@ -74,7 +74,7 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/label_path"
-            tools:text="/storage/emulated/0/Android/data/eu.darken.sdmse/cache/debug/logs/eu.darken.sdmse_10407000_2025-04-30_16-46-47-867" />
+            tools:text="/storage/emulated/0/Android/data/com.cleanerx.app/cache/debug/logs/com.cleanerx.app_10407000_2025-04-30_16-46-47-867" />
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/list"

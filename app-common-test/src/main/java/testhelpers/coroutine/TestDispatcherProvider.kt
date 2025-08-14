@@ -1,6 +1,6 @@
 package testhelpers.coroutine
 
-import eu.darken.sdmse.common.coroutine.DispatcherProvider
+import com.cleanerx.app.common.coroutine.DispatcherProvider
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 

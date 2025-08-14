@@ -1,16 +1,16 @@
-package eu.darken.sdmse.common.upgrade.core.billing
+package com.cleanerx.app.common.upgrade.core.billing
 
 import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
 import android.provider.Settings
 import android.widget.Toast
-import eu.darken.sdmse.R
-import eu.darken.sdmse.common.ca.toCaString
-import eu.darken.sdmse.common.debug.logging.Logging.Priority.ERROR
-import eu.darken.sdmse.common.debug.logging.log
-import eu.darken.sdmse.common.error.HasLocalizedError
-import eu.darken.sdmse.common.error.LocalizedError
+import com.cleanerx.app.R
+import com.cleanerx.app.common.ca.toCaString
+import com.cleanerx.app.common.debug.logging.Logging.Priority.ERROR
+import com.cleanerx.app.common.debug.logging.log
+import com.cleanerx.app.common.error.HasLocalizedError
+import com.cleanerx.app.common.error.LocalizedError
 
 class GplayServiceUnavailableException(cause: Throwable) :
     BillingException("Google Play services are unavailable.", cause), HasLocalizedError {

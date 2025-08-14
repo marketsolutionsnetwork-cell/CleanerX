@@ -1,4 +1,4 @@
-package eu.darken.sdmse.common.review
+package com.cleanerx.app.common.review
 
 import dagger.Binds
 import dagger.Module

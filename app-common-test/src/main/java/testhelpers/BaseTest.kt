@@ -1,8 +1,8 @@
 package testhelpers
 
-import eu.darken.sdmse.common.debug.logging.Logging
-import eu.darken.sdmse.common.debug.logging.Logging.Priority.VERBOSE
-import eu.darken.sdmse.common.debug.logging.log
+import com.cleanerx.app.common.debug.logging.Logging
+import com.cleanerx.app.common.debug.logging.Logging.Priority.VERBOSE
+import com.cleanerx.app.common.debug.logging.log
 import io.mockk.unmockkAll
 import org.junit.jupiter.api.AfterAll
 
@@ -10,7 +10,7 @@ import org.junit.jupiter.api.AfterAll
 open class BaseTest {
     init {
         Logging.clearAll()
-        Logging.install(eu.darken.sdmse.common.JUnitLogger())
+        Logging.install(com.cleanerx.app.common.JUnitLogger())
         testClassName = this.javaClass.simpleName
     }
 

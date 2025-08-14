@@ -1,3 +1,3 @@
--keepclassmembers class eu.darken.sdmse.common.adb.service.internal.AdbConnection** {
+-keepclassmembers class com.cleanerx.app.common.adb.service.internal.AdbConnection** {
   *;
 }

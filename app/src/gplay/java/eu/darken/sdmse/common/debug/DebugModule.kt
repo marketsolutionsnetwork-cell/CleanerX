@@ -1,10 +1,10 @@
-package eu.darken.sdmse.common.debug
+package com.cleanerx.app.common.debug
 
 import dagger.Binds
 import dagger.Module
 import dagger.hilt.InstallIn
 import dagger.hilt.components.SingletonComponent
-import eu.darken.sdmse.common.debug.autoreport.GooglePlayReporting
+import com.cleanerx.app.common.debug.autoreport.GooglePlayReporting
 import javax.inject.Singleton
 
 @InstallIn(SingletonComponent::class)

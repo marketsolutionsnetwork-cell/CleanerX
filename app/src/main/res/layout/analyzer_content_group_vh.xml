@@ -27,7 +27,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@id/content_icon"
         app:layout_constraintTop_toTopOf="parent"
-        tools:text="/data/data/eu.darken.sdmse" />
+        tools:text="/data/data/com.cleanerx.app" />
 
     <com.google.android.material.textview.MaterialTextView
         android:id="@+id/secondary"
