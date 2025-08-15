@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE Pro</string>
+    <string name="app_name_upgraded">Cleanerx SE Pro</string>
     <string name="app_name_upgrade_postfix">Pro</string>
-    <string name="upgrade_feature_requires_pro">Vyžaduje SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Inovujte SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro ponúka lepšie výsledky, viac funkcií a možností pre náročných používateľov.</string>
+    <string name="upgrade_feature_requires_pro">Vyžaduje Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Inovujte Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro ponúka lepšie výsledky, viac funkcií a možností pre náročných používateľov.</string>
     <string name="upgrades_dashcard_upgrade_action">Inovovať</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play nie je k dispozícii</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid sa nemôže pripojiť k službe Google Play. Je Google Play nainštalovaný a aktuálny? Je váš účet Google prihlásený? Skúste vymazať vyrovnávaciu pamäť aplikácie Google Play a reštartujte zariadenie.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx sa nemôže pripojiť k službe Google Play. Je Google Play nainštalovaný a aktuálny? Je váš účet Google prihlásený? Skúste vymazať vyrovnávaciu pamäť aplikácie Google Play a reštartujte zariadenie.</string>
     <string name="upgrades_no_purchases_found_check_account">Nenašli sa žiadne nákupy. Používate správny účet?</string>
-    <string name="upgrade_screen_title">Získajte SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid nemá žiadne reklamy a nepredáva používateľské údaje. Moja práca je financovaná vami ❤️.</string>
+    <string name="upgrade_screen_title">Získajte Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx nemá žiadne reklamy a nepredáva používateľské údaje. Moja práca je financovaná vami ❤️.</string>
     <string name="upgrade_screen_benefits_title">Výhody</string>
     <string name="upgrade_screen_benefits_body">• Čistenie aplikácií 💯\n• Plánované operácie ⏰\n• Ďalšie možnosti pre všetky nástroje ⚙️\n• Vaše vlastné pravidlá odstraňovania ✍️\n• Motivovaný vývojár 🧙\na ďalšie…</string>
     <string name="upgrade_screen_how_title">Možnosti</string>

@@ -114,7 +114,7 @@
     <string name="setup_shizuku_card_title">Shizuku</string>
     <string name="setup_shizuku_card_body">允許 SD 女僕使用 Shizuku，這樣就可以改善搜尋結果並啟用更多功能。</string>
     <string name="setup_shizuku_card_body2">如果 Shizuku 應用程式尚未在您的裝置上安裝，此設定將會無效。</string>
-    <string name="setup_shizuku_card_root_info">Shizuku 與 root 權限結合不會啟用額外功能，但可以提高可靠性。SD Maid 會將其作為後備方法使用。</string>
+    <string name="setup_shizuku_card_root_info">Shizuku 與 root 權限結合不會啟用額外功能，但可以提高可靠性。Cleanerx 會將其作為後備方法使用。</string>
     <string name="setup_shizuku_state_ready_label">Shizku 連結已就緒。</string>
     <string name="setup_shizuku_state_waiting_label">正在等候 Shizuku 連結。</string>
     <string name="setup_shizuku_enable_shizuku_use_label">使用 Shizuku (如果可用)</string>
@@ -148,7 +148,7 @@
     <string name="setup_inventory_card_title">應用程式清查</string>
     <string name="setup_inventory_card_body">SD 女僕需要知道您安裝了哪些應用程式，以找到不屬於任何已安裝應用程式的檔案。</string>
     <string name="setup_inventory_card_extra">找到一個名為「應用程式清單」或「查詢所有套件」的權限。</string>
-    <string name="setup_inventory_invalid_message">系統提供了一份無效的已安裝應用程式清單（例如，清單過少或缺失某些項目）。請前往系統設定，允許 SD Maid 存取「應用程式清單」。</string>
+    <string name="setup_inventory_invalid_message">系統提供了一份無效的已安裝應用程式清單（例如，清單過少或缺失某些項目）。請前往系統設定，允許 Cleanerx 存取「應用程式清單」。</string>
     <string name="dataarea_warningcard_empty_message">SD 女僕找不到任何可以掃描的資料區域，您完成設定了嗎？</string>
     <string name="dataarea_warningcard_label">資料區域</string>
     <string name="dataarea_warningcard_reload_action">重新載入資料區域</string>
@@ -574,7 +574,7 @@
     <string name="exclusion_option_allow_partial">允許部分相符</string>
     <string name="exclusion_option_ignore_casing">忽略大小寫</string>
     <string name="exclusion_editor_affected_tools_label">受影響的工具</string>
-    <string name="exclusion_editor_path_explanation">路徑排除可以防止 SD Maid 進一步處理任何符合的路徑。這適用於檔案、資料夾及子資料夾。</string>
+    <string name="exclusion_editor_path_explanation">路徑排除可以防止 Cleanerx 進一步處理任何符合的路徑。這適用於檔案、資料夾及子資料夾。</string>
     <string name="exclusion_editor_pkg_explanation">應用程式排除可以防止 SD 女僕進一步處理任何相符的套件。</string>
     <string name="exclusion_editor_segment_explanation">基於區段的排除類似於路徑排除，但允許部分相符，例如：「DCIM/Camera」排除「/sdcard/DCIM/Camera/photo.png」。</string>
     <string name="exclusion_editor_remove_confirmation_message">移除這個排除？</string>
@@ -600,11 +600,11 @@
     <string name="automation_error_screen_unavailable_title">螢幕無法使用</string>
     <string name="automation_error_screen_unavailable_body">作業已中止，因為螢幕無法使用 (例如顯示器已關閉或處於鎖定畫面)。</string>
     <string name="automation_error_compatibility_title">自動化相容性</string>
-    <string name="automation_error_compatibility_body">SD Maid 無法辨識螢幕佈局。如果這種情況持續發生，可能是因為您的語言或設定尚未完全支援。請檢查是否有更新，或聯絡我以便修復問題。</string>
+    <string name="automation_error_compatibility_body">Cleanerx 無法辨識螢幕佈局。如果這種情況持續發生，可能是因為您的語言或設定尚未完全支援。請檢查是否有更新，或聯絡我以便修復問題。</string>
     <string name="automation_error_timeout_title">自動化逾時</string>
-    <string name="automation_error_timeout_body">SD Maid 未在時間限制內完成所有步驟。如果這種情況持續發生，我可能需要為您的裝置調整應用程式。檢查更新或聯絡我，以便我修復它。</string>
+    <string name="automation_error_timeout_body">Cleanerx 未在時間限制內完成所有步驟。如果這種情況持續發生，我可能需要為您的裝置調整應用程式。檢查更新或聯絡我，以便我修復它。</string>
     <string name="automation_error_overlay_title">自動化覆蓋層</string>
-    <string name="automation_error_overlay_body">SD Maid 無法顯示自動化覆蓋層。檢查權限並嘗試重新啟動您的裝置。</string>
+    <string name="automation_error_overlay_body">Cleanerx 無法顯示自動化覆蓋層。檢查權限並嘗試重新啟動您的裝置。</string>
     <string name="history_label">歷史記錄</string>
     <string name="history_description">依照時間順序列出最近的動作和受影響的資料。</string>
     <string name="scheduler_label">排程器</string>
@@ -643,7 +643,7 @@
     <string name="scheduler_notification_result_failure_message">部分排程的工作失敗或發生錯誤，請嘗試手動執行。</string>
     <string name="scheduler_commands_after_schedule_label">排程後命令</string>
     <string name="scheduler_commands_after_schedule_desc">將會在排程結束後執行的 Android 殼層命令。</string>
-    <string name="scheduler_battery_optimization_hint">如果您在背景執行時遇到問題，請考慮為 SD Maid 停用電池最佳化。</string>
+    <string name="scheduler_battery_optimization_hint">如果您在背景執行時遇到問題，請考慮為 Cleanerx 停用電池最佳化。</string>
     <string name="updates_dashcard_title">有可用的更新</string>
     <string name="updates_dashcard_body">有可用的更新項目。您已安裝 %1$s，而最新版本為 %2$s。</string>
     <string name="translation_encourage_title">翻譯 SD 女僕</string>
@@ -658,23 +658,23 @@
     <string name="beta_version_indicator_desc">預發布版本會在啟動螢幕上顯示一條小緞帶。它們更新更頻繁，可能有更多功能，但也可能有更多錯誤。</string>
     <string name="review_app_review_action">評論</string>
     <string name="review_app_dismiss_action">稍後再說</string>
-    <string name="review_app_body">您想為 SD Maid 留下評論嗎？❤️</string>
+    <string name="review_app_body">您想為 Cleanerx 留下評論嗎？❤️</string>
     <string name="stats_label">歷史記錄</string>
     <plurals name="stats_dash_body_size">
         <item quantity="other">%s 已被釋放。</item>
     </plurals>
     <plurals name="stats_dash_body_count">
-        <item quantity="other">自從您邀請 SD Maid 到您的裝置以來，已處理 %s 項目。</item>
+        <item quantity="other">自從您邀請 Cleanerx 到您的裝置以來，已處理 %s 項目。</item>
     </plurals>
     <string name="stats_report_status_success">成功</string>
     <string name="stats_report_status_partial_success">部分成功</string>
     <string name="stats_report_status_partial_failure">失敗</string>
-    <string name="stats_settings_desc">設定 SD Maid 的統計數據、報告和資料保留。</string>
+    <string name="stats_settings_desc">設定 Cleanerx 的統計數據、報告和資料保留。</string>
     <string name="stats_settings_retention_category">保留</string>
     <string name="stats_settings_retention_reports_label">一般回報</string>
-    <string name="stats_settings_retention_reports_desc">刪除基本 SD Maid 操作報告前的天數。</string>
+    <string name="stats_settings_retention_reports_desc">刪除基本 Cleanerx 操作報告前的天數。</string>
     <string name="stats_settings_retention_paths_label">路徑詳細資料</string>
-    <string name="stats_settings_retention_paths_desc">保留 SD Maid 影響路徑詳細資料的天數。</string>
+    <string name="stats_settings_retention_paths_desc">保留 Cleanerx 影響路徑詳細資料的天數。</string>
     <plurals name="stats_settings_retention_x_days">
         <item quantity="other">%d 天</item>
     </plurals>

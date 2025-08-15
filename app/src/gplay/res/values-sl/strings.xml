@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE Pro</string>
+    <string name="app_name_upgraded">Cleanerx SE Pro</string>
     <string name="app_name_upgrade_postfix">Pro</string>
-    <string name="upgrade_feature_requires_pro">Zahteva SD Maid SE Pro.</string>
-    <string name="upgrades_dashcard_title">Nadgradi SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro nudi boljše rezultate, več funkcij in možnosti za napredne uporabnike.</string>
+    <string name="upgrade_feature_requires_pro">Zahteva Cleanerx SE Pro.</string>
+    <string name="upgrades_dashcard_title">Nadgradi Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro nudi boljše rezultate, več funkcij in možnosti za napredne uporabnike.</string>
     <string name="upgrades_dashcard_upgrade_action">Nadgradi</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play ni na voljo.</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid se ne more povezati z Googlom Play.  Ali je nameščen in posodobljen?  Ali ste prijavljeni v Googlov račun?  Poizkusite počistiti predpomnilnik programa Google Play in napravo ponovno zagnati.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx se ne more povezati z Googlom Play.  Ali je nameščen in posodobljen?  Ali ste prijavljeni v Googlov račun?  Poizkusite počistiti predpomnilnik programa Google Play in napravo ponovno zagnati.</string>
     <string name="upgrades_no_purchases_found_check_account">Nakup ni bil najden.  Ali uporabljate pravi račun?</string>
-    <string name="upgrade_screen_title">Dobi SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid je brez oglasov in ne prodaja uporabniških podatkov.  Moje delo financirajo uporabniki. ❤️</string>
+    <string name="upgrade_screen_title">Dobi Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx je brez oglasov in ne prodaja uporabniških podatkov.  Moje delo financirajo uporabniki. ❤️</string>
     <string name="upgrade_screen_benefits_title">Prednosti</string>
     <string name="upgrade_screen_benefits_body">• Čiščenje programov 💯\n• opravila po urniku ⏰\n• dodatne možnosti v vseh orodjih ⚙️\n• lastna pravila brisanja ✍️\n• motiviran razvijalec 🧙\nin več …</string>
     <string name="upgrade_screen_how_title">Možnosti</string>

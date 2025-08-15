@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> ingumsizi othembekile we-Android yakho, ukuyigcina ihlanzekile futhi icocekile.
+<i>Cleanerx 2/SE</i> ingumsizi othembekile we-Android yakho, ukuyigcina ihlanzekile futhi icocekile.
 
 Akekho umuntu ophelele futhi ne-Android ayiphelele.
 * Izinhlelo zokusebenza osuvele uzisusile zishiya okuthile ngemuva.
@@ -6,9 +6,9 @@ Akekho umuntu ophelele futhi ne-Android ayiphelele.
 * Isitoreji sakho siqoqa amafayela namafolda ongawaboni.
 * Izithombe eziphindwe kabili kugalari yakho.
 
-Masingaqhubeki lapha... Vumela i-SD Maid 2/SE ikusize!
+Masingaqhubeki lapha... Vumela i-Cleanerx 2/SE ikusize!
 
-I-SD Maid 2/SE iyi-app nomphathi wefayela ogxile ekwazini ukuthi yiziphi izinhlelo zokusebenza ezidale amafayela athile kudivayisi yakho. I-SD Maid 2/SE isesha idivayisi yakho futhi iqhathanisa amafayela nezinhlelo zokusebenza ezifakiwe ukuze ikunikeze izinketho zokukhulula indawo yesitoreji ngokuphepha.
+I-Cleanerx 2/SE iyi-app nomphathi wefayela ogxile ekwazini ukuthi yiziphi izinhlelo zokusebenza ezidale amafayela athile kudivayisi yakho. I-Cleanerx 2/SE isesha idivayisi yakho futhi iqhathanisa amafayela nezinhlelo zokusebenza ezifakiwe ukuze ikunikeze izinketho zokukhulula indawo yesitoreji ngokuphepha.
 
 ✨ Hlanza ngemva kokukhipha izinhlelo zokusebenza
 Uma izinhlelo zokusebenza zakha amafayela ngaphandle kwamafolda azo aqokiwe, amafayela angasala ngisho nangemva kokukhipha izinhlelo zokusebenza. Ithuluzi "Lokuthola Izinsalela" lithola izinsalela zohlelo lokusebenza, likutshele ukuthi zaziyiziphi izinhlelo zokusebenza, futhi likusize ukuzisusa.
@@ -30,11 +30,11 @@ Ukulanda okuphindwe kabili, izithombe ezithunyelwe ngezinkundla zokuxhumana noma
 
 Lolu hlelo lokusebenza alunazo izikhangiso. Ezinye izici zidinga ukuthuthukiswa okukhokhelwayo.
 
-I-SD Maid 2/SE ingumlandeli we-SD Maid 1/Legacy.
+I-Cleanerx 2/SE ingumlandeli we-Cleanerx 1/Legacy.
 Yenzelwe izinguqulo ezintsha ze-Android futhi igxile ekuhlanzeni.
 
 Lolu hlelo lokusebenza lunezici ozikhethela zona ezisebenzisa i-API Yesevisi Yokufinyeleleka ukuze zenze imisebenzi eyisicefe ngokuzenzakalelayo.
 Ngokusebenzisa i-API Yesevisi Yokufinyeleleka, lolu hlelo lokusebenza lungakuchofozela izinkinobho ukuze wenze imisebenzi kuzinhlelo zokusebenza eziningi, isb. ukususa ama-cache.
 Lolu hlelo lokusebenza alusebenzisi i-API Yesevisi Yokufinyeleleka ukuqoqa ulwazi.
 
-I-SD Maid 2/SE iyi-App yoMphathi Wefayela Nokuhlanza.
+I-Cleanerx 2/SE iyi-App yoMphathi Wefayela Nokuhlanza.

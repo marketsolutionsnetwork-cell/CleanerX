@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE Pro</string>
+    <string name="app_name_upgraded">Cleanerx SE Pro</string>
     <string name="app_name_upgrade_postfix">Pro</string>
-    <string name="upgrade_feature_requires_pro">Nangangailangan ng SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">I-upgrade ang SD Maid</string>
-    <string name="upgrades_dashcard_body">Ang SD Maid Pro ay nag-aalok ng mas mahusay na mga resulta, mas maraming mga feature, at mga opsyon para sa mga power user.</string>
+    <string name="upgrade_feature_requires_pro">Nangangailangan ng Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">I-upgrade ang Cleanerx</string>
+    <string name="upgrades_dashcard_body">Ang Cleanerx Pro ay nag-aalok ng mas mahusay na mga resulta, mas maraming mga feature, at mga opsyon para sa mga power user.</string>
     <string name="upgrades_dashcard_upgrade_action">I-upgrade</string>
     <string name="upgrades_gplay_unavailable_error_title">Ang Google Play ay kasalukoyang hindi magagamit</string>
-    <string name="upgrades_gplay_unavailable_error_description">Ang SD Maid ay hindi maka-konekta sa Google Play. Naka-installed ba ang Google Play at na-update? Naka-logged in ba ang iyong Google Account? Subukan ang paglilinis ng cache ng Google Play app at i-reboot ang iyong aparato.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Ang Cleanerx ay hindi maka-konekta sa Google Play. Naka-installed ba ang Google Play at na-update? Naka-logged in ba ang iyong Google Account? Subukan ang paglilinis ng cache ng Google Play app at i-reboot ang iyong aparato.</string>
     <string name="upgrades_no_purchases_found_check_account">Walang nahanap na mga binili. Ginagamit mo ba ang iyong tamang account?</string>
-    <string name="upgrade_screen_title">Kunin ang SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">Ang SD Maid ay walang mga ad at hindi nagbebenta ng data ng user. Ang aking trabaho ay pinopondohan mo ❤️.</string>
+    <string name="upgrade_screen_title">Kunin ang Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Ang Cleanerx ay walang mga ad at hindi nagbebenta ng data ng user. Ang aking trabaho ay pinopondohan mo ❤️.</string>
     <string name="upgrade_screen_benefits_title">Mga Benepisyo</string>
     <string name="upgrade_screen_benefits_body">• Paglilinis ng app 💯\n• Mga naka-iskedyul na operasyon ⏰\n• Mga karagdagang opsyon para sa lahat ng mga tool ⚙️\n• Ang iyong sariling mga panuntunan sa pagbura ✍️\n• Isang motivated na developer 🧙\nat marami pa…</string>
     <string name="upgrade_screen_how_title">Mga Opsyon</string>

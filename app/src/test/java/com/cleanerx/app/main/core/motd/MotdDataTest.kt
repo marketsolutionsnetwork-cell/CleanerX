@@ -46,7 +46,7 @@ class MotdDataTest : BaseTest() {
             [
                 {
                     "name": "motd-${locale.language}.json",
-                    "download_url": "${mockUrl}d4rken-org/sdmaid-se/main/motd/$flavor/$type/motd-${locale.language}.json",
+                    "download_url": "${mockUrl}d4rken-org/Cleanerx/main/motd/$flavor/$type/motd-${locale.language}.json",
                     "type": "file"
                 }
             ]

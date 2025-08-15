@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> er din Androids pålidelige assistent, der holder den ren og ryddelig.
+<i>Cleanerx 2/SE</i> er din Androids pålidelige assistent, der holder den ren og ryddelig.
 
 Ingen er perfekte – heller ikke Android.
 * Apps, du allerede har fjernet, efterlader noget.
@@ -6,9 +6,9 @@ Ingen er perfekte – heller ikke Android.
 * Dit lager fyldes med filer og mapper, du ikke kender.
 * Duplikerede fotos i dit galleri.
 
-Lad os ikke fortsætte her… Lad SD Maid 2/SE hjælpe dig!
+Lad os ikke fortsætte her… Lad Cleanerx 2/SE hjælpe dig!
 
-SD Maid 2/SE er en app- og filhåndtering, der er specialiseret i at identificere, hvilke apps der har oprettet bestemte filer på din enhed. SD Maid 2/SE søger på din enhed og sammenligner filer med installerede apps for at tilbyde sikre muligheder for at frigøre lagerplads.
+Cleanerx 2/SE er en app- og filhåndtering, der er specialiseret i at identificere, hvilke apps der har oprettet bestemte filer på din enhed. Cleanerx 2/SE søger på din enhed og sammenligner filer med installerede apps for at tilbyde sikre muligheder for at frigøre lagerplads.
 
 ✨ Ryd op efter afinstallation af apps
 Hvis apps opretter filer uden for deres tildelte mapper, kan filerne forblive, selv efter at apps er afinstalleret. Værktøjet "Ligfinder" finder app-rester, fortæller dig, hvilken app de tilhørte, og hjælper dig med at slette dem.
@@ -30,11 +30,11 @@ Duplikerede downloads, billeder sendt via sociale medier eller bare lignende bil
 
 Denne app er annoncefri. Nogle funktioner kræver en betalt opgradering.
 
-SD Maid 2/SE er efterfølgeren til SD Maid 1/Legacy.
+Cleanerx 2/SE er efterfølgeren til Cleanerx 1/Legacy.
 Optimeret til nyere Android-versioner og fokuseret på oprydning.
 
 Denne app har valgfrie funktioner, der bruger AccessibilityService API'en til at automatisere kedelige handlinger.
 Med AccessibilityService API'en kan denne app klikke på knapper for dig og udføre handlinger i flere apps, f.eks. slette cacher.
 Denne app bruger ikke AccessibilityService API'en til at indsamle oplysninger.
 
-SD Maid 2/SE er en filhåndterings- og oprydningsapp.
+Cleanerx 2/SE er en filhåndterings- og oprydningsapp.

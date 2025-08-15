@@ -109,7 +109,7 @@ class AccessChecker @Inject constructor() {
 //            !ApiHelper.hasAndroid11() && location.isPublic && storage.hasFlags(Storage.Flag.PRIMARY) -> {
 //                AccessType.NORMAL
 //            }
-//            // Restrict access to these, out of SD Maids scope to handle these correctly
+//            // Restrict access to these, out of Cleanerxs scope to handle these correctly
 ////            BLOCKED_FILESYSTEMS.contains(storage.mount.fileSystemType) -> {
 ////                AccessType.NONE
 ////            }

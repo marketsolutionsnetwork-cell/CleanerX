@@ -4,7 +4,7 @@ permalink: /changelog
 title: "Changelog"
 ---
 
-# Changelog for SD Maid 2/SE
+# Changelog for Cleanerx
 
 {% for release in site.github.releases %}
 

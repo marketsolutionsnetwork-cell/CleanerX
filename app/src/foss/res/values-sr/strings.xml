@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">Захтева SD Maid SE FOSS</string>
-    <string name="upgrades_dashcard_title">Надогради SD Maid</string>
+    <string name="upgrade_feature_requires_pro">Захтева Cleanerx SE FOSS</string>
+    <string name="upgrades_dashcard_title">Надогради Cleanerx</string>
     <string name="upgrades_dashcard_body">Откључај додатне функције и постани покровитељ да подржиш континуирани развој!</string>
     <string name="upgrades_dashcard_upgrade_action">Надогради</string>
-    <string name="upgrade_screen_title">Побољшај SD Maid</string>
-    <string name="upgrade_screen_preamble">SD Maid нема рекламе и не продаје корисничке податке. Континуирани развој је могућ само захваљујући вама.</string>
+    <string name="upgrade_screen_title">Побољшај Cleanerx</string>
+    <string name="upgrade_screen_preamble">Cleanerx нема рекламе и не продаје корисничке податке. Континуирани развој је могућ само захваљујући вама.</string>
     <string name="upgrade_screen_how_title">Како помоћи</string>
     <string name="upgrade_screen_how_body">Постаните покровитељ и спонзоришите развој! Додирните дугме испод да активирате све додатне функције и отворите мој GitHub Sponsors профил.</string>
     <string name="upgrade_screen_why_title">Ово ствара магију 🪄</string>

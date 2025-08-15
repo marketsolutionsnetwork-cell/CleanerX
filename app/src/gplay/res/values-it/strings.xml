@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE Pro</string>
+    <string name="app_name_upgraded">Cleanerx SE Pro</string>
     <string name="app_name_upgrade_postfix">Pro</string>
-    <string name="upgrade_feature_requires_pro">Richiede SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Aggiorna SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro offre risultati migliori, più funzioni e opzioni per gli utenti più esperti.</string>
+    <string name="upgrade_feature_requires_pro">Richiede Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Aggiorna Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro offre risultati migliori, più funzioni e opzioni per gli utenti più esperti.</string>
     <string name="upgrades_dashcard_upgrade_action">Aggiorna</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play non è disponibile</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid non può connettersi a Google Play. Controllare che Google Play sia installato e aggiornato, che il tuo account Google sia connesso. Prova a cancellare la cache dell\'app Google Play e riavviare il dispositivo.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx non può connettersi a Google Play. Controllare che Google Play sia installato e aggiornato, che il tuo account Google sia connesso. Prova a cancellare la cache dell\'app Google Play e riavviare il dispositivo.</string>
     <string name="upgrades_no_purchases_found_check_account">Nessun acquisto trovato. Stai usando l\'account corretto?</string>
-    <string name="upgrade_screen_title">Passa a SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid non contiene pubblicità e non vende i dati degli utenti. Il mio lavoro è finanziato dagli utenti ❤️.</string>
+    <string name="upgrade_screen_title">Passa a Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx non contiene pubblicità e non vende i dati degli utenti. Il mio lavoro è finanziato dagli utenti ❤️.</string>
     <string name="upgrade_screen_benefits_title">Vantaggi</string>
     <string name="upgrade_screen_benefits_body">• Pulizia delle app 💯\n• Attività programmate ⏰\n• Funzionalità aggiuntive per tutti i programmi ⚙️\n• Regole di pulizia personalizzabili ✍️\n• Uno sviluppatore motivato 🧙\ne tanto altro…</string>
     <string name="upgrade_screen_how_title">Opzioni</string>

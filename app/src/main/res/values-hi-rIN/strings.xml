@@ -73,7 +73,7 @@
     <string name="ui_previews_title">फ़ाइल पूर्वावलोकन</string>
     <string name="ui_previews_summary">सभी टूल्स (जैसे छवि और वीडियो थंबनेल) में फ़ाइल पूर्वावलोकन प्रदर्शित करें।</string>
     <string name="ui_language_override_label">ऐप भाषा</string>
-    <string name="ui_language_override_desc">आपकी सिस्टम की डिफ़ॉल्ट भाषा से स्वतंत्र, SD Maid के लिए एक अलग भाषा चुनें। वर्तमान में: %s</string>
+    <string name="ui_language_override_desc">आपकी सिस्टम की डिफ़ॉल्ट भाषा से स्वतंत्र, Cleanerx के लिए एक अलग भाषा चुनें। वर्तमान में: %s</string>
     <string name="settings_support_label">समर्थन</string>
     <string name="settings_support_description">प्रलेखन पढ़ें, मुद्दों की रिपोर्ट करें, दूसरों के साथ चैट करें या डिबग लॉग रिकॉर्ड करें।</string>
     <string name="documentation_label">दस्तावेजीकरण</string>
@@ -113,9 +113,9 @@
     <string name="setup_root_enable_root_use_label">यदि उपलब्ध है तब रूट तक पहुंच का उपयोग करें</string>
     <string name="setup_root_disable_root_use_label">रूट तक पहुंच का उपयोग न करें</string>
     <string name="setup_root_card_body2">केवल रूट किए गए उपकरणों पर उपलब्ध है। यदि आपने यह संशोधन नहीं किया है, तो आपका डिवाइस रूट नहीं किया गया है और इस सेटिंग का कोई प्रभाव नहीं पड़ता है।</string>
-    <string name="setup_shizuku_card_body">SD Maid को परिणामों में सुधार और सुविधाओं को सक्षम करने के लिए जहां संभव हो Shizuku का उपयोग करने की अनुमति दें।</string>
+    <string name="setup_shizuku_card_body">Cleanerx को परिणामों में सुधार और सुविधाओं को सक्षम करने के लिए जहां संभव हो Shizuku का उपयोग करने की अनुमति दें।</string>
     <string name="setup_shizuku_card_body2">यदि आपके डिवाइस पर Shizuku ऐप सेट अप नहीं है तो इस सेटिंग का कोई प्रभाव नहीं है।</string>
-    <string name="setup_shizuku_card_root_info">रूट एक्सेस के साथ Shizuku अतिरिक्त सुविधाएं सक्षम नहीं करता है, लेकिन यह विश्वसनीयता में सुधार करता है। SD Maid इसे फॉलबैक विधि के रूप में उपयोग करेगा।</string>
+    <string name="setup_shizuku_card_root_info">रूट एक्सेस के साथ Shizuku अतिरिक्त सुविधाएं सक्षम नहीं करता है, लेकिन यह विश्वसनीयता में सुधार करता है। Cleanerx इसे फॉलबैक विधि के रूप में उपयोग करेगा।</string>
     <string name="setup_shizuku_state_ready_label">Shizuku लिंक तैयार है।</string>
     <string name="setup_shizuku_state_waiting_label">Shizuku के साथ लिंक की प्रतीक्षा में।</string>
     <string name="setup_shizuku_enable_shizuku_use_label">यदि उपलब्ध हो तो Shizuku का उपयोग करें</string>
@@ -131,7 +131,7 @@
     <string name="setup_notification_hint">सूचनाओं का संयम से उपयोग किया जाता है 🤞</string>
     <string name="setup_feature_requires_additional_setup_x">इस सुविधा के लिए अतिरिक्त सेटअप आइटम पूरे करने की आवश्यकता है: %s</string>
     <string name="setup_acs_card_title">अभिगम्यता सेवा</string>
-    <string name="setup_acs_card_body">SD Maid की पहुंच सेवा ऐप्स को स्वचालित रूप से साफ़ करने के लिए उपयोग की जाती है।</string>
+    <string name="setup_acs_card_body">Cleanerx की पहुंच सेवा ऐप्स को स्वचालित रूप से साफ़ करने के लिए उपयोग की जाती है।</string>
     <string name="setup_acs_card_body2">SD मेड आपकी सहमति के बिना अभिगम्यता सेवा का उपयोग नहीं करेगी, सक्रिय होने पर हमेशा एक प्रमुख (रद्द करने योग्य) संकेतक प्रदर्शित करेगी और जानकारी एकत्र करने के लिए इसका उपयोग नहीं करेगी।</string>
     <string name="setup_acs_state_enabled">अभिगम्यता सेवा सक्षम है</string>
     <string name="setup_acs_state_disabled">अभिगम्यता सेवा अक्षम है</string>
@@ -149,7 +149,7 @@
     <string name="setup_inventory_card_title">ऐप सूची</string>
     <string name="setup_inventory_card_body">स्थापित ऐप्स और डेटा क्षेत्रों की सूची बनाई जा रही है।</string>
     <string name="setup_inventory_card_extra">\"App list\" या \"Query all packages\" नामक अनुमति देखें।</string>
-    <string name="setup_inventory_invalid_message">सिस्टम ने इंस्टॉल किए गए ऐप्स की एक अमान्य सूची प्रदान की (जैसे बहुत कम या कुछ गुम थे)। सिस्टम सेटिंग्स में जाएं और SD Maid को \"App list\" तक पहुंच की अनुमति दें।</string>
+    <string name="setup_inventory_invalid_message">सिस्टम ने इंस्टॉल किए गए ऐप्स की एक अमान्य सूची प्रदान की (जैसे बहुत कम या कुछ गुम थे)। सिस्टम सेटिंग्स में जाएं और Cleanerx को \"App list\" तक पहुंच की अनुमति दें।</string>
     <string name="dataarea_warningcard_empty_message">SD मेड को ऐसा कोई डेटा क्षेत्र नहीं मिला जिसे स्कैन किया जा सके। क्या आपने सेटअप पूरा किया?</string>
     <string name="dataarea_warningcard_label">भंडारण क्षेत्र</string>
     <string name="dataarea_warningcard_reload_action">भंडारण क्षेत्रों को पुनः लोड करें</string>
@@ -595,8 +595,8 @@
     <string name="exclusion_option_allow_partial">आंशिक मिलान की अनुमति दें</string>
     <string name="exclusion_option_ignore_casing">आवरण पर ध्यान न दें</string>
     <string name="exclusion_editor_affected_tools_label">प्रभावित उपकरण</string>
-    <string name="exclusion_editor_path_explanation">पथ आधारित बहिष्करण SD Maid को किसी भी मैचिंग पथ को प्रोसेस करने से रोकता है।</string>
-    <string name="exclusion_editor_pkg_explanation">एक ऐप अपवर्जन SD Maid को किसी भी मैचिंग पैकेज को प्रोसेस करने से रोकता है।</string>
+    <string name="exclusion_editor_path_explanation">पथ आधारित बहिष्करण Cleanerx को किसी भी मैचिंग पथ को प्रोसेस करने से रोकता है।</string>
+    <string name="exclusion_editor_pkg_explanation">एक ऐप अपवर्जन Cleanerx को किसी भी मैचिंग पैकेज को प्रोसेस करने से रोकता है।</string>
     <string name="exclusion_editor_segment_explanation">खंड आधारित अपवर्जन पथ बहिष्करण के समान है लेकिन आंशिक मिलान की अनुमति देता है। उदाहरण: \"DCIM/Camera\" में \"/sdcard/DCIM/Camera/photo.png\" शामिल नहीं है।</string>
     <string name="exclusion_editor_remove_confirmation_message">इस अपवर्जन को निकालें?</string>
     <string name="exclusion_editor_unsaved_confirmation_message">आपके परिवर्तन सहेजे नहीं गए हैं!</string>
@@ -610,7 +610,7 @@
         <item quantity="other">%d नए बहिष्करण</item>
     </plurals>
     <string name="exclusion_show_defaults_action">डिफ़ॉल्ट दिखाएं</string>
-    <string name="automation_accessibility_service_description">विशेष पहुंच आवश्यकताओं वाले उपयोगकर्ता इस सेवा को सक्षम कर सकते हैं ताकि SD Maid उन कार्यों को स्वचालित कर सके जिन्हें अन्यथा थकाऊ मैन्युअल उपयोगकर्ता इंटरेक्शन की आवश्यकता होगी (जैसे कैश मिटाना)।\n\nउदाहरण: यदि आप SD Maid को कई ऐप्स को रोकने का निर्देश देते हैं तो SD Maid इस सेवा का उपयोग करके प्रत्येक ऐप की सेटिंग्स स्क्रीन खोल सकता है, \'Force Stop\' बटन ढूंढ सकता है और उसे टैप कर सकता है।\n\nSD Maid हमेशा इस सेवा के उपयोग को स्पष्ट रूप से दिखाएगा और उपयोगकर्ता को तुरंत किसी भी इंटरेक्शन को रद्द करने का आसान तरीका प्रदान करेगा।\n\nउपयोगकर्ता की पूर्व स्वीकृति के बिना कोई कार्रवाई नहीं की जाएगी। इस सेवा को किसी भी समय बिना किसी प्रतिकूल प्रभाव के फिर से अक्षम किया जा सकता है।</string>
+    <string name="automation_accessibility_service_description">विशेष पहुंच आवश्यकताओं वाले उपयोगकर्ता इस सेवा को सक्षम कर सकते हैं ताकि Cleanerx उन कार्यों को स्वचालित कर सके जिन्हें अन्यथा थकाऊ मैन्युअल उपयोगकर्ता इंटरेक्शन की आवश्यकता होगी (जैसे कैश मिटाना)।\n\nउदाहरण: यदि आप Cleanerx को कई ऐप्स को रोकने का निर्देश देते हैं तो Cleanerx इस सेवा का उपयोग करके प्रत्येक ऐप की सेटिंग्स स्क्रीन खोल सकता है, \'Force Stop\' बटन ढूंढ सकता है और उसे टैप कर सकता है।\n\nCleanerx हमेशा इस सेवा के उपयोग को स्पष्ट रूप से दिखाएगा और उपयोगकर्ता को तुरंत किसी भी इंटरेक्शन को रद्द करने का आसान तरीका प्रदान करेगा।\n\nउपयोगकर्ता की पूर्व स्वीकृति के बिना कोई कार्रवाई नहीं की जाएगी। इस सेवा को किसी भी समय बिना किसी प्रतिकूल प्रभाव के फिर से अक्षम किया जा सकता है।</string>
     <string name="automation_screenoverlay_explanation">SD मेड आपके डिवाइस के साथ सहभागिता कर रही है। एक ही समय में स्क्रीन का उपयोग करना संभव नहीं है। ऑपरेशन समाप्त होने तक प्रतीक्षा करें या इसे रद्द करें।</string>
     <string name="automation_active_title">SD मेड कार्य कर रही है</string>
     <string name="automation_error_no_consent_title">स्वचालन त्रुटि</string>
@@ -622,11 +622,11 @@
     <string name="automation_error_screen_unavailable_title">स्क्रीन अनुपलब्ध</string>
     <string name="automation_error_screen_unavailable_body">ऑपरेशन रद्द कर दिया गया क्योंकि स्क्रीन अनुपलब्ध हो गई (जैसे डिस्प्ले बंद या लॉकस्क्रीन सक्रिय)।</string>
     <string name="automation_error_compatibility_title">स्वचालन संगतता</string>
-    <string name="automation_error_compatibility_body">SD Maid स्क्रीन लेआउट का पता नहीं लगा सका। यदि यह होता रहता है, तो आपकी भाषा या सेटअप पूरी तरह से समर्थित नहीं हो सकती है। अपडेट की जांच करें या मुझसे संपर्क करें ताकि मैं इसे ठीक कर सकूं।</string>
+    <string name="automation_error_compatibility_body">Cleanerx स्क्रीन लेआउट का पता नहीं लगा सका। यदि यह होता रहता है, तो आपकी भाषा या सेटअप पूरी तरह से समर्थित नहीं हो सकती है। अपडेट की जांच करें या मुझसे संपर्क करें ताकि मैं इसे ठीक कर सकूं।</string>
     <string name="automation_error_timeout_title">स्वचालन समयसीमा</string>
-    <string name="automation_error_timeout_body">SD Maid ने समय सीमा के भीतर सभी चरण पूरे नहीं किए। यदि यह होता रहता है, तो मुझे आपके डिवाइस के लिए ऐप को समायोजित करने की आवश्यकता हो सकती है। अपडेट की जांच करें या मुझसे संपर्क करें ताकि मैं इसे ठीक कर सकूं।</string>
+    <string name="automation_error_timeout_body">Cleanerx ने समय सीमा के भीतर सभी चरण पूरे नहीं किए। यदि यह होता रहता है, तो मुझे आपके डिवाइस के लिए ऐप को समायोजित करने की आवश्यकता हो सकती है। अपडेट की जांच करें या मुझसे संपर्क करें ताकि मैं इसे ठीक कर सकूं।</string>
     <string name="automation_error_overlay_title">स्वचालन ओवरले</string>
-    <string name="automation_error_overlay_body">SD Maid स्वचालन ओवरले नहीं दिखा सका। अनुमतियों की जांच करें और अपना डिवाइस रीबूट करने का प्रयास करें।</string>
+    <string name="automation_error_overlay_body">Cleanerx स्वचालन ओवरले नहीं दिखा सका। अनुमतियों की जांच करें और अपना डिवाइस रीबूट करने का प्रयास करें।</string>
     <string name="history_label">इतिहास</string>
     <string name="history_description">हाल की कार्रवाइयों और प्रभावित डेटा की कालानुक्रमिक सूची।</string>
     <string name="scheduler_label">समयबद्धक सारणी</string>
@@ -653,11 +653,11 @@
     <string name="scheduler_inaccurate_execution_hint">अपेक्षित निष्पादन समय अनुमानित हैं। यदि यह बैटरी की बचत करता है तब परिसंख्या में देरी हो सकती है या उसमें तेजी आ सकती है।</string>
     <string name="scheduler_no_active_schedules_subtitle">कोई सक्रिय कार्यक्रम नहीं है</string>
     <string name="scheduler_setting_nopowersaving_title">कम बैटरी पर रहने दें</string>
-    <string name="scheduler_setting_nopowersaving_summary">यदि SD Maid बैटरी अनुकूलन से छूट प्राप्त है तो शेड्यूल का निष्पादन अधिक विश्वसनीय है।</string>
+    <string name="scheduler_setting_nopowersaving_summary">यदि Cleanerx बैटरी अनुकूलन से छूट प्राप्त है तो शेड्यूल का निष्पादन अधिक विश्वसनीय है।</string>
     <string name="scheduler_setting_charging_title">चार्ज नहीं होने पर छोड़ें</string>
     <string name="scheduler_setting_charging_summary">यदि डिवाइस चार्ज नहीं हो रहा है, तो शेड्यूल किया गया निष्पादन छोड़ दिया जाएगा।</string>
     <string name="scheduler_setting_automation_title">अभिगम्यता सेवा</string>
-    <string name="scheduler_setting_automation_summary">उन कार्रवाइयों को शामिल करें जो एक्सेसिबिलिटी सेवा का उपयोग करती हैं। इसके लिए आवश्यक है कि कार्य निष्पादित होने पर SD Maid आपकी स्क्रीन से बातचीत कर सके (यानी यह अनलॉक है)।</string>
+    <string name="scheduler_setting_automation_summary">उन कार्रवाइयों को शामिल करें जो एक्सेसिबिलिटी सेवा का उपयोग करती हैं। इसके लिए आवश्यक है कि कार्य निष्पादित होने पर Cleanerx आपकी स्क्रीन से बातचीत कर सके (यानी यह अनलॉक है)।</string>
     <string name="scheduler_notification_channel_label">शेड्यूलर</string>
     <string name="scheduler_notification_title">शेड्यूल किया गया कार्य</string>
     <string name="scheduler_notification_message">निष्पादित किया जा रहा है: \"%s\"</string>
@@ -666,7 +666,7 @@
     <string name="scheduler_notification_result_failure_message">कुछ शेड्यूल किए गए कार्य असफल हुए या त्रुटियों का सामना करना पड़ा। उन्हें मैन्युअल रूप से चलाने का प्रयास करें।</string>
     <string name="scheduler_commands_after_schedule_label">पोस्ट-शेड्यूल कमांड</string>
     <string name="scheduler_commands_after_schedule_desc">Android शेल कमांड जो एक शेड्यूल के अंत में निष्पादित की जाएंगी।</string>
-    <string name="scheduler_battery_optimization_hint">यदि आप बैकग्राउंड निष्पादन के साथ समस्याओं का सामना करते हैं तो SD Maid के लिए बैटरी अनुकूलन अक्षम करने पर विचार करें।</string>
+    <string name="scheduler_battery_optimization_hint">यदि आप बैकग्राउंड निष्पादन के साथ समस्याओं का सामना करते हैं तो Cleanerx के लिए बैटरी अनुकूलन अक्षम करने पर विचार करें।</string>
     <string name="updates_dashcard_title">अद्यतन उपलब्ध है</string>
     <string name="updates_dashcard_body">एक अद्यतन उपलब्ध है। आपके पास %1$s है और नवीनतम संस्करण %2$s है।</string>
     <string name="translation_encourage_title">SD मेड का अनुवाद करें</string>
@@ -677,30 +677,30 @@
     <string name="motd_setting_enabled_label">डेवलपर संदेश</string>
     <string name="motd_setting_enabled_explanation">डैशबोर्ड पर डेवलपर संदेश दिखाएं।</string>
     <string name="updatecheck_setting_enabled_label">अपडेट जांच</string>
-    <string name="updatecheck_setting_enabled_explanation">SD Maid को अपडेट की जांच करने की अनुमति दें ताकि आपको पता चल सके कि कोई नया संस्करण उपलब्ध है या नहीं।</string>
+    <string name="updatecheck_setting_enabled_explanation">Cleanerx को अपडेट की जांच करने की अनुमति दें ताकि आपको पता चल सके कि कोई नया संस्करण उपलब्ध है या नहीं।</string>
     <string name="device_settings_category">डिवाइस सेटिंग्स</string>
     <string name="beta_version_indicator_desc">प्री-रिलीज़ संस्करण प्रारंभ स्क्रीन पर एक छोटा रिबन प्रदर्शित करते हैं। वे अधिक बार अपडेट किए जाते हैं, उनमें अधिक सुविधाएं हो सकती हैं, लेकिन अधिक बग भी हो सकते हैं।</string>
     <string name="review_app_review_action">समीक्षा करें</string>
     <string name="review_app_dismiss_action">शायद बाद में</string>
-    <string name="review_app_body">क्या आप SD Maid को एक समीक्षा देना चाहेंगे? ❤️</string>
+    <string name="review_app_body">क्या आप Cleanerx को एक समीक्षा देना चाहेंगे? ❤️</string>
     <string name="stats_label">इतिहास</string>
     <plurals name="stats_dash_body_size">
         <item quantity="one">%s मुक्त किया गया है।</item>
         <item quantity="other">%s मुक्त किए गए हैं।</item>
     </plurals>
     <plurals name="stats_dash_body_count">
-        <item quantity="one">SD Maid को आपके डिवाइस में आमंत्रित करने के बाद से %s आइटम प्रोसेस किया गया।</item>
-        <item quantity="other">SD Maid को आपके डिवाइस में आमंत्रित करने के बाद से %s आइटम प्रोसेस किए गए।</item>
+        <item quantity="one">Cleanerx को आपके डिवाइस में आमंत्रित करने के बाद से %s आइटम प्रोसेस किया गया।</item>
+        <item quantity="other">Cleanerx को आपके डिवाइस में आमंत्रित करने के बाद से %s आइटम प्रोसेस किए गए।</item>
     </plurals>
     <string name="stats_report_status_success">सफलता</string>
     <string name="stats_report_status_partial_success">आंशिक सफलता</string>
     <string name="stats_report_status_partial_failure">असफलता</string>
-    <string name="stats_settings_desc">SD Maid के आंकड़े, रिपोर्ट और डेटा प्रतिधारण को कॉन्फ़िगर करें।</string>
+    <string name="stats_settings_desc">Cleanerx के आंकड़े, रिपोर्ट और डेटा प्रतिधारण को कॉन्फ़िगर करें।</string>
     <string name="stats_settings_retention_category">प्रतिधारण</string>
     <string name="stats_settings_retention_reports_label">सामान्य रिपोर्ट</string>
-    <string name="stats_settings_retention_reports_desc">बुनियादी SD Maid ऑपरेशन रिपोर्ट मिटाने से पहले दिनों की संख्या।</string>
+    <string name="stats_settings_retention_reports_desc">बुनियादी Cleanerx ऑपरेशन रिपोर्ट मिटाने से पहले दिनों की संख्या।</string>
     <string name="stats_settings_retention_paths_label">विस्तृत पथ जानकारी</string>
-    <string name="stats_settings_retention_paths_desc">SD Maid द्वारा प्रभावित पथों के बारे में विवरण रखने के दिनों की संख्या।</string>
+    <string name="stats_settings_retention_paths_desc">Cleanerx द्वारा प्रभावित पथों के बारे में विवरण रखने के दिनों की संख्या।</string>
     <plurals name="stats_settings_retention_x_days">
         <item quantity="one">%d दिन</item>
         <item quantity="other">%d दिन</item>

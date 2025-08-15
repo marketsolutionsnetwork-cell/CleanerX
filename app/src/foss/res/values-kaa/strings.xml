@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE FOSS</string>
+    <string name="app_name_upgraded">Cleanerx SE FOSS</string>
     <string name="app_name_upgrade_postfix">FOSS</string>
-    <string name="upgrade_feature_requires_pro">SD Maid SE FOSS kerek</string>
-    <string name="upgrades_dashcard_title">SD Maid-ti jańalaw</string>
+    <string name="upgrade_feature_requires_pro">Cleanerx SE FOSS kerek</string>
+    <string name="upgrades_dashcard_title">Cleanerx-ti jańalaw</string>
     <string name="upgrades_dashcard_body">Qosımsha mümkinliklerdi ashıń hám uzlıksız rawajlanıwdı qollap-quwatlawshı úshin homiyshı bolıń!</string>
     <string name="upgrades_dashcard_upgrade_action">Jańalaw</string>
-    <string name="upgrade_screen_title">SD Maid-ti jaqsılaw</string>
-    <string name="upgrade_screen_preamble">SD Maid-te jaríyalar joq hám paydalanıwshı maǵlıwmatların satpaydı. Uzlıksız rawajlanıw tek sizdiń arqalı múmkin.</string>
+    <string name="upgrade_screen_title">Cleanerx-ti jaqsılaw</string>
+    <string name="upgrade_screen_preamble">Cleanerx-te jaríyalar joq hám paydalanıwshı maǵlıwmatların satpaydı. Uzlıksız rawajlanıw tek sizdiń arqalı múmkin.</string>
     <string name="upgrade_screen_how_title">Járdem beriwdiń jolı</string>
     <string name="upgrade_screen_how_body">Homiyshı bolıń hám rawajlanıwdı sponsorlaw qılıń! Barlıq qosımsha mümkinliklerdi faallastırıw hám meniń GitHub Sponsors profilimdi ashıw úshin tómendegi túymeshikti basıń.</string>
     <string name="upgrade_screen_why_title">Bul tılsım qıladı 🪄</string>

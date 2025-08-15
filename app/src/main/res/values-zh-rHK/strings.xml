@@ -71,7 +71,7 @@
     <string name="ui_previews_title">檔案預覽</string>
     <string name="ui_previews_summary">在所有工具中顯示檔案預覽 (例如圖像和影片縮圖)</string>
     <string name="ui_language_override_label">應用程式語言</string>
-    <string name="ui_language_override_desc">為 SD Maid 選擇不同的語言，獨立於您系統的預設語言。目前：%s</string>
+    <string name="ui_language_override_desc">為 Cleanerx 選擇不同的語言，獨立於您系統的預設語言。目前：%s</string>
     <string name="settings_support_label">支援</string>
     <string name="settings_support_description">閱讀文件、回報問題、與其他使用者聊天或記錄偵錯記錄。</string>
     <string name="documentation_label">文件</string>

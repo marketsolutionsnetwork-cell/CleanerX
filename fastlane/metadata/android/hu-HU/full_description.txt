@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> az Androidod megbízható asszisztense, hogy tisztán és rendben tartsa azt.
+<i>Cleanerx 2/SE</i> az Androidod megbízható asszisztense, hogy tisztán és rendben tartsa azt.
 
 Semmi sem tökéletes, még az Android sem.
 * Az eltávolított alkalmazásaid hagynak maguk után valamit.
@@ -6,9 +6,9 @@ Semmi sem tökéletes, még az Android sem.
 * A tárhelyre ismeretlen fájlok és mappák gyűlnek össze.
 * Duplikált fényképek a galériában.
 
-Ne is folytassuk... Hagyd, hogy az SD Maid 2/SE segítsen!
+Ne is folytassuk... Hagyd, hogy az Cleanerx 2/SE segítsen!
 
-Az SD Maid 2/SE egy olyan alkalmazás- és fájlkezelő, amely arra specializálódott, hogy tudja, mely alkalmazások hoztak létre bizonyos fájlokat a készüléken. Az SD Maid 2/SE átkutatja a készüléket, és összehasonlítja a fájlokat a telepített alkalmazásokkal, hogy lehetőségeket kínáljon a tárhely biztonságos felszabadítására.
+Az Cleanerx 2/SE egy olyan alkalmazás- és fájlkezelő, amely arra specializálódott, hogy tudja, mely alkalmazások hoztak létre bizonyos fájlokat a készüléken. Az Cleanerx 2/SE átkutatja a készüléket, és összehasonlítja a fájlokat a telepített alkalmazásokkal, hogy lehetőségeket kínáljon a tárhely biztonságos felszabadítására.
 
 ✨ Alkalmazások eltávolítása utáni tisztítás
 Ha az alkalmazások a kijelölt mappákon kívül hoznak létre fájlokat, akkor a fájlok az alkalmazások eltávolítása után is megmaradhatnak. A „MaradványSzűrő” eszköz megtalálja az alkalmazásmaradványokat, és megmondja, hogy melyik alkalmazáshoz tartoztak, és segít törölni őket.
@@ -30,11 +30,11 @@ Duplikált letöltések, közösségi médián keresztül küldött fotók vagy 
 
 Ez az alkalmazás hirdetésmentes. Egyes funkciók fizetős frissítést igényelnek.
 
-Az SD Maid 2/SE az SD Maid 1/Legacy utódja.
+Az Cleanerx 2/SE az Cleanerx 1/Legacy utódja.
 Újabb Android-verziókra optimalizálva, és a tisztításra összpontosítva.
 
 Ez az alkalmazás opcionális funkciókkal rendelkezik, amelyek az AccessibilityService API-t használják az unalmas műveletek automatizálására.
 Az AccessibilityService API használatával ez az alkalmazás gombokra kattintva több alkalmazáson is végezhet műveleteket, pl. gyorsítótárak törlése.
 Ez az alkalmazás nem használja az AccessibilityService API-t az információgyűjtéshez.
 
-Az SD Maid 2/SE egy fájlkezelő és tisztító alkalmazás.
+Az Cleanerx 2/SE egy fájlkezelő és tisztító alkalmazás.

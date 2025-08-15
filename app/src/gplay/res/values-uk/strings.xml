@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE Pro</string>
+    <string name="app_name_upgraded">Cleanerx SE Pro</string>
     <string name="app_name_upgrade_postfix">Pro</string>
-    <string name="upgrade_feature_requires_pro">Потрібен SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Апґрейд SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro пропонує кращі результати, більше функцій і опції для досвідчених користувачів.</string>
+    <string name="upgrade_feature_requires_pro">Потрібен Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Апґрейд Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro пропонує кращі результати, більше функцій і опції для досвідчених користувачів.</string>
     <string name="upgrades_dashcard_upgrade_action">Апґрейд</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play недоступний</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid не може підключитися до Google Play. Чи встановлено та оновлено Google Play? Ви ввійшли до свого облікового запису Google? Спробуйте очистити кеш додатку Google Play і перезавантажити пристрій.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx не може підключитися до Google Play. Чи встановлено та оновлено Google Play? Ви ввійшли до свого облікового запису Google? Спробуйте очистити кеш додатку Google Play і перезавантажити пристрій.</string>
     <string name="upgrades_no_purchases_found_check_account">Покупки не знайдено. Ви використовуєте правильний обліковий запис?</string>
-    <string name="upgrade_screen_title">Отримати SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid не має реклами та не продає дані користувачів. Моя робота фінансується вами ❤️.</string>
+    <string name="upgrade_screen_title">Отримати Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx не має реклами та не продає дані користувачів. Моя робота фінансується вами ❤️.</string>
     <string name="upgrade_screen_benefits_title">Переваги</string>
     <string name="upgrade_screen_benefits_body">• Очищення додатків 💯\n• Операції по розкладу ⏰\n• Додаткові опції для всіх інструментів ⚙️\n• Ваші власні правила видалення ✍️\n• Мотивований розробник 🧙\nі не тільки…</string>
     <string name="upgrade_screen_how_title">Параметри</string>

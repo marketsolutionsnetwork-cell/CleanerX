@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">Nepieciešams SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Uzlabot SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro piedāvā labākus rezultātus, vairāk funkciju un iespējas pieredzējušiem lietotājiem.</string>
+    <string name="upgrade_feature_requires_pro">Nepieciešams Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Uzlabot Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro piedāvā labākus rezultātus, vairāk funkciju un iespējas pieredzējušiem lietotājiem.</string>
     <string name="upgrades_dashcard_upgrade_action">Uzlabot</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play nav pieejams</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid nevar izveidot savienojumu ar Google Play. Vai Google Play ir instalēts un atjaunināts? Vai jūsu Google konts ir pieteicies? Mēģiniet notīrīt Google Play lietotnes kešatmiņu un restartēt ierīci.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx nevar izveidot savienojumu ar Google Play. Vai Google Play ir instalēts un atjaunināts? Vai jūsu Google konts ir pieteicies? Mēģiniet notīrīt Google Play lietotnes kešatmiņu un restartēt ierīci.</string>
     <string name="upgrades_no_purchases_found_check_account">Pirkumi nav atrasti. Vai izmantojat pareizo kontu?</string>
-    <string name="upgrade_screen_title">Iegūstiet SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid nav reklāmu un nepārdod lietotāju datus. Mans darbs tiek finansēts no jūsu puses ❤️.</string>
+    <string name="upgrade_screen_title">Iegūstiet Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx nav reklāmu un nepārdod lietotāju datus. Mans darbs tiek finansēts no jūsu puses ❤️.</string>
     <string name="upgrade_screen_benefits_title">Priekšrocības</string>
     <string name="upgrade_screen_benefits_body">• Lietotņu tīrīšana 💯\n• Ieplānotas darbības ⏰\n• Papildu opcijas visiem rīkiem ⚙️\n• Jūsu dzēšanas noteikumi ✍️\n• Motivēts izstrādātājs 🧙\nun vēl vairāk…</string>
     <string name="upgrade_screen_how_title">Opcijas</string>

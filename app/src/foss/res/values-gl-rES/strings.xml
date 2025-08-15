@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">Require SD Maid SE FOSS</string>
-    <string name="upgrades_dashcard_title">Actualizar SD Maid</string>
+    <string name="upgrade_feature_requires_pro">Require Cleanerx SE FOSS</string>
+    <string name="upgrades_dashcard_title">Actualizar Cleanerx</string>
     <string name="upgrades_dashcard_body">Desbloquea características adicionais e convértete en mecenas para apoiar o desenvolvemento continuo!</string>
     <string name="upgrades_dashcard_upgrade_action">Actualizar</string>
-    <string name="upgrade_screen_title">Mellorar SD Maid</string>
-    <string name="upgrade_screen_preamble">SD Maid non ten anuncios e non vende datos de usuario. O desenvolvemento continuo só é posible grazas a ti.</string>
+    <string name="upgrade_screen_title">Mellorar Cleanerx</string>
+    <string name="upgrade_screen_preamble">Cleanerx non ten anuncios e non vende datos de usuario. O desenvolvemento continuo só é posible grazas a ti.</string>
     <string name="upgrade_screen_how_title">Como axudar</string>
     <string name="upgrade_screen_how_body">Convértete en mecenas e patrocina o desenvolvemento! Toca o botón de abaixo para activar todas as características extra e abrir o meu perfil de GitHub Sponsors.</string>
     <string name="upgrade_screen_why_title">Isto conxura 🪄</string>

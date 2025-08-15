@@ -1,6 +1,6 @@
 # AI Translation Tooling
 
-AI-assisted translation workflow for SD Maid SE Android application with 64+ supported languages.
+AI-assisted translation workflow for Cleanerx SE Android application with 64+ supported languages.
 
 ## Quick Start
 
@@ -117,7 +117,7 @@ When using AI tools (ChatGPT, Claude, etc.) to translate the batch files:
 ```
 Please translate the following Android app strings from English to [LANGUAGE]. 
 
-Context: This is for "SD Maid SE", an Android storage cleaning application. 
+Context: This is for "Cleanerx SE", an Android storage cleaning application. 
 
 For each entry, please:
 1. Add a "translated_text" field for string entries

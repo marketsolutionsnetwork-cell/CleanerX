@@ -745,7 +745,7 @@ class APathExtensionTest : BaseTest() {
         }
     }
 
-    // https://github.com/d4rken-org/sdmaid-se/issues/1100
+    // https://github.com/d4rken-org/Cleanerx/issues/1100
     @Test fun `remove prefix SAF - issue 1100`() {
         val searchpath: APath = SAFPath.build(treeUri)
         val path: APath = SAFPath.build(treeUri, "nextcloud", "folder")

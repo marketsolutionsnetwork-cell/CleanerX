@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> ir jūsu Android uzticamais palīgs, lai uzturētu to tīru un kārtīgu.
+<i>Cleanerx 2/SE</i> ir jūsu Android uzticamais palīgs, lai uzturētu to tīru un kārtīgu.
 
 Neviens nav ideāls, un arī Android nav.
 * Lietotnes, kuras jau esat noņēmis, atstāj kaut ko aiz sevis.
@@ -6,9 +6,9 @@ Neviens nav ideāls, un arī Android nav.
 * Jūsu krātuve vāc failus un mapes, kuras jūs neatpazīstat.
 * Dublētas fotogrāfijas jūsu galerijā.
 
-Neturpināsim šeit… Ļaujiet SD Maid 2/SE jums palīdzēt!
+Neturpināsim šeit… Ļaujiet Cleanerx 2/SE jums palīdzēt!
 
-SD Maid 2/SE ir lietotņu un failu pārvaldnieks, kas specializējas zināšanās par to, kuras lietotnes ir izveidojušas konkrētus failus jūsu ierīcē. SD Maid 2/SE meklē jūsu ierīcē un salīdzina failus ar instalētajām lietotnēm, lai piedāvātu iespējas droši atbrīvot krātuves vietu.
+Cleanerx 2/SE ir lietotņu un failu pārvaldnieks, kas specializējas zināšanās par to, kuras lietotnes ir izveidojušas konkrētus failus jūsu ierīcē. Cleanerx 2/SE meklē jūsu ierīcē un salīdzina failus ar instalētajām lietotnēm, lai piedāvātu iespējas droši atbrīvot krātuves vietu.
 
 ✨ Sakopiet pēc lietotņu atinstalēšanas
 Ja lietotnes izveido failus ārpus tām paredzētajām mapēm, faili var palikt pat pēc lietotņu atinstalēšanas. Rīks "CorpseFinder" (Mirstošo failu meklētājs) atrod lietotņu paliekas, norāda, kurai lietotnei tās piederēja, un palīdz tās izdzēst.
@@ -30,11 +30,11 @@ Dublētas lejupielādes, sociālajos medijos nosūtītas fotogrāfijas vai vienk
 
 Šī lietotne ir bez reklāmām. Dažām funkcijām ir nepieciešams maksas jauninājums.
 
-SD Maid 2/SE ir SD Maid 1/Legacy pēctecis.
+Cleanerx 2/SE ir Cleanerx 1/Legacy pēctecis.
 Optimizēts jaunākām Android versijām un koncentrējas uz tīrīšanu.
 
 Šai lietotnei ir izvēles funkcijas, kas izmanto AccessibilityService API, lai automatizētu nogurdinošas darbības.
 Izmantojot AccessibilityService API, šī lietotne var nospiest pogas jūsu vietā, lai veiktu darbības vairākās lietotnēs, piemēram, dzēstu kešatmiņas.
 Šī lietotne neizmanto AccessibilityService API informācijas vākšanai.
 
-SD Maid 2/SE ir failu pārvaldnieka un tīrīšanas lietotne.
+Cleanerx 2/SE ir failu pārvaldnieka un tīrīšanas lietotne.

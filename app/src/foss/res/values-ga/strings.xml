@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE FOSS</string>
+    <string name="app_name_upgraded">Cleanerx SE FOSS</string>
     <string name="app_name_upgrade_postfix">FOSS</string>
 
-    <string name="upgrade_feature_requires_pro">Teastaíonn SD Maid SE FOSS</string>
+    <string name="upgrade_feature_requires_pro">Teastaíonn Cleanerx SE FOSS</string>
 
-    <string name="upgrades_dashcard_title">Uasghrádú SD Maid</string>
+    <string name="upgrades_dashcard_title">Uasghrádú Cleanerx</string>
     <string name="upgrades_dashcard_body">Díghlasáil gnéithe breise agus bí i do phátrún chun tacú le forbairt leanúnach!</string>
     <string name="upgrades_dashcard_upgrade_action">Uasghrádú</string>
 
-    <string name="upgrade_screen_title">Feabhsaigh SD Maid</string>
-    <string name="upgrade_screen_preamble">Níl aon fhógraí ag SD Maid agus ní dhíolann sé sonraí úsáideoirí. Ní féidir forbairt leanúnach ach le do chabhair.</string>
+    <string name="upgrade_screen_title">Feabhsaigh Cleanerx</string>
+    <string name="upgrade_screen_preamble">Níl aon fhógraí ag Cleanerx agus ní dhíolann sé sonraí úsáideoirí. Ní féidir forbairt leanúnach ach le do chabhair.</string>
     <string name="upgrade_screen_how_title">Conas cabhrú</string>
     <string name="upgrade_screen_how_body">Bí i do phátrún agus urraigh forbairt! Tapáil an cnaipe thíos chun na gnéithe breise go léir a ghníomhachtú agus mo phróifíl Urraitheoirí GitHub a oscailt.</string>
     <string name="upgrade_screen_why_title">Cruthaíonn sé seo 🪄</string>

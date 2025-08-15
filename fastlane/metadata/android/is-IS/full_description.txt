@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> er traustur aðstoðarmaður Android símans þíns, til að halda honum hreinum og snyrtilegum.
+<i>Cleanerx 2/SE</i> er traustur aðstoðarmaður Android símans þíns, til að halda honum hreinum og snyrtilegum.
 
 Enginn er fullkominn og Android er það ekki heldur.
 * Forrit sem þú hefur þegar fjarlægt skilja eitthvað eftir sig.
@@ -6,9 +6,9 @@ Enginn er fullkominn og Android er það ekki heldur.
 * Geymslan þín safnar skrám og möppum sem þú þekkir ekki.
 * Tvöfaldar myndir í myndasafninu þínu.
 
-Höfum þetta ekki lengra… Leyfðu SD Maid 2/SE að hjálpa þér!
+Höfum þetta ekki lengra… Leyfðu Cleanerx 2/SE að hjálpa þér!
 
-SD Maid 2/SE er forrita- og skráastjóri sem sérhæfir sig í að vita hvaða forrit hafa búið til tilteknar skrár í tækinu þínu. SD Maid 2/SE leitar í tækinu þínu og ber saman skrár við uppsett forrit til að bjóða upp á valkosti til að losa um geymslupláss á öruggan hátt.
+Cleanerx 2/SE er forrita- og skráastjóri sem sérhæfir sig í að vita hvaða forrit hafa búið til tilteknar skrár í tækinu þínu. Cleanerx 2/SE leitar í tækinu þínu og ber saman skrár við uppsett forrit til að bjóða upp á valkosti til að losa um geymslupláss á öruggan hátt.
 
 ✨ Hreinsaðu til eftir að hafa fjarlægt forrit
 Ef forrit búa til skrár utan tilgreindra mappa geta skrárnar verið eftir jafnvel eftir að forritin hafa verið fjarlægð. „Líkleitarinn“ (CorpseFinder) finnur leifar af forritum, segir þér hvaða forriti þær tilheyrðu og hjálpar þér að eyða þeim.
@@ -30,11 +30,11 @@ Tvöföld niðurhöl, myndir sendar í gegnum samfélagsmiðla eða bara svipað
 
 Þetta forrit er án auglýsinga. Sumir eiginleikar krefjast greiddrar uppfærslu.
 
-SD Maid 2/SE er arftaki SD Maid 1/Legacy.
+Cleanerx 2/SE er arftaki Cleanerx 1/Legacy.
 Bjartsýni fyrir nýrri Android útgáfur og með áherslu á hreinsun.
 
 Þetta forrit hefur valfrjálsa eiginleika sem nýta AccessibilityService API til að gera sjálfvirkar leiðinlegar aðgerðir.
 Með því að nota AccessibilityService API getur þetta forrit smellt á hnappa fyrir þig til að framkvæma aðgerðir á mörgum forritum, t.d. að eyða skyndiminni.
 Þetta forrit notar ekki AccessibilityService API til að safna upplýsingum.
 
-SD Maid 2/SE er skráastjóri og hreinsiforrit.
+Cleanerx 2/SE er skráastjóri og hreinsiforrit.

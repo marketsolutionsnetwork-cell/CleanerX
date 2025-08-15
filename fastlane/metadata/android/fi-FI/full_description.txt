@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> on Androidisi luotettu apulainen, joka pitää sen puhtaana ja siistinä.
+<i>Cleanerx 2/SE</i> on Androidisi luotettu apulainen, joka pitää sen puhtaana ja siistinä.
 
 Kukaan ei ole täydellinen, eikä myöskään Android.
 * Jo poistamasi sovellukset jättävät jälkeensä tiedostoja.
@@ -6,9 +6,9 @@ Kukaan ei ole täydellinen, eikä myöskään Android.
 * Tallennustilaasi kertyy tiedostoja ja kansioita, joita et tunnista.
 * Kaksoiskappaleita kuvia galleriassasi.
 
-Ei jatketa tästä… Anna SD Maid 2/SE:n auttaa sinua!
+Ei jatketa tästä… Anna Cleanerx 2/SE:n auttaa sinua!
 
-SD Maid 2/SE on sovellus- ja tiedostonhallintaohjelma, joka on erikoistunut tunnistamaan, mitkä sovellukset ovat luoneet tietyt tiedostot laitteellesi. SD Maid 2/SE etsii laitteeltasi ja vertaa tiedostoja asennettuihin sovelluksiin tarjotakseen vaihtoehtoja tallennustilan turvalliseen vapauttamiseen.
+Cleanerx 2/SE on sovellus- ja tiedostonhallintaohjelma, joka on erikoistunut tunnistamaan, mitkä sovellukset ovat luoneet tietyt tiedostot laitteellesi. Cleanerx 2/SE etsii laitteeltasi ja vertaa tiedostoja asennettuihin sovelluksiin tarjotakseen vaihtoehtoja tallennustilan turvalliseen vapauttamiseen.
 
 ✨ Siivoa sovellusten poiston jälkeen
 Jos sovellukset luovat tiedostoja niiden määriteltyjen kansioiden ulkopuolelle, tiedostot voivat jäädä laitteelle jopa sovellusten poiston jälkeen. "JäännöstenEtsijä"-työkalu löytää sovellusten jäänteet, kertoo mihin sovellukseen ne kuuluivat ja auttaa sinua poistamaan ne.
@@ -30,11 +30,11 @@ Kaksoiskappaleina ladatut tiedostot, sosiaalisen median kautta lähetetyt kuvat 
 
 Tämä sovellus on mainokseton. Jotkin ominaisuudet vaativat maksullisen päivityksen.
 
-SD Maid 2/SE on SD Maid 1/Legacyn seuraaja.
+Cleanerx 2/SE on Cleanerx 1/Legacyn seuraaja.
 Optimoitu uudemmille Android-versioille ja keskittyy siivoamiseen.
 
 Tässä sovelluksessa on valinnaisia ominaisuuksia, jotka hyödyntävät Esteettömyyspalvelu API:a (AccessibilityService API) automatisoidakseen työläitä toimintoja.
 Esteettömyyspalvelu API:n avulla tämä sovellus voi napsauttaa painikkeita puolestasi suorittaakseen toimintoja useissa sovelluksissa, esim. välimuistien poistaminen.
 Tämä sovellus ei käytä Esteettömyyspalvelu API:a tietojen keräämiseen.
 
-SD Maid 2/SE on tiedostonhallinta- ja siivoussovellus.
+Cleanerx 2/SE on tiedostonhallinta- ja siivoussovellus.

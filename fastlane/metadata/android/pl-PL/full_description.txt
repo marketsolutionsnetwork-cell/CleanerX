@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> to zaufany asystent Twojego Androida, który zadba o czystość i porządek.
+<i>Cleanerx 2/SE</i> to zaufany asystent Twojego Androida, który zadba o czystość i porządek.
 
 Nikt nie jest doskonały, podobnie jak Android.
 * Usunięte aplikacje pozostawiają coś za sobą.
@@ -6,9 +6,9 @@ Nikt nie jest doskonały, podobnie jak Android.
 * W Twojej pamięci gromadzone są pliki i foldery, których nie rozpoznajesz.
 * Duplikaty zdjęć w galerii.
 
-Nie tędy droga… Niech SD Maid 2/SE Ci pomoże!
+Nie tędy droga… Niech Cleanerx 2/SE Ci pomoże!
 
-SD Maid 2/SE to menedżer aplikacji i plików, który specjalizuje się w sprawdzaniu plików utworzonych przez aplikacje na Twoim urządzeniu. SD Maid 2/SE przeszukuje urządzenie i porównuje pliki z zainstalowanymi aplikacjami, aby zaoferować opcje bezpiecznego zwolnienia przestrzeni dyskowej.
+Cleanerx 2/SE to menedżer aplikacji i plików, który specjalizuje się w sprawdzaniu plików utworzonych przez aplikacje na Twoim urządzeniu. Cleanerx 2/SE przeszukuje urządzenie i porównuje pliki z zainstalowanymi aplikacjami, aby zaoferować opcje bezpiecznego zwolnienia przestrzeni dyskowej.
 
 ✨ Sprzątanie po odinstalowaniu aplikacji
 Jeśli aplikacje tworzą pliki poza wyznaczonymi folderami, pliki mogą pozostać nawet po odinstalowaniu aplikacji. Narzędzie „Wyszukiwarka pozostałości” wyszukuje pozostałości aplikacji, informuje, do której aplikacji należały i pomaga je usunąć.
@@ -30,11 +30,11 @@ Zduplikowane pobierania, zdjęcia wysyłane przez media społecznościowe lub po
 
 Ta aplikacja nie zawiera reklam. Niektóre funkcje wymagają płatnego ulepszenia.
 
-SD Maid 2/SE to następca SD Maid 1/Legacy.
+Cleanerx 2/SE to następca Cleanerx 1/Legacy.
 Zoptymalizowana dla nowszych wersji Androida i skupiona na sprzątaniu.
 
 Aplikacja posiada opcjonalne funkcje, które wykorzystują interfejs API AccessibilityService do automatyzacji żmudnych czynności.
 Korzystając z API AccessibilityService, ta aplikacja może klikać przyciski, aby wykonać operacje na wielu aplikacjach, np. usuwanie pamięci podręcznych.
 Aplikacja nie używa API AccessibilityService do zbierania informacji.
 
-SD Maid 2/SE to Menedżer plików i aplikacja sprzątająca.
+Cleanerx 2/SE to Menedżer plików i aplikacja sprzątająca.

@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> on Androidi usaldusväärne abiline, mis hoiab puhtust ja korda.
+<i>Cleanerx 2/SE</i> on Androidi usaldusväärne abiline, mis hoiab puhtust ja korda.
 
 Mitte keegi pole täiuslik ja sama kehtib Androidile.
 * Juba eemaldatud rakendused jätavad midagi maha.
@@ -6,9 +6,9 @@ Mitte keegi pole täiuslik ja sama kehtib Androidile.
 * Hoiuruumi koguneb võõraid faile ja kaustu.
 * Korduvad pildid galeriis.
 
-Saab ka teisiti... Luba SD Maid 2/SE-l end aidata!
+Saab ka teisiti... Luba Cleanerx 2/SE-l end aidata!
 
-SD Maid 2/SE on rakendus ja failihaldur, mis teab rakenduste loodud failide päritolu. SD Maid 2/SE otsib seadmest ja võrdleb faile paigaldatud rakendustega, et pakkuda ohutut hoiuruumi vabastamist.
+Cleanerx 2/SE on rakendus ja failihaldur, mis teab rakenduste loodud failide päritolu. Cleanerx 2/SE otsib seadmest ja võrdleb faile paigaldatud rakendustega, et pakkuda ohutut hoiuruumi vabastamist.
 
 ✨ Rakenduste eemaldamisjärgne puhastus
 Kui rakendused loovad faile kohtadesse, kus pole nende andmeid, siis need failid püsivad isegi pärast rakenduste eemaldamist. Jäägileidja leiab rakenduse jääke, näitab millisele rakendusele need kuuluvad ja aitab neid kustutada.
@@ -30,11 +30,11 @@ Mitu korda allalaaditu, sotsiaalmeedia kaudu saadetud pildid või sama stseeni s
 
 See rakendus on reklaamivaba. Osa võimalusi vajab tasulist täiendust.
 
-SD Maid 2/SE on SD Maid 1/Legacy uus põlvkond.
+Cleanerx 2/SE on Cleanerx 1/Legacy uus põlvkond.
 Optimeeritud uuemate Androidi versioonide jaoks ja keskendub puhastamisele.
 
 Sellel rakendusel on tüütute tegevuste automatiseerimiseks juurdepääsuteenuse API-t käivitavad lisavõimalused.
 See rakendus klõpsab juurdepääsuteenuse API-ga nuppe, et saaksid toimetada mitmes rakenduses, nt vahemälude kustutamine.
 See rakendus ei kogu juurdepääsuteenuse API-ga teavet.
 
-SD Maid 2/SE on failihaldur ja puhastaja.
+Cleanerx 2/SE on failihaldur ja puhastaja.

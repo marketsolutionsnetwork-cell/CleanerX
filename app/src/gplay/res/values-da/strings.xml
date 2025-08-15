@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE Pro</string>
+    <string name="app_name_upgraded">Cleanerx SE Pro</string>
     <string name="app_name_upgrade_postfix">Pro</string>
-    <string name="upgrade_feature_requires_pro">Kræver SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Opgrader SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro giver bedre resultater, flere funktioner og muligheder for superbrugere.</string>
+    <string name="upgrade_feature_requires_pro">Kræver Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Opgrader Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro giver bedre resultater, flere funktioner og muligheder for superbrugere.</string>
     <string name="upgrades_dashcard_upgrade_action">Opgrader</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play er utilgængelig</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid kan ikke forbinde til Google Play. Er Google Play installeret og opdateret? Er din Google-konto logget ind? Prøv at rydde cachen i Google Play-appen og genstarte din enhed.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx kan ikke forbinde til Google Play. Er Google Play installeret og opdateret? Er din Google-konto logget ind? Prøv at rydde cachen i Google Play-appen og genstarte din enhed.</string>
     <string name="upgrades_no_purchases_found_check_account">Ingen køb fundet. Bruger du den rigtige konto?</string>
-    <string name="upgrade_screen_title">Få SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid har ingen reklamer og sælger ikke brugerdata. Mit arbejde er finansieret af jer ❤️</string>
+    <string name="upgrade_screen_title">Få Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx har ingen reklamer og sælger ikke brugerdata. Mit arbejde er finansieret af jer ❤️</string>
     <string name="upgrade_screen_benefits_title">Fordele</string>
     <string name="upgrade_screen_benefits_body">• App-rensning 💯\n• Planlagte operationer ⏰\n• Ekstra muligheder for alle værktøjer ⚙️\n• Dine egne sletteregler ✍️\n• En motiveret udvikler 🧙\nog mere…</string>
     <string name="upgrade_screen_how_title">Muligheder</string>

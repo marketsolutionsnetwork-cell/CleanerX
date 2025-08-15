@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE Pro</string>
+    <string name="app_name_upgraded">Cleanerx SE Pro</string>
     <string name="app_name_upgrade_postfix">Pro</string>
-    <string name="upgrade_feature_requires_pro">Requer SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Upgrade do SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro oferece melhores resultados e mais funcionalidades/opções para os utilizadores.</string>
+    <string name="upgrade_feature_requires_pro">Requer Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Upgrade do Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro oferece melhores resultados e mais funcionalidades/opções para os utilizadores.</string>
     <string name="upgrades_dashcard_upgrade_action">Atualizar</string>
     <string name="upgrades_gplay_unavailable_error_title">O Google Play está indisponível</string>
-    <string name="upgrades_gplay_unavailable_error_description">O SD Maid não se consegue conectar ao Google Play. O Google Play está instalado e atualizado? A sua conta Google está conectada? Tente limpar a cache da aplicação Google Play e reinicie o seu dispositivo.</string>
+    <string name="upgrades_gplay_unavailable_error_description">O Cleanerx não se consegue conectar ao Google Play. O Google Play está instalado e atualizado? A sua conta Google está conectada? Tente limpar a cache da aplicação Google Play e reinicie o seu dispositivo.</string>
     <string name="upgrades_no_purchases_found_check_account">Nenhuma compra encontrada. Está a usar a conta certa?</string>
-    <string name="upgrade_screen_title">Obter SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid não tem anúncios e não vende dados dos utilizadores. O meu trabalho é financiado por si ❤️.</string>
+    <string name="upgrade_screen_title">Obter Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx não tem anúncios e não vende dados dos utilizadores. O meu trabalho é financiado por si ❤️.</string>
     <string name="upgrade_screen_benefits_title">Vantagens</string>
     <string name="upgrade_screen_benefits_body">• Limpeza das aplicações 💯 \n• Agendamento de operações ⏰\n• Opções extra para todas as ferramentas ⚙️\n• Criação das suas próprias regras ✍️\n• Um programador motivado 🧙\ne mais…</string>
     <string name="upgrade_screen_how_title">Opções</string>

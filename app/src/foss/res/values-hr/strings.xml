@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE FOSS</string>
+    <string name="app_name_upgraded">Cleanerx SE FOSS</string>
     <string name="app_name_upgrade_postfix">FOSS</string>
-    <string name="upgrade_feature_requires_pro">Zahtijeva SD Maid SE FOSS</string>
-    <string name="upgrades_dashcard_title">Nadogradite SD Maid</string>
+    <string name="upgrade_feature_requires_pro">Zahtijeva Cleanerx SE FOSS</string>
+    <string name="upgrades_dashcard_title">Nadogradite Cleanerx</string>
     <string name="upgrades_dashcard_body">Otključajte dodatne značajke i postanite pokrovitelj kako biste podržali daljnji razvoj!</string>
     <string name="upgrades_dashcard_upgrade_action">Nadogradnja</string>
-    <string name="upgrade_screen_title">Poboljšajte SD Maid</string>
-    <string name="upgrade_screen_preamble">SD Maid nema oglasa i ne prodaje korisničke podatke. Kontinuirani razvoj omogućen je samo zbog vas.</string>
+    <string name="upgrade_screen_title">Poboljšajte Cleanerx</string>
+    <string name="upgrade_screen_preamble">Cleanerx nema oglasa i ne prodaje korisničke podatke. Kontinuirani razvoj omogućen je samo zbog vas.</string>
     <string name="upgrade_screen_how_title">Kako pomoći</string>
     <string name="upgrade_screen_how_body">Postanite pokrovitelj i sponzorirajte razvoj! Dodirnite gumb ispod da biste aktivirali sve dodatne značajke i otvorili moj GitHub sponzorski profil.</string>
     <string name="upgrade_screen_why_title">Ovo dočarava 🪄</string>

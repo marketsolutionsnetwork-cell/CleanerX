@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> je zaupanja vreden pomočnik za Android, ki ga ohrani čistega in urejenega.
+<i>Cleanerx 2/SE</i> je zaupanja vreden pomočnik za Android, ki ga ohrani čistega in urejenega.
 
 Nihče ni popoln, niti Android.
 * Odstranjeni programi pustijo nekaj za sabo.
@@ -6,9 +6,9 @@ Nihče ni popoln, niti Android.
 * Na vaši pomnilniški napravi se nabirajo neznane datoteke in mape.
 * Podvojene fotografije v galeriji.
 
-In še bil lahko naštevali …  Naj vam SD Maid 2/SE pomaga!
+In še bil lahko naštevali …  Naj vam Cleanerx 2/SE pomaga!
 
-SD Maid 2/SE je upravitelj datotek in programov, ki poišče, kateri programi so ustvarili določene datoteke na napravi. SD Maid 2/SE preišče napravo in primerja datoteke z nameščenimi programi, da lahko ponudi možnosti varne sprostitve prostora.
+Cleanerx 2/SE je upravitelj datotek in programov, ki poišče, kateri programi so ustvarili določene datoteke na napravi. Cleanerx 2/SE preišče napravo in primerja datoteke z nameščenimi programi, da lahko ponudi možnosti varne sprostitve prostora.
 
 ✨ Čiščenje po odstranitvi programov
 Če programi ustvarijo datoteke izven namenskih map, potem lahko tam ostanejo tudi po odstranitvi programa. Orodje "Iskalec trupel" poišče ostanke programa, vam sporoči, kateremu programu so pripadali in vam jih pomaga izbrisati.
@@ -30,11 +30,11 @@ Podvojeni prejemi, fotografije, poslane preko družbenih omrežij ali podobne fo
 
 Ta program je brez oglasov.  Nekatere značilnosti zahtevajo plačljivo nadgradnjo.
 
-SD Maid 2/SE je naslednik SD Maida 1.
+Cleanerx 2/SE je naslednik Cleanerxa 1.
 Optimiziran za novejše različica Androida in osredotočen na čiščenje.
 
 Ta program vsebuje izbirne funkcije, ki za samodejno opravljanje dolgočasnih dejanj uporabljajo storitev dostopnosti.
-Z uporabo storitve dostopnosti lahko SD Maid 2/SE samodejno pritisne na gumbe, da izvede opravila na več programih, npr. za izbris predpomnilnikov.
+Z uporabo storitve dostopnosti lahko Cleanerx 2/SE samodejno pritisne na gumbe, da izvede opravila na več programih, npr. za izbris predpomnilnikov.
 Ta program storitve dostopnosti ne uporablja za zbiranje podatkov.
 
-SD Maid 2/SE je program za upravljanje in čiščenje datotek.
+Cleanerx 2/SE je program za upravljanje in čiščenje datotek.

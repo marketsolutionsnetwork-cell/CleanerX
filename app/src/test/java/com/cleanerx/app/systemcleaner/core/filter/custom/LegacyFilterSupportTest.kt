@@ -19,7 +19,7 @@ class LegacyFilterSupportTest : BaseTest() {
     )
 
     @Test
-    fun `import SD Maid 1 legacy v5 filter`() = runTest {
+    fun `import Cleanerx 1 legacy v5 filter`() = runTest {
         val rawLegacyFilter = """
             {
                 "color": "#03a9f4",

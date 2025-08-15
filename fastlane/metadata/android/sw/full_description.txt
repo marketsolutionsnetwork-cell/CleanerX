@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> ni msaidizi unayemwamini wa Android yako, ili kuiweka safi na nadhifu.
+<i>Cleanerx 2/SE</i> ni msaidizi unayemwamini wa Android yako, ili kuiweka safi na nadhifu.
 
 Hakuna aliye mkamilifu na wala Android haiko hivyo.
 * Programu ambazo tayari umeziondoa huacha kitu nyuma.
@@ -6,9 +6,9 @@ Hakuna aliye mkamilifu na wala Android haiko hivyo.
 * Hifadhi yako inakusanya faili na folda usizozitambua.
 * Picha rudufu kwenye ghala yako.
 
-Tusiendelee hapa… Acha SD Maid 2/SE ikusaidie!
+Tusiendelee hapa… Acha Cleanerx 2/SE ikusaidie!
 
-SD Maid 2/SE ni programu na kidhibiti faili ambacho kina utaalam wa kujua ni programu zipi zimeunda faili maalum kwenye kifaa chako. SD Maid 2/SE hutafuta kifaa chako na kulinganisha faili na programu zilizosakinishwa ili kutoa chaguo za kuongeza nafasi ya hifadhi kwa usalama.
+Cleanerx 2/SE ni programu na kidhibiti faili ambacho kina utaalam wa kujua ni programu zipi zimeunda faili maalum kwenye kifaa chako. Cleanerx 2/SE hutafuta kifaa chako na kulinganisha faili na programu zilizosakinishwa ili kutoa chaguo za kuongeza nafasi ya hifadhi kwa usalama.
 
 ✨ Safisha baada ya kusanidua programu
 Ikiwa programu huunda faili nje ya folda zao zilizoteuliwa basi faili zinaweza kubaki hata baada ya kusanidua programu. Zana ya "Kitafuta Mabaki" hupata mabaki ya programu, hukueleza ni programu ipi iliyokuwa nayo na hukusaidia kuyafuta.
@@ -30,11 +30,11 @@ Upakuaji rudufu, picha zilizotumwa kupitia mitandao ya kijamii au picha zinazofa
 
 Programu hii haina matangazo. Baadhi ya vipengele vinahitaji toleo jipya la kulipia.
 
-SD Maid 2/SE ndiye mrithi wa SD Maid 1/Legacy.
+Cleanerx 2/SE ndiye mrithi wa Cleanerx 1/Legacy.
 Imeboreshwa kwa matoleo mapya zaidi ya Android na inalenga kusafisha.
 
 Programu hii ina vipengele vya hiari vinavyotumia API ya Huduma ya Ufikivu ili kuendesha vitendo vya kuchosha kiotomatiki.
 Kwa kutumia API ya Huduma ya Ufikivu, programu hii inaweza kubofya vitufe ili ufanye shughuli kwenye programu nyingi, k.m. kufuta kashe.
 Programu hii haitumii API ya Huduma ya Ufikivu kukusanya taarifa.
 
-SD Maid 2/SE ni Kidhibiti Faili na Programu ya Kusafisha.
+Cleanerx 2/SE ni Kidhibiti Faili na Programu ya Kusafisha.

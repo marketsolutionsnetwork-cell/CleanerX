@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">Պահանջում է SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Թարմացնել SD Maid-ը</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro-ն առաջարկում է ավելի լավ արդյունքներ, ավելի շատ գործառույթներ և ընտրանքներ փորձառու օգտատերերի համար:</string>
+    <string name="upgrade_feature_requires_pro">Պահանջում է Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Թարմացնել Cleanerx-ը</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro-ն առաջարկում է ավելի լավ արդյունքներ, ավելի շատ գործառույթներ և ընտրանքներ փորձառու օգտատերերի համար:</string>
     <string name="upgrades_dashcard_upgrade_action">Թարմացնել</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play հասանելի չէ</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid-ը չի կարող կապվել Google Play-ի հետ: Google Play-ը տեղադրված և թարմացված է: Ձեր Google հաշիվը մուտք գործած է: Փորձեք մաքրել Google Play հավելվածի քեշը և վերագործարկել ձեր սարքը:</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx-ը չի կարող կապվել Google Play-ի հետ: Google Play-ը տեղադրված և թարմացված է: Ձեր Google հաշիվը մուտք գործած է: Փորձեք մաքրել Google Play հավելվածի քեշը և վերագործարկել ձեր սարքը:</string>
     <string name="upgrades_no_purchases_found_check_account">Գնումներ չեն գտնվել: Օգտագործում եք ճիշտ հաշիվը:</string>
-    <string name="upgrade_screen_title">Ստացեք SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid-ը չունի գովազդներ և չի վաճառում օգտատերերի տվյալները: Իմ աշխատանքը ֆինանսավորվում է ձեր կողմից ❤️:</string>
+    <string name="upgrade_screen_title">Ստացեք Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx-ը չունի գովազդներ և չի վաճառում օգտատերերի տվյալները: Իմ աշխատանքը ֆինանսավորվում է ձեր կողմից ❤️:</string>
     <string name="upgrade_screen_benefits_title">Առավելություններ</string>
     <string name="upgrade_screen_benefits_body">• Հավելվածների մաքրում 💯\n• Պլանավորված գործողություններ ⏰\n• Լրացուցիչ ընտրանքներ բոլոր գործիքների համար ⚙️\n• Ձեր սեփական ջնջման կանոնները ✍️\n• Մոտիվացված մշակող 🧙\nևս ավելին…</string>
     <string name="upgrade_screen_how_title">Ընտրանքներ</string>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">Изисква SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Надстройте SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro предлага по-добри резултати, повече функции и опции за напреднали потребители.</string>
+    <string name="upgrade_feature_requires_pro">Изисква Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Надстройте Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro предлага по-добри резултати, повече функции и опции за напреднали потребители.</string>
     <string name="upgrades_dashcard_upgrade_action">Надстройване</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play не е достъпен</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid не може да се свърже с Google Play. Инсталиран ли е Google Play и актуален ли е? Влязъл ли е вашият Google акаунт? Опитайте да изчистите кеша на приложението Google Play и да рестартирате устройството си.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx не може да се свърже с Google Play. Инсталиран ли е Google Play и актуален ли е? Влязъл ли е вашият Google акаунт? Опитайте да изчистите кеша на приложението Google Play и да рестартирате устройството си.</string>
     <string name="upgrades_no_purchases_found_check_account">Не са намерени покупки. Използвате ли правилния акаунт?</string>
-    <string name="upgrade_screen_title">Получете SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid няма реклами и не продава потребителски данни. Работата ми се финансира от вас ❤️.</string>
+    <string name="upgrade_screen_title">Получете Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx няма реклами и не продава потребителски данни. Работата ми се финансира от вас ❤️.</string>
     <string name="upgrade_screen_benefits_title">Предимства</string>
     <string name="upgrade_screen_benefits_body">• Почистване на приложения 💯\n• Планирани операции ⏰\n• Допълнителни опции за всички инструменти ⚙️\n• Вашите собствени правила за изтриване ✍️\n• Мотивиран разработчик 🧙\nи още…</string>
     <string name="upgrade_screen_how_title">Опции</string>

@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> est l’assistante de votre Android, pour le garder propre et bien rangé, en toute confiance.
+<i>Cleanerx 2/SE</i> est l’assistante de votre Android, pour le garder propre et bien rangé, en toute confiance.
 
 Personne n’est parfait et Android non plus.
 * Les applis que vous avez déjà supprimées laissent des traces.
@@ -6,9 +6,9 @@ Personne n’est parfait et Android non plus.
 * Des fichiers et dossiers que vous ne reconnaissez pas s’accumulent sur votre téléphone.
 * Plusieurs exemplaires de vos photos se trouvent dans votre galerie.
 
-N’allons pas plus loin… Laissez SD Maid 2/SE vous aider.
+N’allons pas plus loin… Laissez Cleanerx 2/SE vous aider.
 
-SD Maid 2/SE est une appli et un gestionnaire de fichiers dont la spécialité est de savoir par quelles applis certains fichiers de votre appareil ont été créés. SD Maid 2/SE parcourt votre appareil et compare les fichiers aux applis installées afin de vous offrir des options pour libérer de l’espace en toute sécurité.
+Cleanerx 2/SE est une appli et un gestionnaire de fichiers dont la spécialité est de savoir par quelles applis certains fichiers de votre appareil ont été créés. Cleanerx 2/SE parcourt votre appareil et compare les fichiers aux applis installées afin de vous offrir des options pour libérer de l’espace en toute sécurité.
 
 ✨ Nettoyer après désinstallation des applis
 Si des applis créent des fichiers en dehors de leurs dossiers désignés, ces fichiers peuvent subsister même après désinstallation des applis. La « Recherche de cadavres » trouve les restes d’applis, vous indique à quelle appli ils appartenaient et vous aide à les supprimer.
@@ -28,13 +28,13 @@ La gestion de l’espace de stockage peut s’avérer complexe avec les applis, 
 📷 Trouver des données dupliquées
 Photos provenant des réseaux sociaux, images semblables d’une même scène et téléchargements dupliqués. Les copies s’accumulent. Le « Déduplicateur » trouve les fichiers identiques ou similaires et vous aide à supprimer les copies supplémentaires.
 
-SD Maid ne sert aucune publicité. Certaines fonctions sont réservées à la version payante.
+Cleanerx ne sert aucune publicité. Certaines fonctions sont réservées à la version payante.
 
-SD Maid 2/SE succède à SD Maid 1/Legacy.
+Cleanerx 2/SE succède à Cleanerx 1/Legacy.
 Optimisée pour les versions récentes d’Android et axée sur le nettoyage.
 
 Cette appli propose des fonctions facultatives qui font appel à l’API d’accessibilité « AccessibilityService » afin d’automatiser les actions fastidieuses.
 Grâce à l’API d’accessibilité « AccessibilityService », cette appli peut cliquer sur des boutons à votre place afin d’effectuer des opérations sur différentes applis, par exemple : suppression des caches.
 Cette appli n’utilise pas l’API d’accessibilité « AccessibilityService » pour recueillir des renseignements.
 
-SD Maid 2/SE est une appli de gestion des fichiers et de nettoyage.
+Cleanerx 2/SE est une appli de gestion des fichiers et de nettoyage.

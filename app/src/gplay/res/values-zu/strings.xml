@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">Kudinga SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Thuthukisa SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro inikeza imiphumela engcono, izici eziningi kanye nezinketho zabasebenzisi abahlakaniphile.</string>
+    <string name="upgrade_feature_requires_pro">Kudinga Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Thuthukisa Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro inikeza imiphumela engcono, izici eziningi kanye nezinketho zabasebenzisi abahlakaniphile.</string>
     <string name="upgrades_dashcard_upgrade_action">Thuthukisa</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play ayitholakali</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid ayikwazi ukuxhuma ku-Google Play. Ingabe Google Play ifakiwe futhi isesikhathini? Ingabe i-akhawunti yakho ye-Google ingene? Zama ukusula i-cache yohlelo lokusebenza lwe-Google Play futhi uphinde uqalise idivayisi yakho.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx ayikwazi ukuxhuma ku-Google Play. Ingabe Google Play ifakiwe futhi isesikhathini? Ingabe i-akhawunti yakho ye-Google ingene? Zama ukusula i-cache yohlelo lokusebenza lwe-Google Play futhi uphinde uqalise idivayisi yakho.</string>
     <string name="upgrades_no_purchases_found_check_account">Akukho ukuthenga okutholiwe. Ingabe usebenzisa i-akhawunti efanele?</string>
-    <string name="upgrade_screen_title">Thola SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid ayinayo izikhangiso futhi ayithengisi idatha yabasebenzisi. Umsebenzi wami uxhaswa nguwe ❤️.</string>
+    <string name="upgrade_screen_title">Thola Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx ayinayo izikhangiso futhi ayithengisi idatha yabasebenzisi. Umsebenzi wami uxhaswa nguwe ❤️.</string>
     <string name="upgrade_screen_benefits_title">Izinzuzo</string>
     <string name="upgrade_screen_benefits_body">• Ukuhlanza uhlelo lokusebenza 💯\n• Imisebenzi ehlelelwe ngokulandelana ⏰\n• Izinketho ezengeziwe kuwo wonke amathuluzi ⚙️\n• Imithetho yakho yokususa ✍️\n• Umthuthukisi ogqugquzelayo 🧙\nnokunye…</string>
     <string name="upgrade_screen_how_title">Izinketho</string>

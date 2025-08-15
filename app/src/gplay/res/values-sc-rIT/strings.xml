@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">Rechedet SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Agiorna SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro oferit risultados mègius, prus caraterìsticas e optziones pro utentes avantzados.</string>
+    <string name="upgrade_feature_requires_pro">Rechedet Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Agiorna Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro oferit risultados mègius, prus caraterìsticas e optziones pro utentes avantzados.</string>
     <string name="upgrades_dashcard_upgrade_action">Agiorna</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play no est disponìbile</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid non podet si connètere a Google Play. Google Play est installadu e agiornadu? Su contu Google tuo est intradu? Proa a limpiare sa cache de s\'aplicatzione Google Play e a torrare a allùghere su dispositivu tuo.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx non podet si connètere a Google Play. Google Play est installadu e agiornadu? Su contu Google tuo est intradu? Proa a limpiare sa cache de s\'aplicatzione Google Play e a torrare a allùghere su dispositivu tuo.</string>
     <string name="upgrades_no_purchases_found_check_account">Perunu cùmperu agatadu. Ses impreande su contu giustu?</string>
-    <string name="upgrade_screen_title">Otene SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid non tenet publitzidade e non bendet datos de sos utentes. Su traballu meu est finantziadu dae bois ❤️.</string>
+    <string name="upgrade_screen_title">Otene Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx non tenet publitzidade e non bendet datos de sos utentes. Su traballu meu est finantziadu dae bois ❤️.</string>
     <string name="upgrade_screen_benefits_title">Vantàgios</string>
     <string name="upgrade_screen_benefits_body">• Lìmpia de aplicatziones 💯\n• Operatziones programadas ⏰\n• Optziones in prus pro totu sas ainas ⚙️\n• Sas règulas tuas de cantzelladura ✍️\n• Unu isviluppadore motivadu 🧙\ne àteru…</string>
     <string name="upgrade_screen_how_title">Optziones</string>

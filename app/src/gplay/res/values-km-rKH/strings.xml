@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">ត្រូវការ SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">ដំឡើង SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro ផ្តល់លទ្ធផលល្អជាង មុខងារច្រើនជាង និងជម្រើសសម្រាប់អ្នកប្រើប្រាស់ជំនាញ។</string>
+    <string name="upgrade_feature_requires_pro">ត្រូវការ Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">ដំឡើង Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro ផ្តល់លទ្ធផលល្អជាង មុខងារច្រើនជាង និងជម្រើសសម្រាប់អ្នកប្រើប្រាស់ជំនាញ។</string>
     <string name="upgrades_dashcard_upgrade_action">ដំឡើង</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play មិនអាចប្រើបាន</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid មិនអាចភ្ជាប់ទៅ Google Play បានទេ។ តើ Google Play បានដំឡើង និងធ្វើបច្ចុប្បន្នភាពឬទេ? តើគណនី Google របស់អ្នកបានចូលហើយឬនៅ? សាកល្បងសម្អាតឃ្លាំងសម្ងាត់កម្មវិធី Google Play និងចាប់ផ្តើមឧបករណ៍របស់អ្នកឡើងវិញ។</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx មិនអាចភ្ជាប់ទៅ Google Play បានទេ។ តើ Google Play បានដំឡើង និងធ្វើបច្ចុប្បន្នភាពឬទេ? តើគណនី Google របស់អ្នកបានចូលហើយឬនៅ? សាកល្បងសម្អាតឃ្លាំងសម្ងាត់កម្មវិធី Google Play និងចាប់ផ្តើមឧបករណ៍របស់អ្នកឡើងវិញ។</string>
     <string name="upgrades_no_purchases_found_check_account">រកមិនឃើញការទិញ។ តើអ្នកកំពុងប្រើគណនីត្រឹមត្រូវទេ?</string>
-    <string name="upgrade_screen_title">ទទួលបាន SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid មិនមានការផ្សាយពាណិជ្ជកម្ម និងមិនលក់ទិន្នន័យអ្នកប្រើប្រាស់ទេ។ ការងាររបស់ខ្ញុំត្រូវបានផ្តល់មូលនិធិដោយអ្នក ❤️។</string>
+    <string name="upgrade_screen_title">ទទួលបាន Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx មិនមានការផ្សាយពាណិជ្ជកម្ម និងមិនលក់ទិន្នន័យអ្នកប្រើប្រាស់ទេ។ ការងាររបស់ខ្ញុំត្រូវបានផ្តល់មូលនិធិដោយអ្នក ❤️។</string>
     <string name="upgrade_screen_benefits_title">អត្ថប្រយោជន៍</string>
     <string name="upgrade_screen_benefits_body">• សម្អាតកម្មវិធី 💯\n• ប្រតិបត្តិការដែលបានកំណត់ពេល ⏰\n• ជម្រើសបន្ថែមសម្រាប់ឧបករណ៍ទាំងអស់ ⚙️\n• ច្បាប់លុបផ្ទាល់ខ្លួនរបស់អ្នក ✍️\n• អ្នកអភិវឌ្ឍន៍ដែលមានការលើកទឹកចិត្ត 🧙\nនិងច្រើនទៀត…</string>
     <string name="upgrade_screen_how_title">ជម្រើស</string>

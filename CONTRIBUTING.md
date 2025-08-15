@@ -8,7 +8,7 @@ If you are unsure about something, come [chat on Discord](https://discord.gg/8Fj
 ### Translations
 
 Do you speak multiple languages?
-Making SD Maid accessible to more people is absolutely awesome!
+Making Cleanerx accessible to more people is absolutely awesome!
 
 Consider joining Cleanerx's translation project on Crowdin:
 https://crowdin.com/project/cleanerx
@@ -17,8 +17,8 @@ If your target language is not yet available, create an issue ticket about addin
 
 ### Clutter definitions
 
-Found something that SD Maid does not yet detect?
-Parts of SD Maid rely on manually added definitions for clutter and filters for expendable files.
+Found something that Cleanerx does not yet detect?
+Parts of Cleanerx rely on manually added definitions for clutter and filters for expendable files.
 
 You can either open an issue ticket and wait for someone to add it or directly create a pull request.
 
@@ -40,4 +40,4 @@ First create an issue ticket about what you want to do or comment on an existing
 Once your assigned, you can go all out :).
 
 This prevents you wasting time on stuff that is already being worked on and prevents feature creep.
-There are many great ideas but not all fit within SD Maid's scope.
+There are many great ideas but not all fit within Cleanerx's scope.

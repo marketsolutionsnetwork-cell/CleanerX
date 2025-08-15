@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> est s'assistente afidàbile de su tou Android, pro ddu mantènnere lìmpiu e ordinadu.
+<i>Cleanerx 2/SE</i> est s'assistente afidàbile de su tou Android, pro ddu mantènnere lìmpiu e ordinadu.
 
 Nemos est perfetu e mancu Android ddu est.
 * Aplicatziones chi as giai bogadu lassant calicuna cosa a palas.
@@ -6,9 +6,9 @@ Nemos est perfetu e mancu Android ddu est.
 * S'archìviu tou est collende files e cartellas chi non reconnosches.
 * Fotos duplicadas in sa galleria tua.
 
-Non sighemus inoghe… Lassa chi SD Maid 2/SE t'agiutet!
+Non sighemus inoghe… Lassa chi Cleanerx 2/SE t'agiutet!
 
-SD Maid 2/SE est un'aplicatzione e gestore de files ispetzializadu in su connòschere cales aplicatziones ant creadu files ispetzìficos in su dispositivu tuo. SD Maid 2/SE chircat in su dispositivu tuo e cumparat files cun aplicatziones installadas pro ofèrrere optziones pro liberare in manera segura s'ispàtziu de archìviu.
+Cleanerx 2/SE est un'aplicatzione e gestore de files ispetzializadu in su connòschere cales aplicatziones ant creadu files ispetzìficos in su dispositivu tuo. Cleanerx 2/SE chircat in su dispositivu tuo e cumparat files cun aplicatziones installadas pro ofèrrere optziones pro liberare in manera segura s'ispàtziu de archìviu.
 
 ✨ Lìmpia a pustis de disinstallare aplicatziones
 Si sas aplicatziones creant files foras de sas cartellas issoro designadas, tando sos files podent abarrare fintzas a pustis de disinstallare sas aplicatziones. S'istrumentu "Agatadore de Restas" agatat rastas de aplicatziones, ti narat a cale aplicatzione perteniant e t'agiutat a ddas bogare.
@@ -30,11 +30,11 @@ Scarrigamentos duplicados, fotos imbiadas tràmite mèdios sotziales o simplemen
 
 Custa aplicatzione est sena publitzidade. Unas cantas funtziones recherint un'agiornamentu a pagamentu.
 
-SD Maid 2/SE est su sighidore de SD Maid 1/Legacy.
+Cleanerx 2/SE est su sighidore de Cleanerx 1/Legacy.
 Otimizadu pro versiones prus noas de Android e focalizadu in sa limpiadura.
 
 Custa aplicatzione tenet funtziones optzionales chi impreant s'API de su Servìtziu de Atzessibilidade pro automatizare atziones fastigiosas.
 Impreende s'API de su Servìtziu de Atzessibilidade, custa aplicatzione podet prèmere butones pro te pro esecutare operatziones in prus aplicatziones, pro esempru sa bogadura de sas caches.
 Custa aplicatzione non impreat s'API de su Servìtziu de Atzessibilidade pro collire informatziones.
 
-SD Maid 2/SE est un'Aplicatzione Gestore de Files e Limpiadore.
+Cleanerx 2/SE est un'Aplicatzione Gestore de Files e Limpiadore.

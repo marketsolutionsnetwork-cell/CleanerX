@@ -28,7 +28,7 @@ class SecurityCenterMissingPermissionException(
         infoActionLabel = com.cleanerx.app.common.R.string.general_help_action.toCaString(),
         infoAction = {
             try {
-                val url = "https://github.com/d4rken-org/sdmaid-se/wiki/AppCleaner#commiuisecuritycenter".toUri()
+                val url = "https://github.com/d4rken-org/Cleanerx/wiki/AppCleaner#commiuisecuritycenter".toUri()
                 val intent = Intent(Intent.ACTION_VIEW, url).apply {
                     addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                 }

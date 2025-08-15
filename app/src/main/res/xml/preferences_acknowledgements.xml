@@ -16,7 +16,7 @@
             app:iconSpaceReserved="false">
             <intent
                 android:action="android.intent.action.VIEW"
-                android:data="https://crowdin.com/project/sdmaid-se" />
+                android:data="https://crowdin.com/project/Cleanerx" />
         </com.cleanerx.app.common.preferences.IntentPreference>
     </PreferenceCategory>
     <PreferenceCategory

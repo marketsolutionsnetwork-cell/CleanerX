@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE FOSS</string>
+    <string name="app_name_upgraded">Cleanerx SE FOSS</string>
     <string name="app_name_upgrade_postfix">FOSS</string>
-    <string name="upgrade_feature_requires_pro">Cal l\'SD Maid SE FOSS</string>
-    <string name="upgrades_dashcard_title">Actualització de l\'SD Maid</string>
+    <string name="upgrade_feature_requires_pro">Cal l\'Cleanerx SE FOSS</string>
+    <string name="upgrades_dashcard_title">Actualització de l\'Cleanerx</string>
     <string name="upgrades_dashcard_body">Desbloquegeu funcions addicionals i convertiu-vos en mecenes per donar suport al continuïtat del suport!</string>
     <string name="upgrades_dashcard_upgrade_action">Actualitza</string>
-    <string name="upgrade_screen_title">Millora l\'SD Maid</string>
-    <string name="upgrade_screen_preamble">L\'SD Maid no té anuncis i no ven dades d\'usuaris. El desenvolupament continuat només és possible gràcies a tots vosaltres.</string>
+    <string name="upgrade_screen_title">Millora l\'Cleanerx</string>
+    <string name="upgrade_screen_preamble">L\'Cleanerx no té anuncis i no ven dades d\'usuaris. El desenvolupament continuat només és possible gràcies a tots vosaltres.</string>
     <string name="upgrade_screen_how_title">Com ajudar</string>
     <string name="upgrade_screen_how_body">Convertiu-vos en mecenes i patrocinadors del desenvolupament! Toqueu el botó següent per activar totes les funcions addicionals i obrir el meu perfil de patrocinadors del GitHub.</string>
     <string name="upgrade_screen_why_title">Això evoca 🪄</string>

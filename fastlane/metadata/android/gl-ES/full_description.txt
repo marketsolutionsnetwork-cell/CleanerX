@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> é o asistente de confianza do teu Android, para mantelo limpo e ordenado.
+<i>Cleanerx 2/SE</i> é o asistente de confianza do teu Android, para mantelo limpo e ordenado.
 
 Ninguén é perfecto e Android tampouco o é.
 * As aplicacións que xa eliminaches deixan algo atrás.
@@ -6,9 +6,9 @@ Ninguén é perfecto e Android tampouco o é.
 * O teu almacenamento está a recompilar ficheiros e cartafoles que non recoñeces.
 * Fotos duplicadas na túa galería.
 
-Non imos continuar aquí… Deixa que SD Maid 2/SE che axude!
+Non imos continuar aquí… Deixa que Cleanerx 2/SE che axude!
 
-SD Maid 2/SE é un xestor de aplicacións e ficheiros especializado en saber que aplicacións crearon ficheiros específicos no teu dispositivo. SD Maid 2/SE busca no teu dispositivo e compara os ficheiros coas aplicacións instaladas para ofrecer opcións para liberar espazo de almacenamento de forma segura.
+Cleanerx 2/SE é un xestor de aplicacións e ficheiros especializado en saber que aplicacións crearon ficheiros específicos no teu dispositivo. Cleanerx 2/SE busca no teu dispositivo e compara os ficheiros coas aplicacións instaladas para ofrecer opcións para liberar espazo de almacenamento de forma segura.
 
 ✨ Limpa despois de desinstalar aplicacións
 Se as aplicacións crean ficheiros fóra dos seus cartafoles designados, os ficheiros poden permanecer mesmo despois de desinstalar as aplicacións. A ferramenta "Buscador de Restos" atopa os restos das aplicacións, diche a que aplicación pertencían e axúdache a eliminalos.
@@ -30,11 +30,11 @@ Descargas duplicadas, fotos enviadas a través de redes sociais ou simplemente i
 
 Esta aplicación non ten publicidade. Algunhas funcións requiren unha actualización de pago.
 
-SD Maid 2/SE é o sucesor de SD Maid 1/Legacy.
+Cleanerx 2/SE é o sucesor de Cleanerx 1/Legacy.
 Optimizado para as versións máis recentes de Android e centrado na limpeza.
 
 Esta aplicación ten funcións opcionais que utilizan a API do Servizo de Accesibilidade para automatizar accións tediosas.
 Usando a API do Servizo de Accesibilidade, esta aplicación pode facer clic en botóns por ti para realizar operacións en múltiples aplicacións, por exemplo, eliminar cachés.
 Esta aplicación non utiliza a API do Servizo de Accesibilidade para recompilar información.
 
-SD Maid 2/SE é unha aplicación de Xestor de Ficheiros e Limpador.
+Cleanerx 2/SE é unha aplicación de Xestor de Ficheiros e Limpador.

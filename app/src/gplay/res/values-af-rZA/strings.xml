@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">Vereis SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Gradeer SD Maid op</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro bied beter resultate, meer funksies en opsies vir kraggebruikers.</string>
+    <string name="upgrade_feature_requires_pro">Vereis Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Gradeer Cleanerx op</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro bied beter resultate, meer funksies en opsies vir kraggebruikers.</string>
     <string name="upgrades_dashcard_upgrade_action">Gradeer op</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play is nie beskikbaar nie</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid kan nie aan Google Play koppel nie. Is Google Play geïnstalleer en opgedateer? Is jou Google-rekening aangemeld? Probeer om die kas van die Google Play-toepassing skoon te maak en jou toestel herlaai.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx kan nie aan Google Play koppel nie. Is Google Play geïnstalleer en opgedateer? Is jou Google-rekening aangemeld? Probeer om die kas van die Google Play-toepassing skoon te maak en jou toestel herlaai.</string>
     <string name="upgrades_no_purchases_found_check_account">Geen aankope gevind nie. Gebruik jy die regte rekening?</string>
-    <string name="upgrade_screen_title">Kry SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid het geen advertensies nie en verkoop nie gebruikersdata nie. My werk word deur jou gefinansier ❤️.</string>
+    <string name="upgrade_screen_title">Kry Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx het geen advertensies nie en verkoop nie gebruikersdata nie. My werk word deur jou gefinansier ❤️.</string>
     <string name="upgrade_screen_benefits_title">Voordele</string>
     <string name="upgrade_screen_benefits_body">• Toepassing skoonmaak 💯\n• Geskeduleerde bewerkings ⏰\n• Ekstra opsies vir alle gereedskap ⚙️\n• Jou eie uitvee reëls ✍️\n• \'n Gemotiveerde ontwikkelaar 🧙\nen meer…</string>
     <string name="upgrade_screen_how_title">Opsies</string>

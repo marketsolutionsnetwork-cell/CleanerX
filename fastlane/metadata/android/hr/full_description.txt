@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> je pouzdani pomoćnik vašeg Androida koji ga održava čistim i urednim.
+<i>Cleanerx 2/SE</i> je pouzdani pomoćnik vašeg Androida koji ga održava čistim i urednim.
 
 Nitko nije savršen, pa tako ni Android.
 * Aplikacije koje ste već uklonili ostavljaju nešto iza sebe.
@@ -6,9 +6,9 @@ Nitko nije savršen, pa tako ni Android.
 * Vaša pohrana prikuplja datoteke i mape koje ne prepoznajete.
 * Duplicirane fotografije u vašoj galeriji.
 
-Nemojmo ovdje duljiti… Neka vam SD Maid 2/SE pomogne!
+Nemojmo ovdje duljiti… Neka vam Cleanerx 2/SE pomogne!
 
-SD Maid 2/SE je upravitelj aplikacija i datoteka koji je specijaliziran za prepoznavanje koje su aplikacije stvorile određene datoteke na vašem uređaju. SD Maid 2/SE pretražuje vaš uređaj i uspoređuje datoteke s instaliranim aplikacijama kako bi ponudio opcije za sigurno oslobađanje prostora za pohranu.
+Cleanerx 2/SE je upravitelj aplikacija i datoteka koji je specijaliziran za prepoznavanje koje su aplikacije stvorile određene datoteke na vašem uređaju. Cleanerx 2/SE pretražuje vaš uređaj i uspoređuje datoteke s instaliranim aplikacijama kako bi ponudio opcije za sigurno oslobađanje prostora za pohranu.
 
 ✨ Očistite nakon deinstaliranja aplikacija
 Ako aplikacije stvaraju datoteke izvan svojih određenih mapa, datoteke mogu ostati čak i nakon deinstaliranja aplikacija. Alat "Tražitelj ostataka" pronalazi ostatke aplikacija, govori vam kojoj su aplikaciji pripadali i pomaže vam da ih izbrišete.
@@ -30,11 +30,11 @@ Duplicirana preuzimanja, fotografije poslane putem društvenih medija ili samo s
 
 Ova aplikacija je bez oglasa. Neke značajke zahtijevaju plaćenu nadogradnju.
 
-SD Maid 2/SE nasljednik je SD Maid 1/Legacy.
+Cleanerx 2/SE nasljednik je Cleanerx 1/Legacy.
 Optimiziran za novije verzije Androida i usmjeren na čišćenje.
 
 Ova aplikacija ima opcionalne značajke koje koriste API Usluge pristupačnosti za automatizaciju zamornih radnji.
 Koristeći API Usluge pristupačnosti, ova aplikacija može kliknuti gumbe umjesto vas kako bi izvršila operacije na više aplikacija, npr. brisanje predmemorija.
 Ova aplikacija ne koristi API Usluge pristupačnosti za prikupljanje informacija.
 
-SD Maid 2/SE je Upravitelj datoteka i Aplikacija za čišćenje.
+Cleanerx 2/SE je Upravitelj datoteka i Aplikacija za čišćenje.

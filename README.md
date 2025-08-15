@@ -1,6 +1,6 @@
 <img src="https://github.com/d4rken-org/cleanerx/raw/main/.assets/banner.png" width="400" alt="Banner">
 
-# SD Maid 2/SE
+# Cleanerx 2/SE
 
 [![API](https://img.shields.io/badge/API-26%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=26)
 [![Crowdin](https://badges.crowdin.net/cleanerx/localized.svg)](https://crowdin.com/project/cleanerx)
@@ -10,9 +10,9 @@
 [![Google Play Downloads](https://img.shields.io/endpoint?color=green&logo=google-play&logoColor=green&url=https%3A%2F%2Fplay.cuzi.workers.dev%2Fplay%3Fi%3Dcom.cleanerx.app%26l%3DGoogle%2520Play%26m%3D%24totalinstalls)](https://github.com/d4rken-org/cleanerx/main/README.md#download)
 [![⭐](https://img.shields.io/endpoint?url=https%3A%2F%2Fplay.cuzi.workers.dev%2Fplay%3Fi%3Dcom.cleanerx.app%26gl%3DUS%26hl%3Den%26l%3D%25E2%25AD%2590%26m%3D%24rating)](https://github.com/d4rken-org/cleanerx/main/README.md#download)
 
-> _**SD Maid 2/SE is actively being worked on and not feature complete. Feature requests are welcome!**_
+> _**Cleanerx 2/SE is actively being worked on and not feature complete. Feature requests are welcome!**_
 
-[Cleanerx](https://github.com/d4rken-org/cleanerx) (AKA SD Maid 2) is a file management tool for Android that
+[Cleanerx](https://github.com/d4rken-org/cleanerx) (AKA Cleanerx 2) is a file management tool for Android that
 specialises in maintenance. Its core purpose is freeing up space and removing unwanted data.
 
 Features include:
@@ -27,9 +27,9 @@ Features include:
 * Root and Shizuku support
 
 [Cleanerx](https://github.com/d4rken-org/cleanerx) is the successor
-to [SD Maid](https://play.google.com/store/apps/details?id=eu.thedarken.sdm). A complete rewrite, optimized for newer
-Android versions, with a focus on [SD Maid's](https://play.google.com/store/apps/details?id=eu.thedarken.sdm) most
-popular features. More details about SD Maid vs Cleanerx can be found in
+to [Cleanerx](https://play.google.com/store/apps/details?id=eu.thedarken.sdm). A complete rewrite, optimized for newer
+Android versions, with a focus on [Cleanerx's](https://play.google.com/store/apps/details?id=eu.thedarken.sdm) most
+popular features. More details about Cleanerx vs Cleanerx can be found in
 the [FAQ](https://github.com/d4rken-org/cleanerx/wiki/FAQ).
 
 ## Download
@@ -45,7 +45,7 @@ the [FAQ](https://github.com/d4rken-org/cleanerx/wiki/FAQ).
 
 ## Support the project
 
-SD Maid has no ads and doesn't sell your data.
+Cleanerx has no ads and doesn't sell your data.
 
 Development is financed by individual user contributions, i.e. you buying the upgrade on Google Play or becoming a
 sponsor ❤️.

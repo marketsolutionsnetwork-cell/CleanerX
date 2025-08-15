@@ -91,7 +91,7 @@ class RootManager @Inject constructor(
     }
 
     /**
-     * Did the user consent to SD Maid using root and is root available?
+     * Did the user consent to Cleanerx using root and is root available?
      */
     val useRoot: Flow<Boolean> = settings.useRoot.flow
         .mapLatest { (it ?: false) && isRooted() }

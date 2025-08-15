@@ -12,7 +12,7 @@ import com.cleanerx.app.common.error.LocalizedError
 import com.cleanerx.app.common.error.asErrorDialogBuilder
 
 open class AutomationCompatibilityException(
-    override val message: String = "SD Maid couldn’t figure out the screen layout. If this keeps happening, your language or setup might not be fully supported. Check for updates or reach out to me so I can fix it."
+    override val message: String = "Cleanerx couldn’t figure out the screen layout. If this keeps happening, your language or setup might not be fully supported. Check for updates or reach out to me so I can fix it."
 ) : AutomationException(), HasLocalizedError {
 
     override fun getLocalizedError(): LocalizedError = LocalizedError(

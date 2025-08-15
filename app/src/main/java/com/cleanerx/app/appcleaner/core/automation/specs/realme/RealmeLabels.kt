@@ -26,7 +26,7 @@ class RealmeLabels @Inject constructor(
             when {
                 "en".toLang() == lang -> setOf(
                     "Storage usage",
-                    // https://github.com/d4rken-org/sdmaid-se/issues/744
+                    // https://github.com/d4rken-org/Cleanerx/issues/744
                     "Storage & cache"
                 )
 

@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> është ndihmësi i besuar i Android-it tuaj, për ta mbajtur atë të pastër dhe të rregullt.
+<i>Cleanerx 2/SE</i> është ndihmësi i besuar i Android-it tuaj, për ta mbajtur atë të pastër dhe të rregullt.
 
 Askush nuk është i përkryer dhe as Android.
 *Aplikacionet që keni hequr tashmë lënë diçka pas.
@@ -6,9 +6,9 @@ Askush nuk është i përkryer dhe as Android.
 * Hapësira juaj ruajtëse po mbledh skedarë dhe dosje që nuk i njihni.
 * Foto duplikat në galerinë tuaj.
 
-Le të mos vazhdojmë këtu… Lejoni që SD Maid 2/SE të ju ndihmojë!
+Le të mos vazhdojmë këtu… Lejoni që Cleanerx 2/SE të ju ndihmojë!
 
-SD Maid 2/SE është një aplikacion dhe menaxher skedarësh që specializohet në njohjen e aplikacioneve që kanë krijuar skedarë specifikë në pajisjen tuaj. SD Maid 2/SE kërkon pajisjen juaj dhe krahason skedarët me aplikacionet e instaluara për të ofruar opsione për lirimin e sigurt të hapësirës ruajtëse.
+Cleanerx 2/SE është një aplikacion dhe menaxher skedarësh që specializohet në njohjen e aplikacioneve që kanë krijuar skedarë specifikë në pajisjen tuaj. Cleanerx 2/SE kërkon pajisjen juaj dhe krahason skedarët me aplikacionet e instaluara për të ofruar opsione për lirimin e sigurt të hapësirës ruajtëse.
 
 ✨ Pastron pas çinstalimit të aplikacioneve
 Nëse aplikacionet krijojnë skedarë jashtë dosjeve të tyre të përcaktuara, atëherë skedarët mund të mbeten edhe pas çinstalimit të aplikacioneve. Mjeti "Gjetës i Mbetjeve" gjen mbetjet e aplikacioneve, ju tregon se cilit aplikacion i përkisnin dhe ju ndihmon t'i fshini ato.
@@ -30,11 +30,11 @@ Shkarkime të dyfishta, foto të dërguara përmes mediave sociale ose thjesht f
 
 Ky aplikacion është pa reklama. Disa veçori kërkojnë një përmirësim me pagesë.
 
-SD Maid 2/SE është pasardhësi i SD Maid 1/Legacy.
+Cleanerx 2/SE është pasardhësi i Cleanerx 1/Legacy.
 Optimizuar dhe i përshtatur për versionet më të reja të Android-it dhe fokusuar në pastrimin.
 
 Ky aplikacion ka veçori opsionale që përdorin API-në e Shërbimit të Aksesueshmërisë për të automatizuar veprimet e lodhshme.
 Duke përdorur API-në e Shërbimit të Aksesueshmërisë, ky aplikacion mund të klikojë butonat që ju të kryeni operacione në shumë aplikacione, p.sh. fshirja e cache-ve.
 Ky aplikacion nuk përdor API-në e Shërbimit të Aksesueshmërisë për të mbledhur informacione.
 
-SD Maid 2/SE është një aplikacion Menaxhues i dosjeve & Pastrues.
+Cleanerx 2/SE është një aplikacion Menaxhues i dosjeve & Pastrues.

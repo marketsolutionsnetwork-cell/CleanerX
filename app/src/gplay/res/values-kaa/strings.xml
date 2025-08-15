@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE Pro</string>
+    <string name="app_name_upgraded">Cleanerx SE Pro</string>
     <string name="app_name_upgrade_postfix">Pro</string>
-    <string name="upgrade_feature_requires_pro">SD Maid SE Pro talap etiledi</string>
-    <string name="upgrades_dashcard_title">SD Maid di jańalaw</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro jaqsıraq nátiyje, kóbirek funkciyalar hám quwatlı paydalanıwshılar ushın variantlardı usınadı.</string>
+    <string name="upgrade_feature_requires_pro">Cleanerx SE Pro talap etiledi</string>
+    <string name="upgrades_dashcard_title">Cleanerx di jańalaw</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro jaqsıraq nátiyje, kóbirek funkciyalar hám quwatlı paydalanıwshılar ushın variantlardı usınadı.</string>
     <string name="upgrades_dashcard_upgrade_action">Jańalaw</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play qol jetpeydi</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid Google Play menen baylanısa almadı. Google Play ornatılǵan hám jańalanǵan ba? Google akkawntıńız kiriw jasalǵan ba? Google Play ilovasınıń keshin tazalaw hám qurılmańızdı qayta júklep kórıń.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx Google Play menen baylanısa almadı. Google Play ornatılǵan hám jańalanǵan ba? Google akkawntıńız kiriw jasalǵan ba? Google Play ilovasınıń keshin tazalaw hám qurılmańızdı qayta júklep kórıń.</string>
     <string name="upgrades_no_purchases_found_check_account">Satıp alıwlar tabılmadı. Durıs akkawnt paydalanıp atırsız ba?</string>
-    <string name="upgrade_screen_title">SD Maid SE Pro alıw</string>
-    <string name="upgrade_screen_preamble">SD Maid de reklama joq hám paydalanıwshı maǵlıwmatların satpaydı. Meniń jumısım siz tárepinen qárejelep turıladı ❤️.</string>
+    <string name="upgrade_screen_title">Cleanerx SE Pro alıw</string>
+    <string name="upgrade_screen_preamble">Cleanerx de reklama joq hám paydalanıwshı maǵlıwmatların satpaydı. Meniń jumısım siz tárepinen qárejelep turıladı ❤️.</string>
     <string name="upgrade_screen_benefits_title">Artıqmashlıqlar</string>
     <string name="upgrade_screen_benefits_body">• Ilova tazalaw 💯\n• Rejelestirilgen ámeliyatlar ⏰\n• Barlıq ásbaplar ushın qosımsha variantlar ⚙️\n• Óz óshiriw qaǵıydalarıńız ✍️\n• Motivaciyalanǵan baǵdarlamashı 🧙\nhám basqa…</string>
     <string name="upgrade_screen_how_title">Variantlar</string>

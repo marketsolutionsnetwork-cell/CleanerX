@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> är din Androids betrodda assistent för att hålla den ren och snygg.
+<i>Cleanerx 2/SE</i> är din Androids betrodda assistent för att hålla den ren och snygg.
 
 Ingen är perfekt och inte Android heller.
 * Appar som du redan har tagit bort lämnar något efter sig.
@@ -6,9 +6,9 @@ Ingen är perfekt och inte Android heller.
 * Ditt lagringsutrymme samlar på sig filer och mappar du inte känner igen.
 * Dubbletter av foton i ditt galleri.
 
-Låt oss inte fortsätta här... Låt SD Maid 2/SE hjälpa dig!
+Låt oss inte fortsätta här... Låt Cleanerx 2/SE hjälpa dig!
 
-SD Maid 2/SE är en app- och filhanterare som specialiserat sig på att veta vilka appar som har skapat specifika filer på din enhet. SD Maid 2/SE söker igenom din enhet och jämför filer med installerade appar för att erbjuda alternativ för att säkert frigöra lagringsutrymme.
+Cleanerx 2/SE är en app- och filhanterare som specialiserat sig på att veta vilka appar som har skapat specifika filer på din enhet. Cleanerx 2/SE söker igenom din enhet och jämför filer med installerade appar för att erbjuda alternativ för att säkert frigöra lagringsutrymme.
 
 ✨ Städa upp efter avinstallation av appar
 Om appar skapar filer utanför sina avsedda mappar kan filerna finnas kvar även efter att apparna har avinstallerats. Verktyget "CorpseFinder" (KadavSökare) hittar app-rester, talar om för dig vilken app de tillhörde och hjälper dig att ta bort dem.
@@ -30,11 +30,11 @@ Dubbla nedladdningar, foton skickade via sociala medier eller bara liknande bild
 
 Denna app är reklamfri. Vissa funktioner kräver en betald uppgradering.
 
-SD Maid 2/SE är efterträdaren till SD Maid 1/Legacy.
+Cleanerx 2/SE är efterträdaren till Cleanerx 1/Legacy.
 Optimerad för nyare Android-versioner och fokuserad på att städa upp.
 
 Denna app har valfria funktioner som använder AccessibilityService API för att automatisera tråkiga åtgärder.
 Med hjälp av AccessibilityService API kan denna app klicka på knappar åt dig för att utföra åtgärder på flera appar, t.ex. radera cacher.
 Denna app använder inte AccessibilityService API för att samla in information.
 
-SD Maid 2/SE är en filhanterare och rengöringsapp.
+Cleanerx 2/SE är en filhanterare och rengöringsapp.

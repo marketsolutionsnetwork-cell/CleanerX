@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> là trợ lý đáng tin cậy trên Android của bạn, giúp thiết bị luôn sạch sẽ và gọn gàng.
+<i>Cleanerx 2/SE</i> là trợ lý đáng tin cậy trên Android của bạn, giúp thiết bị luôn sạch sẽ và gọn gàng.
 
 Không ai là hoàn hảo cả và Android cũng vậy.
 * Những ứng dụng bạn đã gỡ bỏ sẽ để lại các tập tin rác.
@@ -6,9 +6,9 @@ Không ai là hoàn hảo cả và Android cũng vậy.
 * Bộ lưu trữ của bạn đang thu thập các tệp và thư mục mà bạn không nhận ra.
 * Ảnh trùng lặp trong thư viện của bạn.
 
-Đừng tiếp tục ở đây nữa… Hãy để SD Maid 2/SE giúp bạn!
+Đừng tiếp tục ở đây nữa… Hãy để Cleanerx 2/SE giúp bạn!
 
-SD Maid 2/SE là trình quản lý tệp và ứng dụng chuyên biết ứng dụng nào đã tạo các tệp cụ thể trên thiết bị của bạn. SD Maid 2/SE tìm kiếm thiết bị của bạn và so sánh các tệp với các ứng dụng đã cài đặt để cung cấp các tùy chọn giải phóng dung lượng lưu trữ một cách an toàn.
+Cleanerx 2/SE là trình quản lý tệp và ứng dụng chuyên biết ứng dụng nào đã tạo các tệp cụ thể trên thiết bị của bạn. Cleanerx 2/SE tìm kiếm thiết bị của bạn và so sánh các tệp với các ứng dụng đã cài đặt để cung cấp các tùy chọn giải phóng dung lượng lưu trữ một cách an toàn.
 
 ✨ Dọn dẹp sau khi gỡ cài đặt ứng dụng
 Nếu ứng dụng tạo tệp bên ngoài thư mục được chỉ định thì tệp có thể vẫn còn ngay cả sau khi gỡ cài đặt ứng dụng. Công cụ "Tìm kiếm tệp rác" tìm kiếm các phần còn lại của ứng dụng, cho bạn biết chúng thuộc về ứng dụng nào và giúp bạn xóa chúng.
@@ -30,11 +30,11 @@ Các bản tải xuống trùng lặp, ảnh được gửi qua mạng xã hội
 
 Ứng dụng này không có quảng cáo. Một số tính năng yêu cầu trả phí để nâng cấp.
 
-SD Maid 2/SE là sự kế thừa của SD Maid 1/Legacy.
+Cleanerx 2/SE là sự kế thừa của Cleanerx 1/Legacy.
 Được tối ưu hóa cho các phiên bản Android mới hơn và tập trung vào việc dọn dẹp.
 
 Ứng dụng này có các tính năng tùy chọn sử dụng API Dịch vụ trợ năng để tự động hóa các hành động tẻ nhạt.
 Bằng cách sử dụng API Dịch vụ trợ năng, ứng dụng này có thể nhấp vào các nút để bạn thực hiện các thao tác trên nhiều ứng dụng, ví dụ. xóa bộ nhớ đệm.
 Ứng dụng này không sử dụng API Dịch vụ trợ năng để thu thập thông tin.
 
-SD Maid 2/SE là Ứng dụng quản lý tệp & dọn dẹp.
+Cleanerx 2/SE là Ứng dụng quản lý tệp & dọn dẹp.

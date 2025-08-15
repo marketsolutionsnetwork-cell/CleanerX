@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE Pro</string>
+    <string name="app_name_upgraded">Cleanerx SE Pro</string>
     <string name="app_name_upgrade_postfix">Pro</string>
-    <string name="upgrade_feature_requires_pro">Cal l\'SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Actualització de l\'SD Maid</string>
-    <string name="upgrades_dashcard_body">L\'SD Maid Pro ofereix millors resultats, més funcions i opcions per als usuaris més avançats.</string>
+    <string name="upgrade_feature_requires_pro">Cal l\'Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Actualització de l\'Cleanerx</string>
+    <string name="upgrades_dashcard_body">L\'Cleanerx Pro ofereix millors resultats, més funcions i opcions per als usuaris més avançats.</string>
     <string name="upgrades_dashcard_upgrade_action">Actualitza</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play està no disponible</string>
-    <string name="upgrades_gplay_unavailable_error_description">L\'SD Maid no es pot connectar al Google Play. El Google Play està instal·lat i actualitzat? Heu iniciat sessió amb el vostre compte de Google? Proveu d\'esborrar la memòria cau de l\'aplicació Google Play i reinicieu el dispositiu.</string>
+    <string name="upgrades_gplay_unavailable_error_description">L\'Cleanerx no es pot connectar al Google Play. El Google Play està instal·lat i actualitzat? Heu iniciat sessió amb el vostre compte de Google? Proveu d\'esborrar la memòria cau de l\'aplicació Google Play i reinicieu el dispositiu.</string>
     <string name="upgrades_no_purchases_found_check_account">No s\'han trobat compres. Esteu utilitzant el compte correcte?</string>
-    <string name="upgrade_screen_title">Obtén l\'SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">L\'SD Maid no té anuncis i no ven les dades d\'usuari. El meu treball està finançat per vosaltres.</string>
+    <string name="upgrade_screen_title">Obtén l\'Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">L\'Cleanerx no té anuncis i no ven les dades d\'usuari. El meu treball està finançat per vosaltres.</string>
     <string name="upgrade_screen_benefits_title">Avantatges</string>
     <string name="upgrade_screen_benefits_body">• Neteja d\'aplicacions 💯\n• Operacions programades ⏰\n• Opcions extres per a totes les eines ⚙️\n• Les vostres pròpies regles d\'eliminació ✍️\n• Un desenvolupador motivat 🧙\ni molt més…</string>
     <string name="upgrade_screen_how_title">Opcions</string>

@@ -41,7 +41,7 @@
             app:layout_constraintStart_toEndOf="@id/icon"
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintVertical_chainStyle="packed"
-            tools:text="SD Maid" />
+            tools:text="Cleanerx" />
 
         <TextView
             android:id="@+id/secondary"

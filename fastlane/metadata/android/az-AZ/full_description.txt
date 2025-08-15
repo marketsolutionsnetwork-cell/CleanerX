@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> Android cihazınızı təmiz və səliqəli saxlamaq üçün etibarlı köməkçinizdir.
+<i>Cleanerx 2/SE</i> Android cihazınızı təmiz və səliqəli saxlamaq üçün etibarlı köməkçinizdir.
 
 Heç kim mükəmməl deyil, Android də həmçinin.
 * Artıq sildiyiniz tətbiqlər arxada nəsə buraxır.
@@ -6,9 +6,9 @@ Heç kim mükəmməl deyil, Android də həmçinin.
 * Yaddaşınız tanımadığınız faylları və qovluqları toplayır.
 * Qalereyanızda təkrarlanan şəkillər.
 
-Burada davam etməyək... Qoy SD Maid 2/SE sizə kömək etsin!
+Burada davam etməyək... Qoy Cleanerx 2/SE sizə kömək etsin!
 
-SD Maid 2/SE, hansı tətbiqlərin cihazınızda xüsusi fayllar yaratdığını bilməkdə ixtisaslaşmış bir tətbiq və fayl meneceridir. SD Maid 2/SE cihazınızı axtarır və yaddaş yerini təhlükəsiz şəkildə boşaltmaq üçün seçimlər təklif etmək məqsədilə faylları quraşdırılmış tətbiqlərlə müqayisə edir.
+Cleanerx 2/SE, hansı tətbiqlərin cihazınızda xüsusi fayllar yaratdığını bilməkdə ixtisaslaşmış bir tətbiq və fayl meneceridir. Cleanerx 2/SE cihazınızı axtarır və yaddaş yerini təhlükəsiz şəkildə boşaltmaq üçün seçimlər təklif etmək məqsədilə faylları quraşdırılmış tətbiqlərlə müqayisə edir.
 
 ✨ Tətbiqləri sildikdən sonra təmizləyin
 Əgər tətbiqlər təyin olunmuş qovluqlarından kənarda fayllar yaradırsa, tətbiqləri sildikdən sonra da fayllar qala bilər. "QalıqAxtaran" aləti tətbiq qalıqlarını tapır, onların hansı tətbiqə aid olduğunu sizə bildirir və onları silməyə kömək edir.
@@ -30,11 +30,11 @@ Təkrarlanan yükləmələr, sosial media vasitəsilə göndərilən şəkillər
 
 Bu tətbiq reklamsızdır. Bəzi xüsusiyyətlər pullu təkmilləşdirmə tələb edir.
 
-SD Maid 2/SE, SD Maid 1/Legacy-nin davamçısıdır.
+Cleanerx 2/SE, Cleanerx 1/Legacy-nin davamçısıdır.
 Daha yeni Android versiyaları üçün optimallaşdırılıb və təmizləməyə fokuslanıb.
 
 Bu tətbiqdə yorucu hərəkətləri avtomatlaşdırmaq üçün Əlçatanlıq Xidməti API-sindən istifadə edən isteğe bağlı xüsusiyyətlər var.
 Əlçatanlıq Xidməti API-sindən istifadə edərək, bu tətbiq çoxsaylı tətbiqlərdə əməliyyatlar yerinə yetirmək üçün sizin üçün düymələrə basa bilər, məsələn, keşləri silmək.
 Bu tətbiq məlumat toplamaq üçün Əlçatanlıq Xidməti API-sindən istifadə etmir.
 
-SD Maid 2/SE bir Fayl Meneceri və Təmizləyici Tətbiqidir.
+Cleanerx 2/SE bir Fayl Meneceri və Təmizləyici Tətbiqidir.

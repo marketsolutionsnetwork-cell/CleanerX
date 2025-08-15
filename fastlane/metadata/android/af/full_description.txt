@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> is jou Android se vertroude assistent om dit skoon en netjies te hou.
+<i>Cleanerx</i> is jou Android se vertroude assistent om dit skoon en netjies te hou.
 
 Niemand is perfek nie en ook nie Android nie.
 * Toepassings wat jy reeds verwyder het, laat iets agter.
@@ -6,9 +6,9 @@ Niemand is perfek nie en ook nie Android nie.
 * Jou berging versamel lêers en vouers wat jy nie herken nie.
 * Duplikaat foto's in jou gallery.
 
-Kom ons gaan nie hier aan nie... Laat SD Maid 2/SE jou help!
+Kom ons gaan nie hier aan nie... Laat Cleanerx jou help!
 
-SD Maid 2/SE is 'n toepassing- en lêerbestuurder wat daarin spesialiseer om te weet watter toepassings spesifieke lêers op jou toestel geskep het. SD Maid 2/SE deursoek jou toestel en vergelyk lêers met geïnstalleerde toepassings om opsies te bied om veilig stoorspasie vry te maak.
+Cleanerx is 'n toepassing- en lêerbestuurder wat daarin spesialiseer om te weet watter toepassings spesifieke lêers op jou toestel geskep het. Cleanerx deursoek jou toestel en vergelyk lêers met geïnstalleerde toepassings om opsies te bied om veilig stoorspasie vry te maak.
 
 ✨ Maak skoon nadat jy programme verwyder het
 As toepassings lêers buite hul aangewese vouers skep, kan lêers bly, selfs nadat die toepassings gedeïnstalleer is. Die "LykVinder"-nutsding vind toepassingsreste, sê vir jou aan watter toepassing dit behoort het en help jou om dit uit te vee.
@@ -30,11 +30,11 @@ Duplikaataflaaie, foto's wat deur sosiale media gestuur word of net soortgelyke 
 
 Hierdie toepassing is advertensievry. Sommige kenmerke vereis 'n betaalde opgradering.
 
-SD Maid 2/SE is die opvolger van SD Maid 1/Legacy.
+Cleanerx is die opvolger van Cleanerx 1/Legacy.
 Geoptimaliseer vir nuwer Android-weergawes en gefokus op skoonmaak.
 
 Hierdie toepassing het opsionele kenmerke wat die Toeganklikheiddiens API gebruik om vervelige aksies te outomatiseer.
 Deur die Toeganklikheiddiens API te gebruik, kan hierdie toepassing knoppies klik sodat u bewerkings op verskeie toepassings kan uitvoer, bv. caches uitvee.
 Hierdie toepassing gebruik nie die Toeganklikheiddiens API om inligting in te samel nie.
 
-SD Maid 2/SE is 'n lêerbestuurder en skoonmaker-app.
+Cleanerx is 'n lêerbestuurder en skoonmaker-app.

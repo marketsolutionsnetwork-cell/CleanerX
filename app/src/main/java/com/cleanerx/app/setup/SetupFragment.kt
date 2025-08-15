@@ -91,7 +91,7 @@ class SetupFragment : Fragment3(R.layout.setup_fragment) {
             setOnMenuItemClickListener {
                 when (it.itemId) {
                     R.id.action_help -> {
-                        webpageTool.open("https://github.com/d4rken-org/sdmaid-se/wiki/Setup")
+                        webpageTool.open("https://github.com/d4rken-org/Cleanerx/wiki/Setup")
                         true
                     }
 
@@ -123,7 +123,7 @@ class SetupFragment : Fragment3(R.layout.setup_fragment) {
 
                             setPositiveButton(android.R.string.ok) { _, _ -> }
                             setNeutralButton(com.cleanerx.app.common.R.string.general_help_action) { _, _ ->
-                                webpageTool.open("https://github.com/d4rken-org/sdmaid-se/wiki/Setup#open_document_tree-activitynotfoundexception")
+                                webpageTool.open("https://github.com/d4rken-org/Cleanerx/wiki/Setup#open_document_tree-activitynotfoundexception")
                             }
                         }
                     } else {
@@ -135,7 +135,7 @@ class SetupFragment : Fragment3(R.layout.setup_fragment) {
                 is SetupEvents.SafWrongPathError -> {
                     Snackbar.make(requireView(), R.string.setup_saf_error_wrong_path, Snackbar.LENGTH_LONG)
                         .setAction(com.cleanerx.app.common.R.string.general_help_action) {
-                            webpageTool.open("https://github.com/d4rken-org/sdmaid-se/wiki/Setup#storage-access-framework")
+                            webpageTool.open("https://github.com/d4rken-org/Cleanerx/wiki/Setup#storage-access-framework")
                         }
                         .show()
                 }

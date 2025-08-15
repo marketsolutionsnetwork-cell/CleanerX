@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">SD Maid SE Pro ያስፈልጋል</string>
-    <string name="upgrades_dashcard_title">SD Maid ያሻሽሉ</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro የተሻሉ ውጤቶች፣ ተጨማሪ ባህሪያት እና ለኃይለኛ ተጠቃሚዎች አማራጮች ይሰጣል።</string>
+    <string name="upgrade_feature_requires_pro">Cleanerx SE Pro ያስፈልጋል</string>
+    <string name="upgrades_dashcard_title">Cleanerx ያሻሽሉ</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro የተሻሉ ውጤቶች፣ ተጨማሪ ባህሪያት እና ለኃይለኛ ተጠቃሚዎች አማራጮች ይሰጣል።</string>
     <string name="upgrades_dashcard_upgrade_action">ያሻሽሉ</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play አይገኝም</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid ከGoogle Play ጋር መገናኘት አይችልም። Google Play ተጭኖ እና ወቅታዊ ነው? የGoogle መለያዎ ገብቷል? የGoogle Play መተግበሪያ መሸጎጫ ማጥራት እና መሳሪያዎን እንደገና ማስጀመር ይሞክሩ።</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx ከGoogle Play ጋር መገናኘት አይችልም። Google Play ተጭኖ እና ወቅታዊ ነው? የGoogle መለያዎ ገብቷል? የGoogle Play መተግበሪያ መሸጎጫ ማጥራት እና መሳሪያዎን እንደገና ማስጀመር ይሞክሩ።</string>
     <string name="upgrades_no_purchases_found_check_account">ምንም ግዢዎች አልተገኙም። ትክክለኛውን መለያ እየተጠቀሙ ነው?</string>
-    <string name="upgrade_screen_title">SD Maid SE Pro ያግኙ</string>
-    <string name="upgrade_screen_preamble">SD Maid ማስታወቂያዎች የሉትም እና የተጠቃሚ መረጃ አይሸጥም። የእኔ ስራ በእርስዎ የሚገለገል ነው ❤️።</string>
+    <string name="upgrade_screen_title">Cleanerx SE Pro ያግኙ</string>
+    <string name="upgrade_screen_preamble">Cleanerx ማስታወቂያዎች የሉትም እና የተጠቃሚ መረጃ አይሸጥም። የእኔ ስራ በእርስዎ የሚገለገል ነው ❤️።</string>
     <string name="upgrade_screen_benefits_title">ጥቅሞች</string>
     <string name="upgrade_screen_benefits_body">• የመተግበሪያ ጽዳት 💯\n• የተመደበ አሠራሮች ⏰\n• ለሁሉም መሣሪያዎች ተጨማሪ አማራጮች ⚙️\n• የራስዎ የመሰረዝ ደንቦች ✍️\n• ተነሳሽ ገንቢ 🧙\nእና ተጨማሪ…</string>
     <string name="upgrade_screen_how_title">አማራጮች</string>

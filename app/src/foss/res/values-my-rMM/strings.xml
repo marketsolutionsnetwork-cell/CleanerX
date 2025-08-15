@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">SD Maid SE FOSS လိုအပ်သည်</string>
-    <string name="upgrades_dashcard_title">SD Maid ကို အဆင့်မြှင့်ရန်</string>
+    <string name="upgrade_feature_requires_pro">Cleanerx SE FOSS လိုအပ်သည်</string>
+    <string name="upgrades_dashcard_title">Cleanerx ကို အဆင့်မြှင့်ရန်</string>
     <string name="upgrades_dashcard_body">အပိုဝန်ဆောင်မှုများကို ဖွင့်ပြီး ဆက်လက်ဖွံ့ဖြိုးတိုးတက်မှုကို ပံ့ပိုးရန် ကူညီသူဖြစ်လာပါ!</string>
     <string name="upgrades_dashcard_upgrade_action">အဆင့်မြှင့်ရန်</string>
-    <string name="upgrade_screen_title">SD Maid ကို တိုးတက်စေရန်</string>
-    <string name="upgrade_screen_preamble">SD Maid တွင် ကြော်ငြာများမရှိပြီး အသုံးပြုသူဒေတာများကို မရောင်းချပါ။ ဆက်လက်ဖွံ့ဖြိုးတိုးတက်မှုသည် သင့်ကြောင့်သာ ဖြစ်နိုင်သည်။</string>
+    <string name="upgrade_screen_title">Cleanerx ကို တိုးတက်စေရန်</string>
+    <string name="upgrade_screen_preamble">Cleanerx တွင် ကြော်ငြာများမရှိပြီး အသုံးပြုသူဒေတာများကို မရောင်းချပါ။ ဆက်လက်ဖွံ့ဖြိုးတိုးတက်မှုသည် သင့်ကြောင့်သာ ဖြစ်နိုင်သည်။</string>
     <string name="upgrade_screen_how_title">ကူညီနည်းလမ်း</string>
     <string name="upgrade_screen_how_body">ကူညီသူဖြစ်ပြီး ဖွံ့ဖြိုးတိုးတက်မှုကို ကမကထပံ့ပိုးပါ! အပိုဝန်ဆောင်မှုများအားလုံးကို ဖွင့်ပြီး ကျွန်ုပ်၏ GitHub Sponsors ပရိုဖိုင်းကို ဖွင့်ရန် အောက်ပါခလုတ်ကို နှိပ်ပါ။</string>
     <string name="upgrade_screen_why_title">ဤအရာသည် မှော်ဆန်သည် 🪄</string>

@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE FOSS</string>
+    <string name="app_name_upgraded">Cleanerx SE FOSS</string>
     <string name="app_name_upgrade_postfix">FOSS</string>
 
-    <string name="upgrade_feature_requires_pro">Jeħtieġ SD Maid SE FOSS</string>
+    <string name="upgrade_feature_requires_pro">Jeħtieġ Cleanerx SE FOSS</string>
 
-    <string name="upgrades_dashcard_title">Aġġorna SD Maid</string>
+    <string name="upgrades_dashcard_title">Aġġorna Cleanerx</string>
     <string name="upgrades_dashcard_body">Iftaħ karatteristiċi addizzjonali u sir patrun biex tappoġġja l-iżvilupp kontinwu!</string>
     <string name="upgrades_dashcard_upgrade_action">Aġġorna</string>
 
-    <string name="upgrade_screen_title">Itjeb SD Maid</string>
-    <string name="upgrade_screen_preamble">SD Maid m\'għandux reklami u ma jbigħx data tal-utenti. L-iżvilupp kontinwu huwa possibbli biss minnek.</string>
+    <string name="upgrade_screen_title">Itjeb Cleanerx</string>
+    <string name="upgrade_screen_preamble">Cleanerx m\'għandux reklami u ma jbigħx data tal-utenti. L-iżvilupp kontinwu huwa possibbli biss minnek.</string>
     <string name="upgrade_screen_how_title">Kif tgħin</string>
     <string name="upgrade_screen_how_body">Sir patrun u isponsorja l-iżvilupp! Agħfas il-buttuna t\'isfel biex tattiva l-karatteristiċi extra kollha u tiftaħ il-profil GitHub Sponsors tiegħi.</string>
     <string name="upgrade_screen_why_title">Dan joħloq 🪄</string>

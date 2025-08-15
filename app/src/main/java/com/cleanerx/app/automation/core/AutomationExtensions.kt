@@ -58,7 +58,7 @@ suspend fun AutomationModule.finishAutomation(
     deviceDetective: DeviceDetective,
 ) = withContext(if (userCancelled) NonCancellable else EmptyCoroutineContext) {
     if (returnToApp) {
-        log(INFO) { "finishAutomation(...): Returning to SD Maid" }
+        log(INFO) { "finishAutomation(...): Returning to Cleanerx" }
         val returnIntern = Intent(context, MainActivity::class.java).apply {
             flags = Intent.FLAG_ACTIVITY_NEW_TASK or
                     Intent.FLAG_ACTIVITY_CLEAR_TOP or

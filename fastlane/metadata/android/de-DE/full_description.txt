@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> ist der vertrauenswürdige Assistent Deines Android-Geräts, der dafür sorgt, dass es sauber und ordentlich bleibt.
+<i>Cleanerx 2/SE</i> ist der vertrauenswürdige Assistent Deines Android-Geräts, der dafür sorgt, dass es sauber und ordentlich bleibt.
 
 Niemand ist perfekt, Android auch nicht.
 * Bereits entfernte Apps lassen Daten zurück.
@@ -6,9 +6,9 @@ Niemand ist perfekt, Android auch nicht.
 * Dein Speicher sammelt Dateien und Verzeichnisse an, die Du nicht kennst.
 * Duplizierte Fotos in deiner Galerie.
 
-Das muss nicht sein... Lasse dir von SD Maid 2/SE helfen!
+Das muss nicht sein... Lasse dir von Cleanerx 2/SE helfen!
 
-SD Maid 2/SE ist eine App und Dateimanager, der darauf spezialisiert ist, zu wissen, welche Apps bestimmte Dateien auf dem Gerät erstellt haben. SD Maid 2/SE durchsucht Ihr Gerät und vergleicht Dateien mit installierten Apps, um Optionen zur sicheren Speicherplatzgewinnung anzubieten.
+Cleanerx 2/SE ist eine App und Dateimanager, der darauf spezialisiert ist, zu wissen, welche Apps bestimmte Dateien auf dem Gerät erstellt haben. Cleanerx 2/SE durchsucht Ihr Gerät und vergleicht Dateien mit installierten Apps, um Optionen zur sicheren Speicherplatzgewinnung anzubieten.
 
 ✨ Bereinigen nach der Deinstallation von Apps
 Wenn Apps Dateien außerhalb ihres vorgesehenen Ordners erstellen, können Dateien auch nach der Deinstallation der Apps verbleiben. Das "Leichenfinder" Tool findet solche Überreste, teilt Ihnen mit zu welcher App sie gehörten und hilft Ihnen diese zu löschen.
@@ -30,11 +30,11 @@ Doppelte Downloads, über Social Media gesendete Fotos oder ähnliche Bilder der
 
 Diese App ist werbefrei. Für ein paar Funktionen ist ein kostenpflichtiges Upgrade erforderlich.
 
-SD Maid 2/SE ist der Nachfolger von SD Maid 1/Legacy.
+Cleanerx 2/SE ist der Nachfolger von Cleanerx 1/Legacy.
 Optimiert für neuere Android-Versionen und aufs Aufräumen ausgerichtet.
 
-SD Maid 2/SE verfügt über optionale Funktionen, die die AccessibilityService-API verwenden, um langwierige Aktionen zu automatisieren.
-Mit der AccessibilityService-API kann SD Maid 2/SE für Sie auf Schaltflächen klicken, um Vorgänge für mehreren Anwendungen durchzuführen, z.B. Caches löschen.
-SD Maid verwendet die AccessibilityService API nicht, um Informationen zu sammeln.
+Cleanerx 2/SE verfügt über optionale Funktionen, die die AccessibilityService-API verwenden, um langwierige Aktionen zu automatisieren.
+Mit der AccessibilityService-API kann Cleanerx 2/SE für Sie auf Schaltflächen klicken, um Vorgänge für mehreren Anwendungen durchzuführen, z.B. Caches löschen.
+Cleanerx verwendet die AccessibilityService API nicht, um Informationen zu sammeln.
 
-SD Maid 2/SE ist eine Dateimanager & App Reiniger.
+Cleanerx 2/SE ist eine Dateimanager & App Reiniger.

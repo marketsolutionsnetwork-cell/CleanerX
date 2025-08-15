@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> zure Androiderako konfiantzazko laguntzailea da, garbi eta txukun mantentzeko.
+<i>Cleanerx 2/SE</i> zure Androiderako konfiantzazko laguntzailea da, garbi eta txukun mantentzeko.
 
 Inor ez da perfektua, eta Android ere ez.
 * Aurretik ezabatutako aplikazioek zeozer uzten dute atzean.
@@ -6,9 +6,9 @@ Inor ez da perfektua, eta Android ere ez.
 * Zure biltegiratzeak ezagutzen ez dituzun fitxategi eta karpetak biltzen ditu.
 * Argazki bikoiztuak zure galerian.
 
-Ez dezagun hemen jarraitu… Utzi SD Maid 2/SE laguntzen!
+Ez dezagun hemen jarraitu… Utzi Cleanerx 2/SE laguntzen!
 
-SD Maid 2/SE aplikazio eta fitxategi-kudeatzaile bat da, zure gailuan aplikazio zehatzek fitxategi espezifikoak sortu dituzten jakiten espezializatua. SD Maid 2/SE zure gailua arakatzen du eta fitxategiak instalatutako aplikazioekin konparatzen ditu biltegiratze-lekua segurtasunez askatzeko aukerak eskaintzeko.
+Cleanerx 2/SE aplikazio eta fitxategi-kudeatzaile bat da, zure gailuan aplikazio zehatzek fitxategi espezifikoak sortu dituzten jakiten espezializatua. Cleanerx 2/SE zure gailua arakatzen du eta fitxategiak instalatutako aplikazioekin konparatzen ditu biltegiratze-lekua segurtasunez askatzeko aukerak eskaintzeko.
 
 ✨ Garbitu aplikazioak desinstalatu ondoren
 Aplikazioek izendatutako karpetetatik kanpo fitxategiak sortzen badituzte, aplikazioak desinstalatu ondoren ere fitxategiak gera daitezke. "Hondar Bilatzailea" tresnak aplikazioen aztarnak aurkitzen ditu, zein aplikaziotakoak ziren esaten dizu eta ezabatzen laguntzen dizu.
@@ -30,11 +30,11 @@ Deskarga bikoiztuak, sare sozialen bidez bidalitako argazkiak edo eszena beraren
 
 Aplikazio honek ez du iragarkirik. Funtzio batzuk erabiltzeko ordainketa-igoera behar da.
 
-SD Maid 2/SE SD Maid 1/Legacy-ren ondorengoa da.
+Cleanerx 2/SE Cleanerx 1/Legacy-ren ondorengoa da.
 Android bertsio berriagoetarako optimizatua eta garbiketan zentratua.
 
 Aplikazio honek aukerako funtzioak ditu, Irisgarritasun Zerbitzuaren APIa erabiltzen dutenak zeregin nekagarriak automatizatzeko.
 Irisgarritasun Zerbitzuaren APIa erabiliz, aplikazio honek botoiak sakatu ditzake zuregatik aplikazio anitzetan eragiketak egiteko, adibidez, cache-memoriak ezabatzen.
 Aplikazio honek ez du Irisgarritasun Zerbitzuaren APIa erabiltzen informazioa biltzeko.
 
-SD Maid 2/SE Fitxategi Kudeatzailea eta Garbitzailea Aplikazioa da.
+Cleanerx 2/SE Fitxategi Kudeatzailea eta Garbitzailea Aplikazioa da.

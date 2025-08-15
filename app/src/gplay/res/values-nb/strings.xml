@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE Pro</string>
+    <string name="app_name_upgraded">Cleanerx SE Pro</string>
     <string name="app_name_upgrade_postfix">Pro</string>
-    <string name="upgrade_feature_requires_pro">Krever SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Oppgrader SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro tilbyr bedre resultater, flere funksjoner og alternativer for avanserte brukere.</string>
+    <string name="upgrade_feature_requires_pro">Krever Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Oppgrader Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro tilbyr bedre resultater, flere funksjoner og alternativer for avanserte brukere.</string>
     <string name="upgrades_dashcard_upgrade_action">Oppgrader</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play er utilgjengelig</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid kan ikke koble til Google Play. Er Google Play installert og oppdatert? Er Google-kontoen din logget inn? Prøv å tømme hurtigbufferen til Google Play-appen, og start enheten på nytt.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx kan ikke koble til Google Play. Er Google Play installert og oppdatert? Er Google-kontoen din logget inn? Prøv å tømme hurtigbufferen til Google Play-appen, og start enheten på nytt.</string>
     <string name="upgrades_no_purchases_found_check_account">Ingen kjøp funnet. Bruker du riktig konto?</string>
-    <string name="upgrade_screen_title">Skaff deg SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid har ingen annonser og selger ikke brukerdata. Arbeidet mitt er finansiert av deg ❤️.</string>
+    <string name="upgrade_screen_title">Skaff deg Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx har ingen annonser og selger ikke brukerdata. Arbeidet mitt er finansiert av deg ❤️.</string>
     <string name="upgrade_screen_benefits_title">Fordeler</string>
     <string name="upgrade_screen_benefits_body">• App-rengjøring 💯\n• Planlagte handlinger ⏰\n• Ekstra alternativer for alle verktøy ⚙️\n• Dine egne regler for sletting ✍️\n• En motivert utvikler 🧙\nog mer…</string>
     <string name="upgrade_screen_how_title">Alternativer</string>

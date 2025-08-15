@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> is de vertrouwde assistent van je Android om deze schoon en netjes te houden.
+<i>Cleanerx 2/SE</i> is de vertrouwde assistent van je Android om deze schoon en netjes te houden.
 
 Niemand is perfect en Android ook niet.
 * Apps die je al hebt verwijderd, laten iets achter.
@@ -6,9 +6,9 @@ Niemand is perfect en Android ook niet.
 * Je opslagruimte verzamelt bestanden en mappen die je niet herkent.
 * Dubbele foto's in je galerij.
 
-Laten we hier niet verder op ingaan... Laat SD Maid 2/SE je helpen!
+Laten we hier niet verder op ingaan... Laat Cleanerx 2/SE je helpen!
 
-SD Maid 2/SE is een app- en bestandsbeheerder die gespecialiseerd is in het weten welke apps specifieke bestanden op je apparaat hebben gemaakt. SD Maid 2/SE doorzoekt je apparaat en vergelijkt bestanden met geïnstalleerde apps om opties te bieden voor het veilig vrijmaken van opslagruimte.
+Cleanerx 2/SE is een app- en bestandsbeheerder die gespecialiseerd is in het weten welke apps specifieke bestanden op je apparaat hebben gemaakt. Cleanerx 2/SE doorzoekt je apparaat en vergelijkt bestanden met geïnstalleerde apps om opties te bieden voor het veilig vrijmaken van opslagruimte.
 
 ✨ Ruim op na het verwijderen van apps
 Als apps bestanden buiten de aangewezen mappen maken, kunnen de bestanden blijven staan, zelfs nadat de apps zijn verwijderd. De tool "RestenVinder" vindt app-resten, vertelt je bij welke app ze hoorden en helpt je ze te verwijderen.
@@ -30,11 +30,11 @@ Dubbele downloads, foto's verzonden via sociale media of gewoon vergelijkbare fo
 
 Deze app is advertentievrij. Voor sommige functies is een betaalde upgrade vereist.
 
-SD Maid 2/SE is de opvolger van SD Maid 1/Legacy.
+Cleanerx 2/SE is de opvolger van Cleanerx 1/Legacy.
 Geoptimaliseerd voor nieuwere Android-versies en gericht op opschonen.
 
 Deze app heeft optionele functies die gebruik maken van de Toegankelijkheidsservice API om vervelende acties te automatiseren.
 Met behulp van de Toegankelijkheidsservice API kan deze app op knoppen klikken waarmee u bewerkingen in meerdere apps kunt uitvoeren, bijv. caches aan het verwijderen.
 Deze app maakt geen gebruik van de Toegankelijkheidsservice API om informatie te verzamelen.
 
-SD Maid 2/SE is een bestandsbeheerder- en opschoonapp.
+Cleanerx 2/SE is een bestandsbeheerder- en opschoonapp.

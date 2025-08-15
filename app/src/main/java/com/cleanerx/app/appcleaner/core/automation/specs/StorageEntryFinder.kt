@@ -199,7 +199,7 @@ class StorageEntryFinder @Inject constructor(
                     // Left pane (main menu) has parent: com.android.settings:id/ll_landleft
                     // Right pane (app setting details) has parent: com.android.settings:id/ll_landright
                     "ll_landleft",
-                    // See https://github.com/d4rken-org/sdmaid-se/issues/1720
+                    // See https://github.com/d4rken-org/Cleanerx/issues/1720
                     "left_fragment"
                 ).any { parent.idContains(it) }
             } != null

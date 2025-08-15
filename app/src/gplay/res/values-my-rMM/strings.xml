@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">SD Maid SE Pro လိုအပ်သည်</string>
-    <string name="upgrades_dashcard_title">SD Maid ကို အဆင့်မြှင့်ပါ</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro သည် ပိုမိုကောင်းမွန်သော ရလဒ်များ၊ ပိုမိုများပြားသော လုပ်ဆောင်ချက်များနှင့် ကျွမ်းကျင်အသုံးပြုသူများအတွက် ရွေးချယ်စရာများကို ပေးပါသည်။</string>
+    <string name="upgrade_feature_requires_pro">Cleanerx SE Pro လိုအပ်သည်</string>
+    <string name="upgrades_dashcard_title">Cleanerx ကို အဆင့်မြှင့်ပါ</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro သည် ပိုမိုကောင်းမွန်သော ရလဒ်များ၊ ပိုမိုများပြားသော လုပ်ဆောင်ချက်များနှင့် ကျွမ်းကျင်အသုံးပြုသူများအတွက် ရွေးချယ်စရာများကို ပေးပါသည်။</string>
     <string name="upgrades_dashcard_upgrade_action">အဆင့်မြှင့်မည်</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play မရရှိနိုင်ပါ</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid သည် Google Play နှင့် ချိတ်ဆက်၍မရပါ။ Google Play ကို ထည့်သွင်းပြီး အပ်ဒိတ်လုပ်ထားပါသလား။ သင့် Google အကောင့် ဝင်ရောက်ထားပါသလား။ Google Play အက်ပ်၏ cache ကို ရှင်းလင်းပြီး သင့်စက်ကို ပြန်လည်စတင်ကြည့်ပါ။</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx သည် Google Play နှင့် ချိတ်ဆက်၍မရပါ။ Google Play ကို ထည့်သွင်းပြီး အပ်ဒိတ်လုပ်ထားပါသလား။ သင့် Google အကောင့် ဝင်ရောက်ထားပါသလား။ Google Play အက်ပ်၏ cache ကို ရှင်းလင်းပြီး သင့်စက်ကို ပြန်လည်စတင်ကြည့်ပါ။</string>
     <string name="upgrades_no_purchases_found_check_account">ဝယ်ယူမှုများ ရှာမတွေ့ပါ။ မှန်ကန်သော အကောင့်ကို အသုံးပြုနေပါသလား။</string>
-    <string name="upgrade_screen_title">SD Maid SE Pro ရယူပါ</string>
-    <string name="upgrade_screen_preamble">SD Maid တွင် ကြော်ငြာများမရှိပါ၊ အသုံးပြုသူဒေတာများကိုလည်း မရောင်းချပါ။ ကျွန်ုပ်၏အလုပ်ကို သင်မှ ငွေကြေးထောက်ပံ့ထားပါသည် ❤️။</string>
+    <string name="upgrade_screen_title">Cleanerx SE Pro ရယူပါ</string>
+    <string name="upgrade_screen_preamble">Cleanerx တွင် ကြော်ငြာများမရှိပါ၊ အသုံးပြုသူဒေတာများကိုလည်း မရောင်းချပါ။ ကျွန်ုပ်၏အလုပ်ကို သင်မှ ငွေကြေးထောက်ပံ့ထားပါသည် ❤️။</string>
     <string name="upgrade_screen_benefits_title">အကျိုးကျေးဇူးများ</string>
     <string name="upgrade_screen_benefits_body">• အက်ပ်သန့်ရှင်းရေး 💯\n• အချိန်ဇယားချထားသော လုပ်ဆောင်မှုများ ⏰\n• ကိရိယာအားလုံးအတွက် အပိုရွေးချယ်စရာများ ⚙️\n• သင့်ကိုယ်ပိုင် ဖျက်သိမ်းမှု စည်းမျဉ်းများ ✍️\n• စိတ်အားထက်သန်သော developer 🧙\nနှင့် အခြား…</string>
     <string name="upgrade_screen_how_title">ရွေးချယ်စရာများ</string>

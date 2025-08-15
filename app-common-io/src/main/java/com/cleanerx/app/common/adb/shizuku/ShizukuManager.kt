@@ -142,7 +142,7 @@ class ShizukuManager @Inject constructor(
     }
 
     /**
-     * Did the user consent to SD Maid using Shizuku and is Shizuku available?
+     * Did the user consent to Cleanerx using Shizuku and is Shizuku available?
      */
     val useShizuku: Flow<Boolean> = settings.useShizuku.flow
         .flatMapLatest { isEnabled ->

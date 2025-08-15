@@ -115,6 +115,6 @@ class InventorySetupModule @Inject constructor(
 
     companion object {
         private val TAG = logTag("Setup", "Inventory", "Module")
-        const val INFO_URL = "https://github.com/d4rken-org/sdmaid-se/wiki/Setup#app-inventory"
+        const val INFO_URL = "https://github.com/d4rken-org/Cleanerx/wiki/Setup#app-inventory"
     }
 }

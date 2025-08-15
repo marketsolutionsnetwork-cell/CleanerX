@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> Android qurilmangizni toza va tartibli saqlash uchun ishonchli yordamchingizdir.
+<i>Cleanerx 2/SE</i> Android qurilmangizni toza va tartibli saqlash uchun ishonchli yordamchingizdir.
 
 Hech kim mukammal emas, Android ham shunday.
 * Siz oʻchirib tashlagan ilovalar ortidan qandaydir qoldiqlarni qoldiradi.
@@ -6,9 +6,9 @@ Hech kim mukammal emas, Android ham shunday.
 * Xotirangiz siz tanimaydigan fayllar va papkalarni toʻplaydi.
 * Galereyangizda takrorlanuvchi suratlar.
 
-Keling, bu yerda toʻxtamaylik... SD Maid 2/SE sizga yordam bersin!
+Keling, bu yerda toʻxtamaylik... Cleanerx 2/SE sizga yordam bersin!
 
-SD Maid 2/SE – bu qurilmangizda qaysi ilovalar maxsus fayllarni yaratganini bilishga ixtisoslashgan ilova va fayl menejeri. SD Maid 2/SE qurilmangizni qidiradi va oʻrnatilgan ilovalar bilan fayllarni solishtirib, xotira joyini xavfsiz boʻshatish uchun imkoniyatlarni taklif qiladi.
+Cleanerx 2/SE – bu qurilmangizda qaysi ilovalar maxsus fayllarni yaratganini bilishga ixtisoslashgan ilova va fayl menejeri. Cleanerx 2/SE qurilmangizni qidiradi va oʻrnatilgan ilovalar bilan fayllarni solishtirib, xotira joyini xavfsiz boʻshatish uchun imkoniyatlarni taklif qiladi.
 
 ✨ Ilovalarni oʻchirgandan keyin tozalash
 Agar ilovalar belgilangan papkalaridan tashqarida fayllar yaratsa, ilovalarni oʻchirgandan keyin ham fayllar qolishi mumkin. "CorpseFinder" (Murda topuvchi) vositasi ilova qoldiqlarini topadi, ular qaysi ilovaga tegishli ekanligini aytadi va ularni oʻchirishga yordam beradi.
@@ -30,11 +30,11 @@ Takroriy yuklab olishlar, ijtimoiy tarmoqlar orqali yuborilgan fotosuratlar yoki
 
 Ushbu ilova reklamalarsiz. Baʼzi funksiyalar pullik yangilanishni talab qiladi.
 
-SD Maid 2/SE SD Maid 1/Legacy (Eskirgan) ning vorisidir.
+Cleanerx 2/SE Cleanerx 1/Legacy (Eskirgan) ning vorisidir.
 Yangi Android versiyalari uchun optimallashtirilgan va tozalashga qaratilgan.
 
 Ushbu ilovada zerikarli harakatlarni avtomatlashtirish uchun AccessibilityService API-dan foydalanadigan ixtiyoriy funksiyalar mavjud.
 AccessibilityService API yordamida ushbu ilova siz uchun bir nechta ilovalarda amallarni bajarish uchun tugmalarni bosishi mumkin, masalan, keshlarni oʻchirish.
 Ushbu ilova maʼlumot toʻplash uchun AccessibilityService API-dan foydalanmaydi.
 
-SD Maid 2/SE - bu Fayl Menejeri va Tozalagich Ilovasi.
+Cleanerx 2/SE - bu Fayl Menejeri va Tozalagich Ilovasi.

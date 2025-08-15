@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE Pro</string>
+    <string name="app_name_upgraded">Cleanerx SE Pro</string>
     <string name="app_name_upgrade_postfix">Pro</string>
-    <string name="upgrade_feature_requires_pro">Este necesar SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Actualizează SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro oferă rezultate mai bune, mai multe funcții și opțiuni pentru utilizatorii de putere.</string>
+    <string name="upgrade_feature_requires_pro">Este necesar Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Actualizează Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro oferă rezultate mai bune, mai multe funcții și opțiuni pentru utilizatorii de putere.</string>
     <string name="upgrades_dashcard_upgrade_action">Actualizează</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play nu este disponibil</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid nu se poate conecta la Google Play. Google Play este instalat și actualizat? Este conectat contul dvs. Google? Încercați să curățați memoria cache a aplicației Google Play și reporniți dispozitivul.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx nu se poate conecta la Google Play. Google Play este instalat și actualizat? Este conectat contul dvs. Google? Încercați să curățați memoria cache a aplicației Google Play și reporniți dispozitivul.</string>
     <string name="upgrades_no_purchases_found_check_account">Nu s-a găsit nicio achiziție. Ești sigur că folosești contul corect?</string>
-    <string name="upgrade_screen_title">Obține SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid nu are reclame și nu vinde datele utilizatorului. Munca mea este finanțată de tine.</string>
+    <string name="upgrade_screen_title">Obține Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx nu are reclame și nu vinde datele utilizatorului. Munca mea este finanțată de tine.</string>
     <string name="upgrade_screen_benefits_title">Avantaje</string>
     <string name="upgrade_screen_benefits_body">• Curățare Aplicații 💯\n• Programator Operații ⏰\n• Opțiuni extra pentru toate opțiunile ⚙️\n• Regulile tale pentru ștergere ✍️\n• Un dezvoltator motivat 🧙\nși multe altele…</string>
     <string name="upgrade_screen_how_title">Opțiuni</string>

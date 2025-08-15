@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">ต้องการ SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">อัปเกรด SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro ให้ผลลัพธ์ที่ดีกว่า ฟีเจอร์เพิ่มเติม และตัวเลือกสำหรับผู้ใช้ขั้นสูง</string>
+    <string name="upgrade_feature_requires_pro">ต้องการ Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">อัปเกรด Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro ให้ผลลัพธ์ที่ดีกว่า ฟีเจอร์เพิ่มเติม และตัวเลือกสำหรับผู้ใช้ขั้นสูง</string>
     <string name="upgrades_dashcard_upgrade_action">อัปเกรด</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play ไม่พร้อมใช้งาน</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid ไม่สามารถเชื่อมต่อกับ Google Play ได้ Google Play ได้รับการติดตั้งและอัปเดตแล้วหรือไม่? บัญชี Google ของคุณเข้าสู่ระบบแล้วหรือไม่? ลองล้างแคชของแอป Google Play และรีบูตอุปกรณ์ของคุณ</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx ไม่สามารถเชื่อมต่อกับ Google Play ได้ Google Play ได้รับการติดตั้งและอัปเดตแล้วหรือไม่? บัญชี Google ของคุณเข้าสู่ระบบแล้วหรือไม่? ลองล้างแคชของแอป Google Play และรีบูตอุปกรณ์ของคุณ</string>
     <string name="upgrades_no_purchases_found_check_account">ไม่พบการซื้อ คุณใช้บัญชีที่ถูกต้องหรือไม่?</string>
-    <string name="upgrade_screen_title">รับ SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid ไม่มีโฆษณาและไม่ขายข้อมูลผู้ใช้ งานของฉันได้รับการสนับสนุนทางการเงินจากคุณ ❤️</string>
+    <string name="upgrade_screen_title">รับ Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx ไม่มีโฆษณาและไม่ขายข้อมูลผู้ใช้ งานของฉันได้รับการสนับสนุนทางการเงินจากคุณ ❤️</string>
     <string name="upgrade_screen_benefits_title">ข้อดี</string>
     <string name="upgrade_screen_benefits_body">• การทำความสะอาดแอป 💯\n• การดำเนินการตามตารางเวลา ⏰\n• ตัวเลือกเพิ่มเติมสำหรับเครื่องมือทั้งหมด ⚙️\n• กฎการลบของคุณเอง ✍️\n• นักพัฒนาที่มีแรงบันดาลใจ 🧙\nและอื่นๆ อีกมากมาย…</string>
     <string name="upgrade_screen_how_title">ตัวเลือก</string>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE FOSS</string>
+    <string name="app_name_upgraded">Cleanerx SE FOSS</string>
     <string name="app_name_upgrade_postfix">FOSS</string>
-    <string name="upgrade_feature_requires_pro">SD Maid SE FOSS가 필요합니다</string>
-    <string name="upgrades_dashcard_title">SD Maid 업그레이드</string>
+    <string name="upgrade_feature_requires_pro">Cleanerx SE FOSS가 필요합니다</string>
+    <string name="upgrades_dashcard_title">Cleanerx 업그레이드</string>
     <string name="upgrades_dashcard_body">후원자가 되어 앱 개발을 지원하고 추가 기능을 잠금해제 하세요!</string>
     <string name="upgrades_dashcard_upgrade_action">업그레이드</string>
-    <string name="upgrade_screen_title">SD Maid 개선</string>
-    <string name="upgrade_screen_preamble">SD Maid는 광고가 없고 사용자 데이터를 팔지 않습니다. 당신이 계속된 개발을 가능하게 합니다.</string>
+    <string name="upgrade_screen_title">Cleanerx 개선</string>
+    <string name="upgrade_screen_preamble">Cleanerx는 광고가 없고 사용자 데이터를 팔지 않습니다. 당신이 계속된 개발을 가능하게 합니다.</string>
     <string name="upgrade_screen_how_title">도움 주기</string>
     <string name="upgrade_screen_how_body">후원자가 되어 개발을 지원하세요! 아래 버튼을 눌러 Github Sponsors 프로필을 열고 추가 기능을 잠금해제하세요.</string>
     <string name="upgrade_screen_why_title">추가 기능 🪄</string>

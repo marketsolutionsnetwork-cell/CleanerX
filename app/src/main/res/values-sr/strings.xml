@@ -36,10 +36,10 @@
     <string name="onboarding_welcome_body_beta">Ово је бета верзија (тестирање). Наставите са смислом за хумор и резервним планом. Пријавите проблеме на које наиђете.</string>
     <string name="onboarding_welcome_continue_action">Настави</string>
     <string name="onboarding_versus_title">СД Чистач / СД Чистач 2</string>
-    <string name="onboarding_versus_body1">SD Maid SE (тзв. SD Maid 2) је наследник SD Maid (тзв. SD Maid 1). Нова апликација, оптимизована за нови Андроид.</string>
+    <string name="onboarding_versus_body1">Cleanerx SE (тзв. Cleanerx 2) је наследник Cleanerx (тзв. Cleanerx 1). Нова апликација, оптимизована за нови Андроид.</string>
     <string name="onboarding_versus_body2">Архитектура његовог претходника је стара преко 7 година и није дизајнирана за изазове новијих верзија Андроид-а. За наставак развоја био је неопходан потпуни редизајн.</string>
     <string name="onboarding_versus_body3">Размислите о преласку на СД Чистач 2 за боље резултате.</string>
-    <string name="onboarding_versus_body4">\"Про статус\" SD Maid 1 нажалост не може да се пребаци у SD Maid 2/SE, Након 12 година бесплатних ажурирања, нова куповина је обавезна да се одржи развој (нахрани програмер).</string>
+    <string name="onboarding_versus_body4">\"Про статус\" Cleanerx 1 нажалост не може да се пребаци у Cleanerx, Након 12 година бесплатних ажурирања, нова куповина је обавезна да се одржи развој (нахрани програмер).</string>
     <string name="onboarding_versus_continue_action">Настави</string>
     <string name="onboarding_privacy_title">Приватност</string>
     <string name="onboarding_privacy_body1">СД Чистач нема рекламе и не продаје корисничке податке.</string>
@@ -50,7 +50,7 @@
     <string name="onboarding_setup_title">Подешавање</string>
     <string name="onboarding_setup_body1">СД Чистач ће претражити све доступне области података.</string>
     <string name="onboarding_setup_body2">Шта је доступно зависи од Вашег уређаја, Андроид верзије и датих дозвола.</string>
-    <string name="onboarding_setup_body3">Почните користити SD Maid тако што ћете подесити приступ областима које треба претраживати.</string>
+    <string name="onboarding_setup_body3">Почните користити Cleanerx тако што ћете подесити приступ областима које треба претраживати.</string>
     <string name="onboarding_setup_continue_action">Подесите приступ</string>
     <string name="settings_privacy_policy_label">Политика приватности</string>
     <string name="settings_privacy_policy_desc">Одговорно поступање са подацима.</string>
@@ -92,7 +92,7 @@
     <string name="setup_label">Подешавање</string>
     <string name="setup_incomplete_card_title">Подешавање није завршено</string>
     <string name="setup_incomplete_card_body">Завршите подешавање СД Чистача да бисте добили боље резултате.</string>
-    <string name="setup_incomplete_card_healing_in_progress_body">SD Maid покушава да поправи проблеме са подешавањем.</string>
+    <string name="setup_incomplete_card_healing_in_progress_body">Cleanerx покушава да поправи проблеме са подешавањем.</string>
     <string name="setup_incomplete_card_dismiss_action">Одбаци</string>
     <string name="setup_incomplete_card_continue_action">Наставите подешавање</string>
     <string name="setup_title">Подешавање</string>
@@ -117,7 +117,7 @@
     <string name="setup_root_card_body2">Доступно једино не уре
 Доступно само на \"суперкорисник\" уређајима. Ако нисте извршили ову измену, ваш уређај нема \"суперкорисника\" и ово подешавање нема ефекта.</string>
     <string name="setup_shizuku_card_title">Shizuku</string>
-    <string name="setup_shizuku_card_body">Дозволи да SD Maid користи Shizuku где је могуће да побољша резултате и омогући функције.</string>
+    <string name="setup_shizuku_card_body">Дозволи да Cleanerx користи Shizuku где је могуће да побољша резултате и омогући функције.</string>
     <string name="setup_shizuku_card_body2">Ово подешавање нема утицаја ако апликација Shizuku није инсталирана на вашем уређају.</string>
     <string name="setup_shizuku_card_root_info">Shizuku у комбинацији са приступом суперкориснику не омогућава додатне функције, али побољшава поузданост. СД Чистач ће га користити као резервни метод.</string>
     <string name="setup_shizuku_state_ready_label">Линк за Shizuku је спреман.</string>
@@ -135,14 +135,14 @@
     <string name="setup_notification_hint">Обавештења се користе штедљиво 🤞</string>
     <string name="setup_feature_requires_additional_setup_x">Ова функција захтева довршавање додатних ставки: %s</string>
     <string name="setup_acs_card_title">Услуга приступачности</string>
-    <string name="setup_acs_card_body">Услуге приступачности дозвољавају SD Maid да манипулише вашим екраном и аутоматизује напорне радње, нпр. кликтање \"Обриши кеш\" на више екрана.</string>
+    <string name="setup_acs_card_body">Услуге приступачности дозвољавају Cleanerx да манипулише вашим екраном и аутоматизује напорне радње, нпр. кликтање \"Обриши кеш\" на више екрана.</string>
     <string name="setup_acs_card_body2">СД Чистач неће користити услугу приступачности без вашег пристанка, увек ће приказивати истакнути (поништиви) индикатор док је активан и неће га користити за прикупљање информација.</string>
     <string name="setup_acs_state_enabled">Услуга приступачности је омогућена</string>
     <string name="setup_acs_state_disabled">Услуга приступачности је онемогућена</string>
     <string name="setup_acs_state_running">Услуга приступачности је покренута</string>
     <string name="setup_acs_state_ondemand">Сервис ће се покренути по потражњи</string>
     <string name="setup_acs_state_stopped">Услуга приступачности је заустављена</string>
-    <string name="setup_acs_state_stopped_hint">Услуга је омогућена, али није покренута. Искључите/укључите или поново покрените уређај. Проверите да SD Maid није \"оптимизован\" од стране система.</string>
+    <string name="setup_acs_state_stopped_hint">Услуга је омогућена, али није покренута. Искључите/укључите или поново покрените уређај. Проверите да Cleanerx није \"оптимизован\" од стране система.</string>
     <string name="setup_acs_state_stopped_hint_miui">Ако услуга остане онемогућена након неког времена, покушајте омогућити опцију „Ауто Старт“ за СД Чистач у системским поставкама.</string>
     <string name="setup_acs_consent_positive_action">Омогућите услугу и одобрите приступ</string>
     <string name="setup_acs_consent_negative_action">Не користите услугу приступачности</string>

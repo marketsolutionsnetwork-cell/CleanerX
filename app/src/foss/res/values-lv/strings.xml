@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">Nepieciešams SD Maid SE FOSS</string>
-    <string name="upgrades_dashcard_title">Uzlabot SD Maid</string>
+    <string name="upgrade_feature_requires_pro">Nepieciešams Cleanerx SE FOSS</string>
+    <string name="upgrades_dashcard_title">Uzlabot Cleanerx</string>
     <string name="upgrades_dashcard_body">Atslēdziet papildu funkcijas un kļūstiet par aizbildni, lai atbalstītu turpmāko attīstību!</string>
     <string name="upgrades_dashcard_upgrade_action">Uzlabot</string>
-    <string name="upgrade_screen_title">Uzlabot SD Maid</string>
-    <string name="upgrade_screen_preamble">SD Maid nav reklāmu un nepārdod lietotāju datus. Turpmākā attīstība ir iespējama tikai pateicoties jums.</string>
+    <string name="upgrade_screen_title">Uzlabot Cleanerx</string>
+    <string name="upgrade_screen_preamble">Cleanerx nav reklāmu un nepārdod lietotāju datus. Turpmākā attīstība ir iespējama tikai pateicoties jums.</string>
     <string name="upgrade_screen_how_title">Kā palīdzēt</string>
     <string name="upgrade_screen_how_body">Kļūstiet par aizbildni un sponsorējiet attīstību! Pieskarieties pogas zemāk, lai aktivizētu visas papildu funkcijas un atvērtu manu GitHub Sponsors profilu.</string>
     <string name="upgrade_screen_why_title">Tas rada burvību 🪄</string>

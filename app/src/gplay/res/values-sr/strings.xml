@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="upgrade_feature_requires_pro">Захтева SD Maid SE Pro</string>
-    <string name="upgrades_dashcard_title">Надогради SD Maid</string>
-    <string name="upgrades_dashcard_body">SD Maid Pro пружа боље резултате, више функција и опција за напредне кориснике.</string>
+    <string name="upgrade_feature_requires_pro">Захтева Cleanerx SE Pro</string>
+    <string name="upgrades_dashcard_title">Надогради Cleanerx</string>
+    <string name="upgrades_dashcard_body">Cleanerx Pro пружа боље резултате, више функција и опција за напредне кориснике.</string>
     <string name="upgrades_dashcard_upgrade_action">Надогради</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play није доступан</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid не може да се повеже са Google Play. Да ли је Google Play инсталиран и ажуриран? Да ли је ваш Google налог пријављен? Покушајте да обришете кеш Google Play апликације и поново покрените уређај.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx не може да се повеже са Google Play. Да ли је Google Play инсталиран и ажуриран? Да ли је ваш Google налог пријављен? Покушајте да обришете кеш Google Play апликације и поново покрените уређај.</string>
     <string name="upgrades_no_purchases_found_check_account">Нису пронађене куповине. Користите ли прави налог?</string>
-    <string name="upgrade_screen_title">Набавите SD Maid SE Pro</string>
-    <string name="upgrade_screen_preamble">SD Maid нема рекламе и не продаје корисничке податке. Мој рад финансирате ви ❤️.</string>
+    <string name="upgrade_screen_title">Набавите Cleanerx SE Pro</string>
+    <string name="upgrade_screen_preamble">Cleanerx нема рекламе и не продаје корисничке податке. Мој рад финансирате ви ❤️.</string>
     <string name="upgrade_screen_benefits_title">Предности</string>
     <string name="upgrade_screen_benefits_body">• Чишћење апликација 💯\n• Заказане операције ⏰\n• Додатне опције за све алате ⚙️\n• Ваша правила брисања ✍️\n• Мотивисан програмер 🧙\nи још много тога…</string>
     <string name="upgrade_screen_how_title">Опције</string>

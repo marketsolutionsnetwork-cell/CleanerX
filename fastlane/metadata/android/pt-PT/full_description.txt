@@ -1,4 +1,4 @@
-<i>SD Maid SE</i> é o seu assistente para sistemas Android, para os manter limpos e arrumados.
+<i>Cleanerx SE</i> é o seu assistente para sistemas Android, para os manter limpos e arrumados.
 
 Ninguém é perfeito e o Android também não.
 * As aplicações removidas deixam sempre vestígios.
@@ -6,9 +6,9 @@ Ninguém é perfeito e o Android também não.
 * O seu armazenamento acumula ficheiros e pastas que você não reconhece.
 * Duplicar fotos na sua galeria.
 
-Não vá por aí… SD Maid SE está aqui para ajudar!
+Não vá por aí… Cleanerx SE está aqui para ajudar!
 
-O SD Maid 2/SE é uma aplicação e um organizador de arquivos especializado em saber quais aplicações criaram arquivos específicos no seu dispositivo. O SD Maid 2/SE pesquisa o seu dispositivo e compara arquivos com aplicações instalaas para oferecer opções de libertar espaço de armazenamento com segurança.
+O Cleanerx 2/SE é uma aplicação e um organizador de arquivos especializado em saber quais aplicações criaram arquivos específicos no seu dispositivo. O Cleanerx 2/SE pesquisa o seu dispositivo e compara arquivos com aplicações instalaas para oferecer opções de libertar espaço de armazenamento com segurança.
 
 ✨ Limpar após desinstalar aplicações
 Se aplicações criam arquivos fora dos seus diretórios designados, então os arquivos poderão continuar mesmo depois de desinstalar as aplicações. A ferramenta "Encontrar restos" decobre a aplicação a que pertenceu os arquivos, e ajuda a excluí-los.
@@ -30,11 +30,11 @@ Downloads duplicados, fotos enviadas através das redes sociais ou apenas imagen
 
 Esta aplicação não tem publicidade. Algumas funcionalidades requerem uma versão paga.
 
-SD Maid 2 SE é o sucessor do SD Maid 1/Legacy.
+Cleanerx 2 SE é o sucessor do Cleanerx 1/Legacy.
 Otimizado para versões mais recentes do Android e focado na limpeza.
 
-SD Maid possui recursos opcionais que utilizam a API AccessibilityService para automatizar ações chatas.
-Usando a API AccessibilityService, o SD Maid pode clicar em botões para realizar operações em várias aplicações, por exemplo. a apagar caches.
-SD Maid não usa a API AccessibilityService para recolher informações.
+Cleanerx possui recursos opcionais que utilizam a API AccessibilityService para automatizar ações chatas.
+Usando a API AccessibilityService, o Cleanerx pode clicar em botões para realizar operações em várias aplicações, por exemplo. a apagar caches.
+Cleanerx não usa a API AccessibilityService para recolher informações.
 
-O SD Maid 2/SE é um Gesor de Arquivos e Aplicativo Cleaner.
+O Cleanerx 2/SE é um Gesor de Arquivos e Aplicativo Cleaner.

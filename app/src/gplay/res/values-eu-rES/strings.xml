@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_upgraded">SD Maid SE Pro</string>
+    <string name="app_name_upgraded">Cleanerx SE Pro</string>
     <string name="app_name_upgrade_postfix">Pro</string>
-    <string name="upgrade_feature_requires_pro">SD Maid Pro behar da</string>
-    <string name="upgrades_dashcard_title">SD Maid goratu</string>
-    <string name="upgrades_dashcard_body">SD Maid Prok emaitza hobeak, ezaugarri eta aukera gehiago eskaintzen dizkie argindar erabiltzaileei.</string>
+    <string name="upgrade_feature_requires_pro">Cleanerx Pro behar da</string>
+    <string name="upgrades_dashcard_title">Cleanerx goratu</string>
+    <string name="upgrades_dashcard_body">Cleanerx Prok emaitza hobeak, ezaugarri eta aukera gehiago eskaintzen dizkie argindar erabiltzaileei.</string>
     <string name="upgrades_dashcard_upgrade_action">Goratu</string>
     <string name="upgrades_gplay_unavailable_error_title">Google Play ez dago erabilgarri</string>
-    <string name="upgrades_gplay_unavailable_error_description">SD Maid ezin da Google Playrekin konektatu. Google Play instalatuta eta eguneratuta dago? Zure Google kontua sartu da? Saiatu Google Play aplikazioaren katxea garbitzen eta zure gailua berrabiarazten.</string>
+    <string name="upgrades_gplay_unavailable_error_description">Cleanerx ezin da Google Playrekin konektatu. Google Play instalatuta eta eguneratuta dago? Zure Google kontua sartu da? Saiatu Google Play aplikazioaren katxea garbitzen eta zure gailua berrabiarazten.</string>
     <string name="upgrades_no_purchases_found_check_account">Ez dira erosketarik aurkitu. Kontu zuzena erabiltzen ari zara?</string>
-    <string name="upgrade_screen_title">SD Maid Pro lortu</string>
-    <string name="upgrade_screen_preamble">SD Maidek ez du iragarkirik eta ez du erabiltzailearen daturik saltzen. Nire lana zuk finantzatzen duzu ❤️.</string>
+    <string name="upgrade_screen_title">Cleanerx Pro lortu</string>
+    <string name="upgrade_screen_preamble">Cleanerxek ez du iragarkirik eta ez du erabiltzailearen daturik saltzen. Nire lana zuk finantzatzen duzu ❤️.</string>
     <string name="upgrade_screen_benefits_title">Abantailak</string>
     <string name="upgrade_screen_benefits_body">• Garbitzeko aplikazioa 💯\n• Programatutako eragiketak ⏰\n• Aukera gehigarriak erraminta guztietarako⚙️\n• Zure ezabaketa-arau propioak ✍️\n• Garatzaile motibatua 🧙\nEta gehiago…</string>
     <string name="upgrade_screen_how_title">Ezarpenak</string>

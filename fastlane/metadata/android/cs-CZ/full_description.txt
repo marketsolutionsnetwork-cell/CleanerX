@@ -1,4 +1,4 @@
-<i>SD Maid 2/SE</i> je důvěryhodný asistent vašeho systému Android, který jej udržuje v čistotě a pořádku.
+<i>Cleanerx 2/SE</i> je důvěryhodný asistent vašeho systému Android, který jej udržuje v čistotě a pořádku.
 
 Nikdo není dokonalý, ani systém Android.
 * Aplikace, které jste již odstranili, po sobě něco zanechávají.
@@ -6,9 +6,9 @@ Nikdo není dokonalý, ani systém Android.
 * Ve vašem úložišti se shromažďují soubory a složky, které neznáte.
 * Duplicitní fotografie v galerii.
 
-Nepokračujte v tom… SD Maid 2/SE vám pomůže!
+Nepokračujte v tom… Cleanerx 2/SE vám pomůže!
 
-SD Maid 2/SE je správce aplikací a souborů, který se specializuje na zjišťování, které aplikace vytvořily ve vašem zařízení konkrétní soubory. SD Maid 2/SE prohledá vaše zařízení a porovná soubory s nainstalovanými aplikacemi a nabídne možnosti bezpečného uvolnění úložiště.
+Cleanerx 2/SE je správce aplikací a souborů, který se specializuje na zjišťování, které aplikace vytvořily ve vašem zařízení konkrétní soubory. Cleanerx 2/SE prohledá vaše zařízení a porovná soubory s nainstalovanými aplikacemi a nabídne možnosti bezpečného uvolnění úložiště.
 
 ✨ Čištění po odinstalování aplikací
 Pokud aplikace vytvářejí soubory mimo určené složky, mohou v nich zůstat i po odinstalování aplikací. Nástroj "Hledač mrtvol" najde pozůstatky aplikací, řekne vám, ke které aplikaci patřily, a pomůže vám je odstranit.
@@ -30,11 +30,11 @@ Duplicitní stahování, fotky odeslané přes sociální sítě nebo pouze podo
 
 Tato aplikace je bez reklam. Některé funkce však vyžadují placený upgrade.
 
-SD Maid 2/SE je nástupcem SD Maid 1/Legacy.
+Cleanerx 2/SE je nástupcem Cleanerx 1/Legacy.
 Optimalizováno pro novější verze systému Android a zaměřeno na čištění.
 
 Tato aplikace obsahuje volitelné funkce, které využívají rozhraní API AccessibilityService k automatizaci zdlouhavých operací.
 Pomocí AccessibilityService API může tato aplikaci klikat na tlačítka a provádět operace ve více aplikacích, např. mazání mezipamětí.
 Tato aplikace nepoužívá AccessibilityService API ke shromažďování informací.
 
-SD Maid 2/SE je správce souborů a čistič aplikací.
+Cleanerx 2/SE je správce souborů a čistič aplikací.
