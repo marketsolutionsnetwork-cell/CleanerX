@@ -99,6 +99,7 @@ fun DependencyHandlerScope.addSerialization() {
     implementation("com.squareup.moshi:moshi:$version")
     implementation("com.squareup.moshi:moshi-adapters:$version")
     add("ksp", "com.squareup.moshi:moshi-kotlin-codegen:$version")
+    implementation("com.google.code.gson:gson:2.10.1")
 }
 
 fun DependencyHandlerScope.addIO() {

@@ -3,6 +3,7 @@ package com.cleanerx.app.main.ui.settings
 import android.os.Bundle
 import android.view.View
 import androidx.fragment.app.viewModels
+import androidx.lifecycle.lifecycleScope
 import androidx.preference.Preference
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.android.material.snackbar.Snackbar
@@ -19,11 +20,14 @@ import com.cleanerx.app.common.preferences.tintIcon
 import com.cleanerx.app.common.uix.PreferenceFragment2
 import com.cleanerx.app.main.core.GeneralSettings
 import com.cleanerx.app.setup.SetupScreenOptions
+import kotlinx.coroutines.launch
+import java.io.File
 import javax.inject.Inject
 
 @AndroidEntryPoint
 class SettingsIndexFragment : PreferenceFragment2() {
 
+    @Inject lateinit var backupManager: BackupManager
     @Inject lateinit var generalSettings: GeneralSettings
     override val settings: PreferenceScreenData
         get() = generalSettings
@@ -61,6 +65,17 @@ class SettingsIndexFragment : PreferenceFragment2() {
     }
 
     override fun onPreferencesCreated() {
+        // Backup preferences
+        findPreference<Preference>("backup_create")?.setOnPreferenceClickListener {
+            createBackup()
+            true
+        }
+
+        findPreference<Preference>("backup_restore")?.setOnPreferenceClickListener {
+            showRestoreDialog()
+            true
+        }
+
         findPreference<Preference>("exclusions.list.show")!!.setOnPreferenceClickListener {
             SettingsFragmentDirections.actionSettingsContainerFragmentToExclusionsListFragment().navigate()
             true
@@ -94,5 +109,84 @@ class SettingsIndexFragment : PreferenceFragment2() {
             true
         }
         super.onPreferencesCreated()
+    }
+
+    private fun createBackup() {
+        MaterialAlertDialogBuilder(requireContext())
+            .setTitle(R.string.backup_create_title)
+            .setMessage("This will create a backup of all settings.")
+            .setPositiveButton("Create") { _, _ ->
+                lifecycleScope.launch {
+                    val backupFile = backupManager.createBackup()
+                    if (backupFile != null) {
+                        Snackbar.make(
+                            requireView(),
+                            "Backup created: ${backupFile.name}",
+                            Snackbar.LENGTH_LONG
+                        ).show()
+                    } else {
+                        Snackbar.make(
+                            requireView(),
+                            "Backup failed",
+                            Snackbar.LENGTH_SHORT
+                        ).show()
+                    }
+                }
+            }
+            .setNegativeButton("Cancel", null)
+            .show()
+    }
+
+    private fun showRestoreDialog() {
+        val backups = backupManager.getAvailableBackups()
+
+        if (backups.isEmpty()) {
+            Snackbar.make(
+                requireView(),
+                "No backups found",
+                Snackbar.LENGTH_SHORT
+            ).show()
+            return
+        }
+
+        val backupNames = backups.map {
+            val date = java.text.SimpleDateFormat("yyyy-MM-dd HH:mm", java.util.Locale.getDefault())
+                .format(java.util.Date(it.lastModified()))
+            "$date (${it.name})"
+        }.toTypedArray()
+
+        MaterialAlertDialogBuilder(requireContext())
+            .setTitle("Select Backup to Restore")
+            .setItems(backupNames) { _, which ->
+                restoreBackup(backups[which])
+            }
+            .setNegativeButton("Cancel", null)
+            .show()
+    }
+
+    private fun restoreBackup(backupFile: File) {
+        MaterialAlertDialogBuilder(requireContext())
+            .setTitle("Restore Backup")
+            .setMessage("This will overwrite all current settings. Continue?")
+            .setPositiveButton("Restore") { _, _ ->
+                lifecycleScope.launch {
+                    val success = backupManager.restoreBackup(backupFile)
+                    if (success) {
+                        Snackbar.make(
+                            requireView(),
+                            "Settings restored successfully!",
+                            Snackbar.LENGTH_LONG
+                        ).show()
+                    } else {
+                        Snackbar.make(
+                            requireView(),
+                            "Restore failed",
+                            Snackbar.LENGTH_SHORT
+                        ).show()
+                    }
+                }
+            }
+            .setNegativeButton("Cancel", null)
+            .show()
     }
 }

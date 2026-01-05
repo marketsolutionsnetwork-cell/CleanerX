@@ -108,4 +108,17 @@
             app:title="@string/settings_privacy_policy_label" />
 
     </PreferenceCategory>
+    <PreferenceCategory android:title="@string/backup_category">
+        <Preference
+            android:key="backup_create"
+            android:title="@string/backup_create_title"
+            app:summary="@string/backup_create_summary"
+            app:icon="@drawable/ic_backup" />
+
+        <Preference
+            android:key="backup_restore"
+            android:title="@string/backup_restore_title"
+            app:summary="@string/backup_restore_summary"
+            app:icon="@drawable/ic_restore" />
+    </PreferenceCategory>
 </PreferenceScreen>
