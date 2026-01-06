@@ -1,5 +1,6 @@
 package com.cleanerx.app.main.ui.dashboard
 
+import android.os.StatFs
 import androidx.lifecycle.asLiveData
 import dagger.hilt.android.lifecycle.HiltViewModel
 import com.cleanerx.app.MainDirections
@@ -65,6 +66,7 @@ import com.cleanerx.app.main.ui.dashboard.items.ErrorDataAreaVH
 import com.cleanerx.app.main.ui.dashboard.items.MotdCardVH
 import com.cleanerx.app.main.ui.dashboard.items.ReviewCardVH
 import com.cleanerx.app.main.ui.dashboard.items.SetupCardVH
+import com.cleanerx.app.main.ui.dashboard.items.StorageCardVH
 import com.cleanerx.app.main.ui.dashboard.items.TitleCardVH
 import com.cleanerx.app.main.ui.dashboard.items.UpdateCardVH
 import com.cleanerx.app.main.ui.dashboard.items.UpgradeCardVH
@@ -80,18 +82,25 @@ import com.cleanerx.app.systemcleaner.core.tasks.SystemCleanerProcessingTask
 import com.cleanerx.app.systemcleaner.core.tasks.SystemCleanerScanTask
 import com.cleanerx.app.systemcleaner.core.tasks.SystemCleanerSchedulerTask
 import com.cleanerx.app.systemcleaner.core.tasks.SystemCleanerTask
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.mapLatest
 import kotlinx.coroutines.flow.onStart
+import kotlinx.coroutines.withContext
+import java.io.File
 import java.time.Duration
 import java.time.Instant
 import javax.inject.Inject
+import kotlin.math.pow
 import kotlin.time.Duration.Companion.seconds
 
 @HiltViewModel
@@ -130,8 +139,65 @@ class DashboardViewModel @Inject constructor(
     }
 
     private val refreshTrigger = MutableStateFlow(rngString)
+    private val storageRefreshTrigger = MutableStateFlow(rngString)
 
     val events = SingleLiveEvent<DashboardEvents>()
+
+    // ==================== STORAGE ANALYZER SECTION ====================
+    private val storageItem: Flow<StorageCardVH.Item?> = flow {
+        while (true) {
+            val storageInfo = getStorageInfo()
+            emit(storageInfo)
+            delay(60000) // هر 1 دقیقه آپدیت شود
+        }
+    }
+        .catch { e ->
+            log(TAG, WARN) { "Storage analyzer failed: ${e.asLog()}" }
+            emit(null)
+        }
+        .onStart { emit(null) }
+        .replayingShare(vmScope)
+
+    private suspend fun getStorageInfo(): StorageCardVH.Item? {
+        return withContext(Dispatchers.IO) {
+            try {
+                val stat = StatFs(File("/storage/emulated/0").path)
+                val blockSize = stat.blockSizeLong
+                val totalBlocks = stat.blockCountLong
+                val availableBlocks = stat.availableBlocksLong
+
+                val total = blockSize * totalBlocks
+                val free = blockSize * availableBlocks
+                val used = total - free
+                val percentUsed = if (total > 0) ((used.toDouble() / total) * 100).toInt() else 0
+
+                StorageCardVH.Item(
+                    total = total,
+                    used = used,
+                    free = free,
+                    percentUsed = percentUsed,
+                    onClick = {
+                        DashboardFragmentDirections
+                            .actionDashboardFragmentToDeviceStorageFragment()
+                            .navigate()
+                    },
+                    onRefresh = {
+                        refreshStorage()
+                    }
+                )
+            } catch (e: Exception) {
+                log(TAG, WARN) { "Failed to get storage info: ${e.asLog()}" }
+                null
+            }
+        }
+    }
+
+    private fun refreshStorage() {
+        launch {
+            storageRefreshTrigger.value = rngString
+        }
+    }
+    // ==================== END STORAGE ANALYZER SECTION ====================
 
     private val updateInfo: Flow<UpdateCardVH.Item?> = updateService.availableUpdate
         .map { update ->
@@ -434,6 +500,12 @@ class DashboardViewModel @Inject constructor(
         )
     }
 
+    private val storageWithRefresh: Flow<Pair<StorageCardVH.Item?, String>> =
+        combine(storageItem, refreshTrigger) { storage, refresh ->
+            storage to refresh
+        }
+
+    // 2. حالا در listStateInternal از این ترکیب استفاده کن
     private val listStateInternal: Flow<ListState> = com.cleanerx.app.common.flow.combine(
         recorderModule.state,
         debugCardProvider.create(this),
@@ -452,8 +524,8 @@ class DashboardViewModel @Inject constructor(
         motdItem,
         reviewItem,
         statsItem,
+        storageWithRefresh,  // <-- این جای دو تا رو گرفته
         easterEggTriggered,
-        refreshTrigger,
     ) { recorderState: RecorderModule.State,
         debugItem: DebugCardVH.Item?,
         titleInfo: TitleCardVH.Item,
@@ -471,8 +543,10 @@ class DashboardViewModel @Inject constructor(
         motdItem: MotdCardVH.Item?,
         reviewItem: ReviewCardVH.Item?,
         statsItem: StatsDashCardVH.Item?,
+        storageWithRefresh: Pair<StorageCardVH.Item?, String>,
         easterEggTriggered,
-        _ ->
+        ->
+        val (storageItem, _) = storageWithRefresh
         val items = mutableListOf<DashboardAdapter.Item>(titleInfo)
 
         val noError = dataAreaError == null
@@ -496,6 +570,9 @@ class DashboardViewModel @Inject constructor(
         updateInfo?.let { items.add(it) }
         setupItem?.let { items.add(it) }
         dataAreaError?.let { items.add(it) }
+
+        // اضافه کردن کارت Storage بعد از setup و قبل از tools
+        storageItem?.let { items.add(it) }
 
         corpseFinderItem?.let { items.add(it) }
         systemCleanerItem?.let { items.add(it) }
@@ -716,7 +793,6 @@ class DashboardViewModel @Inject constructor(
 
     fun confirmAppJunkDeletion() = launch {
         log(TAG, INFO) { "confirmAppJunkDeletion()" }
-
         if (!upgradeRepo.isPro()) {
             MainDirections.goToUpgradeFragment().navigate()
             return@launch
@@ -736,7 +812,6 @@ class DashboardViewModel @Inject constructor(
 
     fun confirmDeduplicatorDeletion() = launch {
         log(TAG, INFO) { "confirmDeduplicatorDeletion()" }
-
         if (!upgradeRepo.isPro()) {
             MainDirections.goToUpgradeFragment().navigate()
             return@launch

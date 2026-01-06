@@ -21,6 +21,7 @@ import com.cleanerx.app.main.ui.dashboard.items.ErrorDataAreaVH
 import com.cleanerx.app.main.ui.dashboard.items.MotdCardVH
 import com.cleanerx.app.main.ui.dashboard.items.ReviewCardVH
 import com.cleanerx.app.main.ui.dashboard.items.SetupCardVH
+import com.cleanerx.app.main.ui.dashboard.items.StorageCardVH
 import com.cleanerx.app.main.ui.dashboard.items.TitleCardVH
 import com.cleanerx.app.main.ui.dashboard.items.UpdateCardVH
 import com.cleanerx.app.main.ui.dashboard.items.UpgradeCardVH
@@ -55,6 +56,7 @@ class DashboardAdapter @Inject constructor(
         addMod(TypedVHCreatorMod({ data[it] is ReviewCardVH.Item }) { ReviewCardVH(activity, it) })
         addMod(TypedVHCreatorMod({ data[it] is StatsDashCardVH.Item }) { StatsDashCardVH(it) })
         addMod(TypedVHCreatorMod({ data[it] is ErrorDataAreaVH.Item }) { ErrorDataAreaVH(it) })
+        addMod(TypedVHCreatorMod({ data[it] is StorageCardVH.Item }) { StorageCardVH(it) })
     }
 
     abstract class BaseVH<D : Item, B : ViewBinding>(
