@@ -32,6 +32,19 @@
     <string name="restore_failed">Restore failed</string>
     <string name="backup_file_not_found">No backup file found</string>
 
+
+    <!-- Storage Analyzer -->
     <string name="storage_analyzer_title">Storage Analyzer</string>
-    <string name="storage_analyzer_summary">Check device storage usage</string>
+    <string name="storage_used_format">Used: %1$s / %2$s</string>
+    <string name="storage_free_format">Free: %s</string>
+    <string name="storage_available_format">%s%% available</string>
+    <string name="storage_quick_cleanup">Quick Cleanup</string>
+    <string name="storage_emergency_cleanup">Emergency Cleanup</string>
+    <string name="storage_view_details">View Details</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Warning</string>
+    <string name="storage_status_critical">Critical</string>
+    <string name="storage_internal">Internal Storage</string>
+    <string name="storage_external">External Storage</string>
+    <string name="storage_system">System Storage</string>
 </resources>

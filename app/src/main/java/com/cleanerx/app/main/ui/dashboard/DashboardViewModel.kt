@@ -61,6 +61,7 @@ import com.cleanerx.app.main.core.motd.MotdRepo
 import com.cleanerx.app.main.core.release.ReleaseManager
 import com.cleanerx.app.main.core.taskmanager.TaskManager
 import com.cleanerx.app.main.core.taskmanager.getLatestResult
+import com.cleanerx.app.main.storage.StorageManager
 import com.cleanerx.app.main.ui.dashboard.items.DebugCardVH
 import com.cleanerx.app.main.ui.dashboard.items.ErrorDataAreaVH
 import com.cleanerx.app.main.ui.dashboard.items.MotdCardVH
@@ -143,18 +144,21 @@ class DashboardViewModel @Inject constructor(
 
     val events = SingleLiveEvent<DashboardEvents>()
 
+    @Inject lateinit var storageManager: StorageManager
+
     // ==================== STORAGE ANALYZER SECTION ====================
     private val storageItem: Flow<StorageCardVH.Item?> = flow {
         while (true) {
-            val storageInfo = getStorageInfo()
-            emit(storageInfo)
-            delay(60000) // هر 1 دقیقه آپدیت شود
+            try {
+                val storageInfo = getStorageInfo()
+                emit(storageInfo)
+                delay(60000)
+            } catch (e: Exception) {
+                log(TAG, WARN) { "Storage analyzer failed: ${e.asLog()}" }
+                emit(null)
+            }
         }
     }
-        .catch { e ->
-            log(TAG, WARN) { "Storage analyzer failed: ${e.asLog()}" }
-            emit(null)
-        }
         .onStart { emit(null) }
         .replayingShare(vmScope)
 
@@ -172,6 +176,7 @@ class DashboardViewModel @Inject constructor(
                 val percentUsed = if (total > 0) ((used.toDouble() / total) * 100).toInt() else 0
 
                 StorageCardVH.Item(
+                    storageType = StorageCardVH.StorageType.INTERNAL,  // اضافه کردن این خط
                     total = total,
                     used = used,
                     free = free,
@@ -183,6 +188,20 @@ class DashboardViewModel @Inject constructor(
                     },
                     onRefresh = {
                         refreshStorage()
+                    },
+                    // اضافه کردن پارامترهای دیگر
+                    onLongClick = {
+                        // Long click action
+                        log(TAG, INFO) { "Storage card long clicked" }
+                    },
+                    onQuickCleanup = {
+                        // Quick cleanup action
+                        events.postValue(DashboardEvents.TodoHint)
+                    },
+                    onViewDetails = {
+                        DashboardFragmentDirections
+                            .actionDashboardFragmentToDeviceStorageFragment()
+                            .navigate()
                     }
                 )
             } catch (e: Exception) {

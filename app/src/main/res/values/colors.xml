@@ -147,4 +147,25 @@
     <color name="green">#4caf50</color>
     <color name="lime">#cddc39</color>
 
+
+    <!-- Storage Colors -->
+    <color name="storage_critical">#F44336</color>
+    <color name="storage_critical_light">#FFCDD2</color>
+    <color name="storage_warning">#FF9800</color>
+    <color name="storage_warning_light">#FFE0B2</color>
+    <color name="storage_normal">#4CAF50</color>
+    <color name="storage_normal_light">#C8E6C9</color>
+    <color name="storage_track_background">#E0E0E0</color>
+
+    <!-- Storage Status Chip Colors -->
+    <color name="storage_status_critical">#FFEBEE</color>
+    <color name="storage_status_warning">#FFF3E0</color>
+    <color name="storage_status_normal">#E8F5E8</color>
+
+    <!-- Text Colors -->
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorOnSurface">#000000</color>
+    <color name="colorOnSurfaceVariant">#666666</color>
+    <color name="colorSurfaceVariant">#F5F5F5</color>
+
 </resources>
