@@ -30,9 +30,10 @@
     <string name="tasks_result_notification_channel_label">Task results</string>
     <string name="tasks_result_subtext">Task result</string>
 
-    <string name="onboarding_welcome_title">Welcome</string>
-    <string name="onboarding_welcome_body1">Cleanerx manages files, apps and storage.</string>
+    <string name="onboarding_welcome_title">Welcome to CleanerX</string>
+    <string name="onboarding_welcome_body1">CleanerX is a community-maintained fork of SD Maid, enhanced with new features.</string>
     <string name="onboarding_welcome_body2">Gain storage space by cleaning up behind other apps. Delete expendable files and remove leftover data.</string>
+    <string name="onboarding_welcome_note">Note: This is an independent version, not affiliated with the original SD Maid developer.</string>
     <string name="onboarding_welcome_body_beta">This is a beta (testing) build. Proceed with a sense of humor and a backup plan. Please report issues you encounter.</string>
     <string name="onboarding_welcome_continue_action">Continue</string>
 
