@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">ການສຳຮອງຂໍ້ມູນ ແລະ ການກູ້ຄືນ</string>
+    <string name="backup_create_title">ສ້າງການສຳຮອງຂໍ້ມູນ</string>
+    <string name="backup_create_summary">ບັນທຶກການຕັ້ງຄ່າທັງໝົດໄວ້ໃນເອກະສານ</string>
+    <string name="backup_restore_title">ກູ້ຄືນການສຳຮອງຂໍ້ມູນ</string>
+    <string name="backup_restore_summary">ໂຫຼດການຕັ້ງຄ່າຈາກເອກະສານສຳຮອງຂໍ້ມູນ</string>
+    <string name="backup_success">ສ້າງການສຳຮອງຂໍ້ມູນສຳເລັດ</string>
+    <string name="backup_failed">ການສຳຮອງຂໍ້ມູນລົ້ມເຫລວ</string>
+    <string name="restore_success">ກູ້ຄືນການຕັ້ງຄ່າສຳເລັດ</string>
+    <string name="restore_failed">ການກູ້ຄືນລົ້ມເຫລວ</string>
+    <string name="backup_file_not_found">ບໍ່ພົບເອກະສານສຳຮອງຂໍ້ມູນ</string>
+    <string name="storage_analyzer_title">ເຄື່ອງວິເຄາະພື້ນທີ່ຈັດເກັບຂໍ້ມູນ</string>
+    <string name="storage_used_format">ໃຊ້ແລ້ວ: %1$s / %2$s</string>
+    <string name="storage_free_format">ວ່າງ: %s</string>
+    <string name="storage_available_format">ມີໃຫ້ໃຊ້ %s%%</string>
+    <string name="storage_quick_cleanup">ການເຮັດຄວາມສະອາດແບບວ່ອງໄວ</string>
+    <string name="storage_emergency_cleanup">ການເຮັດຄວາມສະອາດແບບດ່ວນສຸດ</string>
+    <string name="storage_view_details">ເບິ່ງລາຍລະອຽດ</string>
+    <string name="storage_status_normal">ປົກກະຕິ</string>
+    <string name="storage_status_warning">ຄຳເຕືອນ</string>
+    <string name="storage_status_critical">ຮີບດ່ວນ</string>
+    <string name="storage_internal">ພື້ນທີ່ຈັດເກັບຂໍ້ມູນພາຍໃນ</string>
+    <string name="storage_external">ພື້ນທີ່ຈັດເກັບຂໍ້ມູນພາຍນອກ</string>
+    <string name="storage_system">ພື້ນທີ່ຈັດເກັບຂໍ້ມູນລະບົບ</string>
+
+
     <string name="dashboard_delete_all_message">ລຶບຜົນລັບໃນທຸກເຄື່ອງມືບໍ?</string>
     <string name="dashboard_settings_category">ກະດານຄວບຄຸມ</string>
     <string name="dashboard_motd_title">ຂໍ້ຄວາມຈາກນັກພັດທະນາ</string>

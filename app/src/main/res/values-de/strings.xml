@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Sicherung &amp; Wiederherstellung</string>
+    <string name="backup_create_title">Sicherung erstellen</string>
+    <string name="backup_create_summary">Alle Einstellungen in einer Datei speichern</string>
+    <string name="backup_restore_title">Sicherung wiederherstellen</string>
+    <string name="backup_restore_summary">Einstellungen aus einer Sicherungsdatei laden</string>
+    <string name="backup_success">Sicherung erfolgreich erstellt</string>
+    <string name="backup_failed">Sicherung fehlgeschlagen</string>
+    <string name="restore_success">Einstellungen erfolgreich wiederhergestellt</string>
+    <string name="restore_failed">Wiederherstellung fehlgeschlagen</string>
+    <string name="backup_file_not_found">Keine Sicherungsdatei gefunden</string>
+    <string name="storage_analyzer_title">Speicheranalyse</string>
+    <string name="storage_used_format">Belegt: %1$s / %2$s</string>
+    <string name="storage_free_format">Frei: %s</string>
+    <string name="storage_available_format">%s%% verfügbar</string>
+    <string name="storage_quick_cleanup">Schnellbereinigung</string>
+    <string name="storage_emergency_cleanup">Notfallbereinigung</string>
+    <string name="storage_view_details">Details anzeigen</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Warnung</string>
+    <string name="storage_status_critical">Kritisch</string>
+    <string name="storage_internal">Interner Speicher</string>
+    <string name="storage_external">Externer Speicher</string>
+    <string name="storage_system">System-Speicher</string>
+
+
     <string name="dashboard_delete_all_message">Ergebnisse in allen Tools löschen?</string>
     <string name="dashboard_settings_category">Dashboard</string>
     <string name="dashboard_motd_title">Nachricht vom Entwickler</string>

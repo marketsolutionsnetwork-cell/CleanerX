@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Backup &amp; Ripristinu</string>
+    <string name="backup_create_title">Crea Backup</string>
+    <string name="backup_create_summary">Sarva totu is impostatziones in un’archìviu</string>
+    <string name="backup_restore_title">Ripristina dae Backup</string>
+    <string name="backup_restore_summary">Càrriga impostatziones dae s’archìviu de backup</string>
+    <string name="backup_success">Backup creadu cun sèssitu</string>
+    <string name="backup_failed">Backup faddidu</string>
+    <string name="restore_success">Impostatziones ripristinadas cun sèssitu</string>
+    <string name="restore_failed">Ripristinu faddidu</string>
+    <string name="backup_file_not_found">Perunu archìviu de backup agatadu</string>
+
+    <string name="storage_analyzer_title">Analizadore de s’Archiviatzione</string>
+    <string name="storage_used_format">Impreadu: %1$s / %2$s</string>
+    <string name="storage_free_format">Lìberu: %s</string>
+    <string name="storage_available_format">%s%% a disponimentu</string>
+    <string name="storage_quick_cleanup">Limpiesa lestra</string>
+    <string name="storage_emergency_cleanup">Limpiesa de emergèntzia</string>
+    <string name="storage_view_details">Bae is detàllios</string>
+    <string name="storage_status_normal">Normale</string>
+    <string name="storage_status_warning">Atentu</string>
+    <string name="storage_status_critical">Crìticu</string>
+    <string name="storage_internal">Archiviatzione interna</string>
+    <string name="storage_external">Archiviatzione esterna</string>
+    <string name="storage_system">Archiviatzione de su sistema</string>
+
+
     <string name="dashboard_delete_all_message">Cantzellare is risultados in totu is ainas?</string>
     <string name="dashboard_settings_category">Pannellu de controllu</string>
     <string name="dashboard_motd_title">Messàgiu dae su isviluppadore</string>

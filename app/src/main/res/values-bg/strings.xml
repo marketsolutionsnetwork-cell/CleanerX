@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Архивиране &amp; Възстановяване</string>
+    <string name="backup_create_title">Създай архив</string>
+    <string name="backup_create_summary">Запази всички настройки във файл</string>
+    <string name="backup_restore_title">Възстанови от архив</string>
+    <string name="backup_restore_summary">Зареди настройки от архивен файл</string>
+    <string name="backup_success">Архивът е създаден успешно</string>
+    <string name="backup_failed">Неуспешно архивиране</string>
+    <string name="restore_success">Настройките са възстановени успешно</string>
+    <string name="restore_failed">Неуспешно възстановяване</string>
+    <string name="backup_file_not_found">Не е намерен архивен файл</string>
+
+    <string name="storage_analyzer_title">Анализатор на хранилище</string>
+    <string name="storage_used_format">Използвано: %1$s / %2$s</string>
+    <string name="storage_free_format">Свободно: %s</string>
+    <string name="storage_available_format">%s%% налично</string>
+    <string name="storage_quick_cleanup">Бързо почистване</string>
+    <string name="storage_emergency_cleanup">Спешно почистване</string>
+    <string name="storage_view_details">Виж подробности</string>
+    <string name="storage_status_normal">Нормално</string>
+    <string name="storage_status_warning">Предупреждение</string>
+    <string name="storage_status_critical">Критично</string>
+    <string name="storage_internal">Вътрешна памет</string>
+    <string name="storage_external">Външна памет</string>
+    <string name="storage_system">Системна памет</string>
+
+
     <string name="dashboard_delete_all_message">Изтриване на резултатите във всички инструменти?</string>
     <string name="dashboard_settings_category">Табло</string>
     <string name="dashboard_motd_title">Съобщение от разработчика</string>

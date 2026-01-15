@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Zálohovanie &amp; Obnovenie</string>
+    <string name="backup_create_title">Vytvoriť zálohu</string>
+    <string name="backup_create_summary">Uložiť všetky nastavenia do súboru</string>
+    <string name="backup_restore_title">Obnoviť zo zálohy</string>
+    <string name="backup_restore_summary">Načítať nastavenia zo záložného súboru</string>
+    <string name="backup_success">Záloha bola úspešne vytvorená</string>
+    <string name="backup_failed">Zálohovanie zlyhalo</string>
+    <string name="restore_success">Nastavenia boli úspešne obnovené</string>
+    <string name="restore_failed">Obnovenie zlyhalo</string>
+    <string name="backup_file_not_found">Nenašiel sa žiadny záložný súbor</string>
+
+    <string name="storage_analyzer_title">Analyzátor úložiska</string>
+    <string name="storage_used_format">Použité: %1$s / %2$s</string>
+    <string name="storage_free_format">Voľné: %s</string>
+    <string name="storage_available_format">%s%% k dispozícii</string>
+    <string name="storage_quick_cleanup">Rýchle čistenie</string>
+    <string name="storage_emergency_cleanup">Núdzové čistenie</string>
+    <string name="storage_view_details">Zobraziť podrobnosti</string>
+    <string name="storage_status_normal">Normálne</string>
+    <string name="storage_status_warning">Varovanie</string>
+    <string name="storage_status_critical">Kritické</string>
+    <string name="storage_internal">Interné úložisko</string>
+    <string name="storage_external">Externé úložisko</string>
+    <string name="storage_system">Systémové úložisko</string>
+
+
     <string name="dashboard_delete_all_message">Odstrániť výsledky vo všetkých nástrojoch?</string>
     <string name="dashboard_settings_category">Ovládací panel</string>
     <string name="dashboard_motd_title">Správa od vývojára</string>

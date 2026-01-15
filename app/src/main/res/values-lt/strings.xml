@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+
+    <string name="backup_category">Atsarginė kopija &amp; Atkūrimas</string>
+    <string name="backup_create_title">Sukurti atsarginę kopiją</string>
+    <string name="backup_create_summary">Išsaugoti visus nustatymus faile</string>
+    <string name="backup_restore_title">Atkurti atsarginę kopiją</string>
+    <string name="backup_restore_summary">Įkelti nustatymus iš atsarginės kopijos failo</string>
+    <string name="backup_success">Atsarginė kopija sėkmingai sukurta</string>
+    <string name="backup_failed">Nepavyko sukurti atsarginės kopijos</string>
+    <string name="restore_success">Nustatymai sėkmingai atkurti</string>
+    <string name="restore_failed">Nepavyko atkurti</string>
+    <string name="backup_file_not_found">Atsarginės kopijos failas nerastas</string>
+    <string name="storage_analyzer_title">Saugyklos analizatorius</string>
+    <string name="storage_used_format">Naudojama: %1$s / %2$s</string>
+    <string name="storage_free_format">Laisva: %s</string>
+    <string name="storage_available_format">Prieinama: %s%%</string>
+    <string name="storage_quick_cleanup">Greitas valymas</string>
+    <string name="storage_emergency_cleanup">Skubus valymas</string>
+    <string name="storage_view_details">Rodyti detales</string>
+    <string name="storage_status_normal">Normalus</string>
+    <string name="storage_status_warning">Įspėjimas</string>
+    <string name="storage_status_critical">Kritinis</string>
+    <string name="storage_internal">Vidinė saugykla</string>
+    <string name="storage_external">Išorinė saugykla</string>
+    <string name="storage_system">Sistemos saugykla</string>
+
+
     <string name="dashboard_delete_all_message">Ištrinti visų įrankių rezultatus?</string>
     <string name="dashboard_settings_category">Prietaisų skydelis</string>
     <string name="dashboard_motd_title">Kūrėjo pranešimas</string>

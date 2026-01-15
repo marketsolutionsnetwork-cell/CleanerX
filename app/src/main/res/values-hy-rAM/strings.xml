@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Պահուստավորում &amp; Վերականգնում</string>
+    <string name="backup_create_title">Ստեղծել Պահուստ</string>
+    <string name="backup_create_summary">Պահել բոլոր կարգավորումները ֆայլում</string>
+    <string name="backup_restore_title">Վերականգնել Պահուստը</string>
+    <string name="backup_restore_summary">Բեռնել կարգավորումները պահուստային ֆայլից</string>
+    <string name="backup_success">Պահուստը հաջողությամբ ստեղծվել է</string>
+    <string name="backup_failed">Պահուստավորումը ձախողվեց</string>
+    <string name="restore_success">Կարգավորումները հաջողությամբ վերականգնվել են</string>
+    <string name="restore_failed">Վերականգնումը ձախողվեց</string>
+    <string name="backup_file_not_found">Պահուստային ֆայլ չի գտնվել</string>
+    <string name="storage_analyzer_title">Պահեստավորման վերլուծիչ</string>
+    <string name="storage_used_format">Օգտագործված՝ %1$s / %2$s</string>
+    <string name="storage_free_format">Ազատ՝ %s</string>
+    <string name="storage_available_format">%s%% մատչելի է</string>
+    <string name="storage_quick_cleanup">Արաջ մաքրում</string>
+    <string name="storage_emergency_cleanup">Շտապ մաքրում</string>
+    <string name="storage_view_details">Դիտել մանրամասները</string>
+    <string name="storage_status_normal">Նորմալ</string>
+    <string name="storage_status_warning">Նախազգուշացում</string>
+    <string name="storage_status_critical">Կրիտիկական</string>
+    <string name="storage_internal">Ներքին պահեստ</string>
+    <string name="storage_external">Արտաքին պահեստ</string>
+    <string name="storage_system">Համակարգային պահեստ</string>
+
+
     <string name="dashboard_delete_all_message">Ջնջե՞լ բոլոր գործիքների արդյունքները:</string>
     <string name="dashboard_settings_category">Վահանակ</string>
     <string name="dashboard_motd_title">Հաղորդագրություն մշակողից</string>

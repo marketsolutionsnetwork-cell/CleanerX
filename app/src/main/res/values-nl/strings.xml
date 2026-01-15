@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+
+    <string name="backup_category">Back-up &amp; Herstel</string>
+    <string name="backup_create_title">Back-up maken</string>
+    <string name="backup_create_summary">Alle instellingen opslaan in een bestand</string>
+    <string name="backup_restore_title">Back-up herstellen</string>
+    <string name="backup_restore_summary">Instellingen laden vanuit een back-upbestand</string>
+    <string name="backup_success">Back-up succesvol gemaakt</string>
+    <string name="backup_failed">Back-up mislukt</string>
+    <string name="restore_success">Instellingen succesvol hersteld</string>
+    <string name="restore_failed">Herstel mislukt</string>
+    <string name="backup_file_not_found">Geen back-upbestand gevonden</string>
+    <string name="storage_analyzer_title">Opslaganalysator</string>
+    <string name="storage_used_format">Gebruikt: %1$s / %2$s</string>
+    <string name="storage_free_format">Vrij: %s</string>
+    <string name="storage_available_format">%s%% beschikbaar</string>
+    <string name="storage_quick_cleanup">Snel opschonen</string>
+    <string name="storage_emergency_cleanup">Noodopschoning</string>
+    <string name="storage_view_details">Details bekijken</string>
+    <string name="storage_status_normal">Normaal</string>
+    <string name="storage_status_warning">Waarschuwing</string>
+    <string name="storage_status_critical">Kritiek</string>
+    <string name="storage_internal">Interne opslag</string>
+    <string name="storage_external">Externe opslag</string>
+    <string name="storage_system">Systeemopslag</string>
+
+
     <string name="dashboard_delete_all_message">Resultaten in alle hulpmiddelen verwijderen?</string>
     <string name="dashboard_settings_category">Dashboard</string>
     <string name="dashboard_motd_title">Een bericht van de ontwikkelaar</string>

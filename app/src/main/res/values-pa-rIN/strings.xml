@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">ਬੈਕਅੱਪ ਅਤੇ ਬਹਾਲੀ</string>
+    <string name="backup_create_title">ਬੈਕਅੱਪ ਬਣਾਓ</string>
+    <string name="backup_create_summary">ਸਾਰੀਆਂ ਸੈਟਿੰਗਾਂ ਨੂੰ ਫਾਈਲ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕਰੋ</string>
+    <string name="backup_restore_title">ਬੈਕਅੱਪ ਤੋਂ ਬਹਾਲ ਕਰੋ</string>
+    <string name="backup_restore_summary">ਬੈਕਅੱਪ ਫਾਈਲ ਤੋਂ ਸੈਟਿੰਗਾਂ ਲੋਡ ਕਰੋ</string>
+    <string name="backup_success">ਬੈਕਅੱਪ ਸਫਲਤਾਪੂਰਵਕ ਬਣਾਇਆ ਗਿਆ</string>
+    <string name="backup_failed">ਬੈਕਅੱਪ ਅਸਫਲ ਰਿਹਾ</string>
+    <string name="restore_success">ਸੈਟਿੰਗਾਂ ਸਫਲਤਾਪੂਰਵਕ ਬਹਾਲ ਕੀਤੀਆਂ ਗਈਆਂ</string>
+    <string name="restore_failed">ਬਹਾਲੀ ਅਸਫਲ ਰਹੀ</string>
+    <string name="backup_file_not_found">ਕੋਈ ਬੈਕਅੱਪ ਫਾਈਲ ਨਹੀਂ ਲੱਭੀ</string>
+
+    <string name="storage_analyzer_title">ਸਟੋਰੇਜ ਵਿਸ਼ਲੇਸ਼ਕ</string>
+    <string name="storage_used_format">ਵਰਤਿਆ: %1$s / %2$s</string>
+    <string name="storage_free_format">ਮੁਕਤ: %s</string>
+    <string name="storage_available_format">%s%% ਉਪਲਬਧ</string>
+    <string name="storage_quick_cleanup">ਤੇਜ਼ ਸਫਾਈ</string>
+    <string name="storage_emergency_cleanup">ਐਮਰਜੈਂਸੀ ਸਫਾਈ</string>
+    <string name="storage_view_details">ਵੇਰਵੇ ਦੇਖੋ</string>
+    <string name="storage_status_normal">ਸਧਾਰਨ</string>
+    <string name="storage_status_warning">ਚੇਤਾਵਨੀ</string>
+    <string name="storage_status_critical">ਗੰਭੀਰ</string>
+    <string name="storage_internal">ਅੰਦਰੂਨੀ ਸਟੋਰੇਜ</string>
+    <string name="storage_external">ਬਾਹਰੀ ਸਟੋਰੇਜ</string>
+    <string name="storage_system">ਸਿਸਟਮ ਸਟੋਰੇਜ</string>
+
+
     <string name="dashboard_delete_all_message">ਕੀ ਸਾਰੇ ਸੰਦਾਂ ਵਿੱਚੋਂ ਨਤੀਜੇ ਮਿਟਾਉਣੇ ਹਨ?</string>
     <string name="dashboard_settings_category">ਡੈਸ਼ਬੋਰਡ</string>
     <string name="dashboard_motd_title">ਡਿਵੈਲਪਰ ਵੱਲੋਂ ਇੱਕ ਸੁਨੇਹਾ</string>

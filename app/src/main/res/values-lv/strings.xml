@@ -1,5 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+
+
+    <string name="backup_category">Dublēšana &amp; Atjaunošana</string>
+    <string name="backup_create_title">Izveidot dublējumu</string>
+    <string name="backup_create_summary">Saglabāt visus iestatījumus failā</string>
+    <string name="backup_restore_title">Atjaunot no dublējuma</string>
+    <string name="backup_restore_summary">Ielādēt iestatījumus no dublējuma faila</string>
+    <string name="backup_success">Dublējums veiksmīgi izveidots</string>
+    <string name="backup_failed">Dublēšana neizdevās</string>
+    <string name="restore_success">Iestatījumi veiksmīgi atjaunoti</string>
+    <string name="restore_failed">Atjaunošana neizdevās</string>
+    <string name="backup_file_not_found">Dublējuma fails netika atrasts</string>
+    <string name="storage_analyzer_title">Krātuves analizators</string>
+    <string name="storage_used_format">Izmantots: %1$s / %2$s</string>
+    <string name="storage_free_format">Brīvs: %s</string>
+    <string name="storage_available_format">%s%% pieejams</string>
+    <string name="storage_quick_cleanup">Ātrs tīrīšana</string>
+    <string name="storage_emergency_cleanup">Avārijas tīrīšana</string>
+    <string name="storage_view_details">Skatīt detaļas</string>
+    <string name="storage_status_normal">Normāls</string>
+    <string name="storage_status_warning">Brīdinājums</string>
+    <string name="storage_status_critical">Kritisks</string>
+    <string name="storage_internal">Iekšējā krātuve</string>
+    <string name="storage_external">Ārējā krātuve</string>
+    <string name="storage_system">Sistēmas krātuve</string>
+
+
+
+
     <string name="dashboard_delete_all_message">Dzēst rezultātus visos rīkos?</string>
     <string name="dashboard_settings_category">Informācijas panelis</string>
     <string name="dashboard_motd_title">Ziņojums no izstrādātāja</string>

@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+
+    <string name="backup_category">Sandaran &amp; Pulihkan</string>
+    <string name="backup_create_title">Buat Sandaran</string>
+    <string name="backup_create_summary">Simpan semua tetapan ke fail</string>
+    <string name="backup_restore_title">Pulihkan Sandaran</string>
+    <string name="backup_restore_summary">Muat tetapan dari fail sandaran</string>
+    <string name="backup_success">Sandaran berjaya dibuat</string>
+    <string name="backup_failed">Sandaran gagal</string>
+    <string name="restore_success">Tetapan berjaya dipulihkan</string>
+    <string name="restore_failed">Pemulihan gagal</string>
+    <string name="backup_file_not_found">Fail sandaran tidak ditemui</string>
+    <string name="storage_analyzer_title">Penganalisis Storan</string>
+    <string name="storage_used_format">Digunakan: %1$s / %2$s</string>
+    <string name="storage_free_format">Bebas: %s</string>
+    <string name="storage_available_format">%s%% tersedia</string>
+    <string name="storage_quick_cleanup">Pembersihan Pantas</string>
+    <string name="storage_emergency_cleanup">Pembersihan Kecemasan</string>
+    <string name="storage_view_details">Lihat Butiran</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Amaran</string>
+    <string name="storage_status_critical">Kritikal</string>
+    <string name="storage_internal">Storan Dalaman</string>
+    <string name="storage_external">Storan Luaran</string>
+    <string name="storage_system">Storan Sistem</string>
+
+
     <string name="dashboard_delete_all_message">Padamkan hasil dalam semua alatan?</string>
     <string name="dashboard_settings_category">Papan pemuka</string>
     <string name="dashboard_motd_title">Mesej daripada pembangun</string>

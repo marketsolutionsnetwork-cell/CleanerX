@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">උපස්ථ කිරීම සහ ප්‍රත්‍යර්පණය</string>
+    <string name="backup_create_title">උපස්ථයක් සාදන්න</string>
+    <string name="backup_create_summary">සියලු සැකසුම් ගොනුවකට සුරකින්න</string>
+    <string name="backup_restore_title">උපස්ථයකින් ප්‍රත්‍යර්පණය කරන්න</string>
+    <string name="backup_restore_summary">උපස්ථ ගොනුවෙන් සැකසුම් පූරණය කරන්න</string>
+    <string name="backup_success">උපස්ථය සාර්ථකව සාදන ලදි</string>
+    <string name="backup_failed">උපස්ථ කිරීම අසාර්ථක විය</string>
+    <string name="restore_success">සැකසුම් සාර්ථකව ප්‍රත්‍යර්පණය විය</string>
+    <string name="restore_failed">ප්‍රත්‍යර්පණය අසාර්ථක විය</string>
+    <string name="backup_file_not_found">උපස්ථ ගොනුවක් හමු නොවීය</string>
+
+    <string name="storage_analyzer_title">ආචයන විශ්ලේෂකය</string>
+    <string name="storage_used_format">භාවිතය: %1$s / %2$s</string>
+    <string name="storage_free_format">නිදහස්: %s</string>
+    <string name="storage_available_format">%s%% ලබා ගත හැකිය</string>
+    <string name="storage_quick_cleanup">ක්ෂණික පිරිසිදු කිරීම</string>
+    <string name="storage_emergency_cleanup">හදිසි පිරිසිදු කිරීම</string>
+    <string name="storage_view_details">විස්තර බලන්න</string>
+    <string name="storage_status_normal">සාමාන්‍ය</string>
+    <string name="storage_status_warning">අනතුරු ඇඟවීම</string>
+    <string name="storage_status_critical">ආන්තික</string>
+    <string name="storage_internal">අභ්‍යන්තර ආචයනය</string>
+    <string name="storage_external">බාහිර ආචයනය</string>
+    <string name="storage_system">පද්ධති ආචයනය</string>
+
+
     <string name="dashboard_delete_all_message">සියලුම මෙවලම්වල ප්‍රතිඵල මකා දමන්නද?</string>
     <string name="dashboard_settings_category">උපකරණ පුවරුව</string>
     <string name="dashboard_motd_title">සංවර්ධකයෙන් පණිවිඩයක්</string>

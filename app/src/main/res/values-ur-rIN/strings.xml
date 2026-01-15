@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">بیک اپ اور بحالی</string>
+    <string name="backup_create_title">بیک اپ بنائیں</string>
+    <string name="backup_create_summary">تمام ترتیبات کو ایک فائل میں محفوظ کریں</string>
+    <string name="backup_restore_title">بیک اپ بحال کریں</string>
+    <string name="backup_restore_summary">بیک اپ فائل سے ترتیبات لوڈ کریں</string>
+    <string name="backup_success">بیک اپ کامیابی سے بن گیا</string>
+    <string name="backup_failed">بیک اپ ناکام ہو گیا</string>
+    <string name="restore_success">ترتیبات کامیابی سے بحال ہو گئیں</string>
+    <string name="restore_failed">بحالی ناکام ہو گئی</string>
+    <string name="backup_file_not_found">کوئی بیک اپ فائل نہیں ملی</string>
+    <string name="storage_analyzer_title">ذخیرہ تجزیہ کار</string>
+    <string name="storage_used_format">استعمال شدہ: %1$s / %2$s</string>
+    <string name="storage_free_format">خالی: %s</string>
+    <string name="storage_available_format">%s%% دستیاب ہے</string>
+    <string name="storage_quick_cleanup">فوری صفائی</string>
+    <string name="storage_emergency_cleanup">ہنگامی صفائی</string>
+    <string name="storage_view_details">تفصیلات دیکھیں</string>
+    <string name="storage_status_normal">عام</string>
+    <string name="storage_status_warning">انتباہ</string>
+    <string name="storage_status_critical">نازک</string>
+    <string name="storage_internal">اندرونی ذخیرہ</string>
+    <string name="storage_external">بیرونی ذخیرہ</string>
+    <string name="storage_system">سسٹم ذخیرہ</string>
+
+
     <string name="dashboard_delete_all_message">تمام ٹولز میں نتائج کو حذف کریں؟</string>
     <string name="dashboard_settings_category">ڈیش بورڈ</string>
     <string name="dashboard_motd_title">ڈیولپر کی طرف سے پیغام</string>

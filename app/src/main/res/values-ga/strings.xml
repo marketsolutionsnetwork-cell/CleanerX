@@ -1,5 +1,31 @@
 <?xml version='1.0' encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Cúltaca &amp; Athchóiriú</string>
+    <string name="backup_create_title">Cruthaigh Cúltaca</string>
+    <string name="backup_create_summary">Sábháil gach socruithe i gcomhad</string>
+    <string name="backup_restore_title">Athchóirigh ó Chúltaca</string>
+    <string name="backup_restore_summary">Luchtaigh socruithe ó chomhad cúltaca</string>
+    <string name="backup_success">Cúltaca cruthaithe go rathúil</string>
+    <string name="backup_failed">Theip ar chruthú cúltaca</string>
+    <string name="restore_success">Socruithe athchóirithe go rathúil</string>
+    <string name="restore_failed">Theip ar an athchóiriú</string>
+    <string name="backup_file_not_found">Níor aimsíodh aon chomhad cúltaca</string>
+
+    <string name="storage_analyzer_title">Anailísí Stórála</string>
+    <string name="storage_used_format">Úsáidte: %1$s / %2$s</string>
+    <string name="storage_free_format">Saor: %s</string>
+    <string name="storage_available_format">%s%% ar fáil</string>
+    <string name="storage_quick_cleanup">Glanadh Tapa</string>
+    <string name="storage_emergency_cleanup">Glanadh Éigeandála</string>
+    <string name="storage_view_details">Féach ar Mhionsonraí</string>
+    <string name="storage_status_normal">Gnách</string>
+    <string name="storage_status_warning">Rabhadh</string>
+    <string name="storage_status_critical">Riachtanach</string>
+    <string name="storage_internal">Stóráil Inmheánach</string>
+    <string name="storage_external">Stóráil Seachtrach</string>
+    <string name="storage_system">Stóráil an Chórais</string>
+
     <string name="dashboard_delete_all_message">Scrios torthaí i ngach uirlis?</string>
     <string name="dashboard_settings_category">Painéal Rialaithe</string>
     <string name="dashboard_motd_title">Teachtaireacht ón bhforbróir</string>

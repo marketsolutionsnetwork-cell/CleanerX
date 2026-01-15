@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">სათადარიგო ასლი &amp; აღდგენა</string>
+    <string name="backup_create_title">სათადარიგო ასლის შექმნა</string>
+    <string name="backup_create_summary">ყველა პარამეტრის ფაილში შენახვა</string>
+    <string name="backup_restore_title">სათადარიგო ასლიდან აღდგენა</string>
+    <string name="backup_restore_summary">პარამეტრების ჩატვირთვა სათადარიგო ფაილიდან</string>
+    <string name="backup_success">სათადარიგო ასლი წარმატებით შეიქმნა</string>
+    <string name="backup_failed">სათადარიგო ასლის შექმნა ვერ მოხერხდა</string>
+    <string name="restore_success">პარამეტრები წარმატებით აღდგა</string>
+    <string name="restore_failed">აღდგენა ვერ მოხერხდა</string>
+    <string name="backup_file_not_found">სათადარიგო ფაილი ვერ მოიძებნა</string>
+
+    <string name="storage_analyzer_title">საცავის ანალიზატორი</string>
+    <string name="storage_used_format">გამოყენებულია: %1$s / %2$s</string>
+    <string name="storage_free_format">თავისუფალი: %s</string>
+    <string name="storage_available_format">%s%% ხელმისაწვდომია</string>
+    <string name="storage_quick_cleanup">სწრაფი გაწმენდა</string>
+    <string name="storage_emergency_cleanup">სასწრაფო გაწმენდა</string>
+    <string name="storage_view_details">დეტალების ნახვა</string>
+    <string name="storage_status_normal">ნორმალური</string>
+    <string name="storage_status_warning">გაფრთხილება</string>
+    <string name="storage_status_critical">კრიტიკული</string>
+    <string name="storage_internal">შიდა საცავი</string>
+    <string name="storage_external">გარე საცავი</string>
+    <string name="storage_system">სისტემური საცავი</string>
+
+
     <string name="dashboard_delete_all_message">წაშალოთ შედეგები ყველა ხელსაწყოში?</string>
     <string name="dashboard_settings_category">ხელსაწყოთა დაფა</string>
     <string name="dashboard_motd_title">შეტყობინება დეველოპერისგან</string>

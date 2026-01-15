@@ -1,5 +1,33 @@
 <?xml version='1.0' encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Wrth Gefn &amp; Adfer</string>
+    <string name="backup_create_title">Creu Wrth Gefn</string>
+    <string name="backup_create_summary">Cadw\'r holl osodiadau mewn ffeil</string>
+    <string name="backup_restore_title">Adfer o Wrth Gefn</string>
+    <string name="backup_restore_summary">Llwytho osodiadau o ffeil wrth gefn</string>
+    <string name="backup_success">Wrth gefn wedi\'i greu\'n llwyddiannus</string>
+    <string name="backup_failed">Methu â chreu wrth gefn</string>
+    <string name="restore_success">Osodiadau wedi\'u hadfer yn llwyddiannus</string>
+    <string name="restore_failed">Methu ag adfer</string>
+    <string name="backup_file_not_found">Ni ddarganfuwyd ffeil wrth gefn</string>
+
+    <string name="storage_analyzer_title">Dadansoddwr Storio</string>
+    <string name="storage_used_format">Defnyddiedig: %1$s / %2$s</string>
+    <string name="storage_free_format">Rhydd: %s</string>
+    <string name="storage_available_format">%s%% ar gael</string>
+    <string name="storage_quick_cleanup">Glanhau Cyflym</string>
+    <string name="storage_emergency_cleanup">Glanhau Argyfwng</string>
+    <string name="storage_view_details">Gweld Manylion</string>
+    <string name="storage_status_normal">Arferol</string>
+    <string name="storage_status_warning">Rhybudd</string>
+    <string name="storage_status_critical">Critigol</string>
+    <string name="storage_internal">Storio Mewnol</string>
+    <string name="storage_external">Storio Allanol</string>
+    <string name="storage_system">Storio\'r System</string>
+
+
     <string name="dashboard_delete_all_message">Dileu canlyniadau ym mhob offeryn?</string>
     <string name="dashboard_settings_category">Dangosfwrdd</string>
     <string name="dashboard_motd_title">Neges gan y datblygwr</string>

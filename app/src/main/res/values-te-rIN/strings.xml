@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">బ్యాకప్ &amp; రీస్టోర్</string>
+    <string name="backup_create_title">బ్యాకప్ సృష్టించు</string>
+    <string name="backup_create_summary">అన్ని సెట్టింగ్లను ఫైల్‌లో సేవ్ చేయండి</string>
+    <string name="backup_restore_title">బ్యాకప్ నుండి రీస్టోర్ చేయండి</string>
+    <string name="backup_restore_summary">బ్యాకప్ ఫైల్ నుండి సెట్టింగ్లు లోడ్ చేయండి</string>
+    <string name="backup_success">బ్యాకప్ విజయవంతంగా సృష్టించబడింది</string>
+    <string name="backup_failed">బ్యాకప్ విఫలమైంది</string>
+    <string name="restore_success">సెట్టింగ్లు విజయవంతంగా పునరుద్ధరించబడ్డాయి</string>
+    <string name="restore_failed">రీస్టోర్ విఫలమైంది</string>
+    <string name="backup_file_not_found">బ్యాకప్ ఫైల్ కనుగొనబడలేదు</string>
+
+    <string name="storage_analyzer_title">స్టోరేజ్ విశ్లేషకుడు</string>
+    <string name="storage_used_format">ఉపయోగించబడింది: %1$s / %2$s</string>
+    <string name="storage_free_format">ఉచితం: %s</string>
+    <string name="storage_available_format">%s%% అందుబాటులో ఉంది</string>
+    <string name="storage_quick_cleanup">త్వరిత శుభ్రత</string>
+    <string name="storage_emergency_cleanup">అత్యవసర శుభ్రత</string>
+    <string name="storage_view_details">వివరాలు చూడండి</string>
+    <string name="storage_status_normal">సాధారణం</string>
+    <string name="storage_status_warning">హెచ్చరిక</string>
+    <string name="storage_status_critical">క్లిష్టమైన</string>
+    <string name="storage_internal">అంతర్గత నిల్వ</string>
+    <string name="storage_external">బాహ్య నిల్వ</string>
+    <string name="storage_system">సిస్టమ్ నిల్వ</string>
+
+
     <string name="dashboard_delete_all_message">అన్ని టూల్స్‌లోని ఫలితాలను తొలగించాలా?</string>
     <string name="dashboard_settings_category">డ్యాష్‌బోర్డ్</string>
     <string name="dashboard_motd_title">డెవలపర్ నుండి సందేశం</string>

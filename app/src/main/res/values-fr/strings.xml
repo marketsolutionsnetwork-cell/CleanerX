@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Sauvegarde &amp; Restauration</string>
+    <string name="backup_create_title">Créer une sauvegarde</string>
+    <string name="backup_create_summary">Enregistrer tous les paramètres dans un fichier</string>
+    <string name="backup_restore_title">Restaurer la sauvegarde</string>
+    <string name="backup_restore_summary">Charger les paramètres depuis un fichier de sauvegarde</string>
+    <string name="backup_success">Sauvegarde créée avec succès</string>
+    <string name="backup_failed">Échec de la sauvegarde</string>
+    <string name="restore_success">Paramètres restaurés avec succès</string>
+    <string name="restore_failed">Échec de la restauration</string>
+    <string name="backup_file_not_found">Aucun fichier de sauvegarde trouvé</string>
+
+    <string name="storage_analyzer_title">Analyseur de stockage</string>
+    <string name="storage_used_format">Utilisé : %1$s / %2$s</string>
+    <string name="storage_free_format">Libre : %s</string>
+    <string name="storage_available_format">%s%% disponible</string>
+    <string name="storage_quick_cleanup">Nettoyage rapide</string>
+    <string name="storage_emergency_cleanup">Nettoyage d’urgence</string>
+    <string name="storage_view_details">Voir les détails</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Avertissement</string>
+    <string name="storage_status_critical">Critique</string>
+    <string name="storage_internal">Stockage interne</string>
+    <string name="storage_external">Stockage externe</string>
+    <string name="storage_system">Stockage système</string>
+
+
     <string name="dashboard_delete_all_message">Supprimer les résultats pour tous les outils ?</string>
     <string name="dashboard_settings_category">Tableau de bord</string>
     <string name="dashboard_motd_title">Un message du développeur</string>

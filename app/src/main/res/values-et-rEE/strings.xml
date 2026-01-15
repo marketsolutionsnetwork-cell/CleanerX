@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Varundamine &amp; Taastamine</string>
+    <string name="backup_create_title">Loo varukoopia</string>
+    <string name="backup_create_summary">Salvesta kõik seadistused faili</string>
+    <string name="backup_restore_title">Taasta varukoopia</string>
+    <string name="backup_restore_summary">Lae seadistused varukoopia failist</string>
+    <string name="backup_success">Varukoopia loomine õnnestus</string>
+    <string name="backup_failed">Varundamine ebaõnnestus</string>
+    <string name="restore_success">Seadistused taastatud</string>
+    <string name="restore_failed">Taastamine ebaõnnestus</string>
+    <string name="backup_file_not_found">Varukoopia faili ei leitud</string>
+    <string name="storage_analyzer_title">Mälu analüsaator</string>
+    <string name="storage_used_format">Kasutatud: %1$s / %2$s</string>
+    <string name="storage_free_format">Vaba: %s</string>
+    <string name="storage_available_format">%s%% saadaval</string>
+    <string name="storage_quick_cleanup">Kiirpuhastus</string>
+    <string name="storage_emergency_cleanup">Eripuhastus</string>
+    <string name="storage_view_details">Vaata üksikasju</string>
+    <string name="storage_status_normal">Normaalne</string>
+    <string name="storage_status_warning">Hoiatus</string>
+    <string name="storage_status_critical">Kriitiline</string>
+    <string name="storage_internal">Sisemälu</string>
+    <string name="storage_external">Välimälu</string>
+    <string name="storage_system">Süsteemi mälu</string>
+
+
     <string name="dashboard_delete_all_message">Kustutada kõikide vahendite tulemused?</string>
     <string name="dashboard_settings_category">Esileht</string>
     <string name="dashboard_motd_title">Kiri arendajalt</string>

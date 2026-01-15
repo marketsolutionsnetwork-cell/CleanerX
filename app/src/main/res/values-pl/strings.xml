@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Kopia zapasowa &amp; Przywracanie</string>
+    <string name="backup_create_title">Utwórz kopię zapasową</string>
+    <string name="backup_create_summary">Zapisz wszystkie ustawienia do pliku</string>
+    <string name="backup_restore_title">Przywróć z kopii zapasowej</string>
+    <string name="backup_restore_summary">Załaduj ustawienia z pliku kopii zapasowej</string>
+    <string name="backup_success">Kopia zapasowa została pomyślnie utworzona</string>
+    <string name="backup_failed">Tworzenie kopii zapasowej nie powiodło się</string>
+    <string name="restore_success">Ustawienia zostały pomyślnie przywrócone</string>
+    <string name="restore_failed">Przywracanie nie powiodło się</string>
+    <string name="backup_file_not_found">Nie znaleziono pliku kopii zapasowej</string>
+
+    <string name="storage_analyzer_title">Analizator pamięci</string>
+    <string name="storage_used_format">Użyte: %1$s / %2$s</string>
+    <string name="storage_free_format">Wolne: %s</string>
+    <string name="storage_available_format">%s%% dostępne</string>
+    <string name="storage_quick_cleanup">Szybkie czyszczenie</string>
+    <string name="storage_emergency_cleanup">Czyszczenie awaryjne</string>
+    <string name="storage_view_details">Wyświetl szczegóły</string>
+    <string name="storage_status_normal">Normalny</string>
+    <string name="storage_status_warning">Ostrzeżenie</string>
+    <string name="storage_status_critical">Krytyczny</string>
+    <string name="storage_internal">Pamięć wewnętrzna</string>
+    <string name="storage_external">Pamięć zewnętrzna</string>
+    <string name="storage_system">Pamięć systemowa</string>
+
+
     <string name="dashboard_delete_all_message">Czy na pewno chcesz usunąć wyniki we wszystkich narzędziach?</string>
     <string name="dashboard_settings_category">Panel główny</string>
     <string name="dashboard_motd_title">Wiadomość od twórcy</string>

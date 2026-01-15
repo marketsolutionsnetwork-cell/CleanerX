@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Ehtiyat nüsxə &amp; Bərpa</string>
+    <string name="backup_create_title">Ehtiyat nüsxə yarat</string>
+    <string name="backup_create_summary">Bütün parametrləri fayla saxla</string>
+    <string name="backup_restore_title">Ehtiyat nüsxəni bərpa et</string>
+    <string name="backup_restore_summary">Parametrləri ehtiyat nüsxə faylından yüklə</string>
+    <string name="backup_success">Ehtiyat nüsxə uğurla yaradıldı</string>
+    <string name="backup_failed">Ehtiyat nüsxə alınmadı</string>
+    <string name="restore_success">Parametrlər uğurla bərpa edildi</string>
+    <string name="restore_failed">Bərpa edilmədi</string>
+    <string name="backup_file_not_found">Ehtiyat nüsxə faylı tapılmadı</string>
+    <string name="storage_analyzer_title">Yaddaş analizatoru</string>
+    <string name="storage_used_format">İstifadə olunub: %1$s / %2$s</string>
+    <string name="storage_free_format">Boş: %s</string>
+    <string name="storage_available_format">%s%% mövcuddur</string>
+    <string name="storage_quick_cleanup">Sürətli təmizləmə</string>
+    <string name="storage_emergency_cleanup">Təcili təmizləmə</string>
+    <string name="storage_view_details">Təfərrüatlara bax</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Xəbərdarlıq</string>
+    <string name="storage_status_critical">Kritik</string>
+    <string name="storage_internal">Daxili yaddaş</string>
+    <string name="storage_external">Xarici yaddaş</string>
+    <string name="storage_system">Sistem yaddaşı</string>
+
+
+
     <string name="dashboard_delete_all_message">Bütün alətlərdəki nəticələri silinsinmi?</string>
     <string name="dashboard_settings_category">İdarəetmə paneli</string>
     <string name="dashboard_motd_title">Tərtibatçıdan bir mesaj</string>

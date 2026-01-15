@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Резервна копія &amp; Відновлення</string>
+    <string name="backup_create_title">Створити резервну копію</string>
+    <string name="backup_create_summary">Зберегти всі налаштування у файл</string>
+    <string name="backup_restore_title">Відновити резервну копію</string>
+    <string name="backup_restore_summary">Завантажити налаштування з файлу резервної копії</string>
+    <string name="backup_success">Резервну копію успішно створено</string>
+    <string name="backup_failed">Не вдалося створити резервну копію</string>
+    <string name="restore_success">Налаштування успішно відновлено</string>
+    <string name="restore_failed">Не вдалося відновити</string>
+    <string name="backup_file_not_found">Файл резервної копії не знайдено</string>
+    <string name="storage_analyzer_title">Аналізатор сховища</string>
+    <string name="storage_used_format">Використано: %1$s / %2$s</string>
+    <string name="storage_free_format">Вільно: %s</string>
+    <string name="storage_available_format">%s%% доступно</string>
+    <string name="storage_quick_cleanup">Швидке очищення</string>
+    <string name="storage_emergency_cleanup">Аварійне очищення</string>
+    <string name="storage_view_details">Переглянути деталі</string>
+    <string name="storage_status_normal">Нормальний</string>
+    <string name="storage_status_warning">Попередження</string>
+    <string name="storage_status_critical">Критичний</string>
+    <string name="storage_internal">Внутрішнє сховище</string>
+    <string name="storage_external">Зовнішнє сховище</string>
+    <string name="storage_system">Системне сховище</string>
+
+
     <string name="dashboard_delete_all_message">Видалити результати в усіх інструментах?</string>
     <string name="dashboard_settings_category">Панель керування</string>
     <string name="dashboard_motd_title">Повідомлення від розробника</string>

@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">النسخ الاحتياطي والاستعادة</string>
+    <string name="backup_create_title">إنشاء نسخة احتياطية</string>
+    <string name="backup_create_summary">حفظ جميع الإعدادات في ملف</string>
+    <string name="backup_restore_title">استعادة النسخة الاحتياطية</string>
+    <string name="backup_restore_summary">تحميل الإعدادات من ملف النسخ الاحتياطي</string>
+    <string name="backup_success">تم إنشاء النسخة الاحتياطية بنجاح</string>
+    <string name="backup_failed">فشل النسخ الاحتياطي</string>
+    <string name="restore_success">تمت استعادة الإعدادات بنجاح</string>
+    <string name="restore_failed">فشلت عملية الاستعادة</string>
+    <string name="backup_file_not_found">لم يتم العثور على ملف النسخ الاحتياطي</string>
+    <string name="storage_analyzer_title">محلل التخزين</string>
+    <string name="storage_used_format">المستخدم: %1$s / %2$s</string>
+    <string name="storage_free_format">الخالي: %s</string>
+    <string name="storage_available_format">%s%% متوفر</string>
+    <string name="storage_quick_cleanup">تنظيف سريع</string>
+    <string name="storage_emergency_cleanup">تنظيف طارئ</string>
+    <string name="storage_view_details">عرض التفاصيل</string>
+    <string name="storage_status_normal">عادي</string>
+    <string name="storage_status_warning">تحذير</string>
+    <string name="storage_status_critical">حرج</string>
+    <string name="storage_internal">التخزين الداخلي</string>
+    <string name="storage_external">التخزين الخارجي</string>
+    <string name="storage_system">تخزين النظام</string>
+
+
+
     <string name="dashboard_delete_all_message">حذف النتائج في كل الأدوات؟</string>
     <string name="dashboard_settings_category">الرئيسية</string>
     <string name="dashboard_motd_title">رسالة من المطور</string>

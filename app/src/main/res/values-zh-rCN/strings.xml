@@ -1,5 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+
+    <string name="backup_category">备份与恢复</string>
+    <string name="backup_create_title">创建备份</string>
+    <string name="backup_create_summary">将所有设置保存到文件</string>
+    <string name="backup_restore_title">恢复备份</string>
+    <string name="backup_restore_summary">从备份文件加载设置</string>
+    <string name="backup_success">备份创建成功</string>
+    <string name="backup_failed">备份失败</string>
+    <string name="restore_success">设置恢复成功</string>
+    <string name="restore_failed">恢复失败</string>
+    <string name="backup_file_not_found">未找到备份文件</string>
+    <string name="storage_analyzer_title">存储分析器</string>
+    <string name="storage_used_format">已用：%1$s / %2$s</string>
+    <string name="storage_free_format">可用：%s</string>
+    <string name="storage_available_format">%s%% 可用</string>
+    <string name="storage_quick_cleanup">快速清理</string>
+    <string name="storage_emergency_cleanup">紧急清理</string>
+    <string name="storage_view_details">查看详情</string>
+    <string name="storage_status_normal">正常</string>
+    <string name="storage_status_warning">警告</string>
+    <string name="storage_status_critical">严重</string>
+    <string name="storage_internal">内部存储</string>
+    <string name="storage_external">外部存储</string>
+    <string name="storage_system">系统存储</string>
+
+
+
     <string name="dashboard_delete_all_message">是否删除所有功能的结果？</string>
     <string name="dashboard_settings_category">控制面板</string>
     <string name="dashboard_motd_title">来自开发者的消息</string>

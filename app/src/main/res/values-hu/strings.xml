@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Biztonsági mentés &amp; Visszaállítás</string>
+    <string name="backup_create_title">Biztonsági mentés készítése</string>
+    <string name="backup_create_summary">Minden beállítás mentése fájlba</string>
+    <string name="backup_restore_title">Biztonsági mentés visszaállítása</string>
+    <string name="backup_restore_summary">Beállítások betöltése biztonsági mentési fájlból</string>
+    <string name="backup_success">Biztonsági mentés sikeresen létrehozva</string>
+    <string name="backup_failed">Sikertelen biztonsági mentés</string>
+    <string name="restore_success">Beállítások sikeresen visszaállítva</string>
+    <string name="restore_failed">Sikertelen visszaállítás</string>
+    <string name="backup_file_not_found">Nincs biztonsági mentési fájl</string>
+    <string name="storage_analyzer_title">Tárhelyelemző</string>
+    <string name="storage_used_format">Használt: %1$s / %2$s</string>
+    <string name="storage_free_format">Szabad: %s</string>
+    <string name="storage_available_format">%s%% elérhető</string>
+    <string name="storage_quick_cleanup">Gyors tisztítás</string>
+    <string name="storage_emergency_cleanup">Vészhelyzeti tisztítás</string>
+    <string name="storage_view_details">Részletek megtekintése</string>
+    <string name="storage_status_normal">Normál</string>
+    <string name="storage_status_warning">Figyelmeztetés</string>
+    <string name="storage_status_critical">Kritikus</string>
+    <string name="storage_internal">Belső tárhely</string>
+    <string name="storage_external">Külső tárhely</string>
+    <string name="storage_system">Rendszertárhely</string>
+
+
     <string name="dashboard_delete_all_message">Törli az eredményeket az összes eszközben?</string>
     <string name="dashboard_settings_category">Vezérlőpult</string>
     <string name="dashboard_motd_title">Üzenet a fejlesztőtől</string>

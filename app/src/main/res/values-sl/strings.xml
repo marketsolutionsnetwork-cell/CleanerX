@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Varnostno kopiranje &amp; Obnovitev</string>
+    <string name="backup_create_title">Ustvari varnostno kopijo</string>
+    <string name="backup_create_summary">Shrani vse nastavitve v datoteko</string>
+    <string name="backup_restore_title">Obnovi iz varnostne kopije</string>
+    <string name="backup_restore_summary">Naloži nastavitve iz datoteke varnostne kopije</string>
+    <string name="backup_success">Varnostna kopija je bila uspešno ustvarjena</string>
+    <string name="backup_failed">Varnostno kopiranje ni uspelo</string>
+    <string name="restore_success">Nastavitve so bile uspešno obnovljene</string>
+    <string name="restore_failed">Obnovitev ni uspela</string>
+    <string name="backup_file_not_found">Datoteke varnostne kopije ni bilo mogoče najti</string>
+
+    <string name="storage_analyzer_title">Analizator shrambe</string>
+    <string name="storage_used_format">Uporabljeno: %1$s / %2$s</string>
+    <string name="storage_free_format">Prosto: %s</string>
+    <string name="storage_available_format">%s%% na voljo</string>
+    <string name="storage_quick_cleanup">Hitro čiščenje</string>
+    <string name="storage_emergency_cleanup">Nujno čiščenje</string>
+    <string name="storage_view_details">Prikaži podrobnosti</string>
+    <string name="storage_status_normal">Normalno</string>
+    <string name="storage_status_warning">Opozorilo</string>
+    <string name="storage_status_critical">Kritično</string>
+    <string name="storage_internal">Notranji pomnilnik</string>
+    <string name="storage_external">Zunanji pomnilnik</string>
+    <string name="storage_system">Sistemski pomnilnik</string>
+
+
+
     <string name="dashboard_delete_all_message">Izbriši rezultate v vseh orodjih?</string>
     <string name="dashboard_settings_category">Nadzorna plošča</string>
     <string name="dashboard_motd_title">Sporočilo od razvijalca</string>

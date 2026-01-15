@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Backup &amp; Restore</string>
+    <string name="backup_create_title">Lumikha ng Backup</string>
+    <string name="backup_create_summary">I-save ang lahat ng setting sa isang file</string>
+    <string name="backup_restore_title">I-restore ang Backup</string>
+    <string name="backup_restore_summary">Mag-load ng setting mula sa backup file</string>
+    <string name="backup_success">Matagumpay na nalikha ang backup</string>
+    <string name="backup_failed">Nabigo ang backup</string>
+    <string name="restore_success">Matagumpay na na-restore ang mga setting</string>
+    <string name="restore_failed">Nabigo ang restore</string>
+    <string name="backup_file_not_found">Walang nahanap na backup file</string>
+    <string name="storage_analyzer_title">Storage Analyzer</string>
+    <string name="storage_used_format">Ginamit: %1$s / %2$s</string>
+    <string name="storage_free_format">Libre: %s</string>
+    <string name="storage_available_format">%s%% available</string>
+    <string name="storage_quick_cleanup">Mabilisang Paglilinis</string>
+    <string name="storage_emergency_cleanup">Emergency Cleanup</string>
+    <string name="storage_view_details">Tingnan ang Mga Detalye</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Babala</string>
+    <string name="storage_status_critical">Kritikal</string>
+    <string name="storage_internal">Panloob na Storage</string>
+    <string name="storage_external">Panlabas na Storage</string>
+    <string name="storage_system">Storage ng System</string>
+
+
     <string name="dashboard_delete_all_message">Burahin ang mga resulta sa lahat ng mga kagamitan?</string>
     <string name="dashboard_settings_category">Dashboard</string>
     <string name="dashboard_motd_title">Mensahe mula sa developer</string>

@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">ब्याकअप र पुनः प्राप्ति</string>
+    <string name="backup_create_title">ब्याकअप सिर्जना गर्नुहोस्</string>
+    <string name="backup_create_summary">सबै सेटिङहरू फाइलमा सेभ गर्नुहोस्</string>
+    <string name="backup_restore_title">ब्याकअप पुनः प्राप्त गर्नुहोस्</string>
+    <string name="backup_restore_summary">ब्याकअप फाइलबाट सेटिङहरू लोड गर्नुहोस्</string>
+    <string name="backup_success">ब्याकअप सफलतापूर्वक सिर्जना गरियो</string>
+    <string name="backup_failed">ब्याकअप असफल भयो</string>
+    <string name="restore_success">सेटिङहरू सफलतापूर्वक पुनः प्राप्त गरियो</string>
+    <string name="restore_failed">पुनः प्राप्ति असफल भयो</string>
+    <string name="backup_file_not_found">कुनै ब्याकअप फाइल भेटिएन</string>
+    <string name="storage_analyzer_title">स्टोरेज विश्लेषक</string>
+    <string name="storage_used_format">प्रयोग भएको: %1$s / %2$s</string>
+    <string name="storage_free_format">खाली: %s</string>
+    <string name="storage_available_format">%s%% उपलब्ध छ</string>
+    <string name="storage_quick_cleanup">छिटो सफा गर्ने</string>
+    <string name="storage_emergency_cleanup">आपतकालीन सफा गर्ने</string>
+    <string name="storage_view_details">विवरण हेर्नुहोस्</string>
+    <string name="storage_status_normal">सामान्य</string>
+    <string name="storage_status_warning">चेतावनी</string>
+    <string name="storage_status_critical">गम्भीर</string>
+    <string name="storage_internal">आन्तरिक स्टोरेज</string>
+    <string name="storage_external">बाह्य स्टोरेज</string>
+    <string name="storage_system">सिस्टम स्टोरेज</string>
+
+
+
     <string name="dashboard_delete_all_message">सबै उपकरणहरूमा परिणामहरू मेटाउने?</string>
     <string name="dashboard_settings_category">ड्यासबोर्ड</string>
     <string name="dashboard_motd_title">विकासकर्ताबाट सन्देश</string>

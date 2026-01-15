@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Backup &amp; Ripristino</string>
+    <string name="backup_create_title">Crea Backup</string>
+    <string name="backup_create_summary">Salva tutte le impostazioni in un file</string>
+    <string name="backup_restore_title">Ripristina Backup</string>
+    <string name="backup_restore_summary">Carica impostazioni da un file di backup</string>
+    <string name="backup_success">Backup creato con successo</string>
+    <string name="backup_failed">Backup non riuscito</string>
+    <string name="restore_success">Impostazioni ripristinate con successo</string>
+    <string name="restore_failed">Ripristino non riuscito</string>
+    <string name="backup_file_not_found">Nessun file di backup trovato</string>
+    <string name="storage_analyzer_title">Analizzatore di Archiviazione</string>
+    <string name="storage_used_format">Usato: %1$s / %2$s</string>
+    <string name="storage_free_format">Libero: %s</string>
+    <string name="storage_available_format">%s%% disponibile</string>
+    <string name="storage_quick_cleanup">Pulizia Rapida</string>
+    <string name="storage_emergency_cleanup">Pulizia di Emergenza</string>
+    <string name="storage_view_details">Visualizza Dettagli</string>
+    <string name="storage_status_normal">Normale</string>
+    <string name="storage_status_warning">Avviso</string>
+    <string name="storage_status_critical">Critico</string>
+    <string name="storage_internal">Archiviazione Interna</string>
+    <string name="storage_external">Archiviazione Esterna</string>
+    <string name="storage_system">Archiviazione di Sistema</string>
+
+
     <string name="dashboard_delete_all_message">Eliminare i risultati in tutti gli strumenti?</string>
     <string name="dashboard_settings_category">Dashboard</string>
     <string name="dashboard_motd_title">Un messaggio dallo sviluppatore</string>

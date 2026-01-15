@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Yedekleme &amp; Geri Yükleme</string>
+    <string name="backup_create_title">Yedek Oluştur</string>
+    <string name="backup_create_summary">Tüm ayarları bir dosyaya kaydet</string>
+    <string name="backup_restore_title">Yedekten Geri Yükle</string>
+    <string name="backup_restore_summary">Ayarları yedek dosyasından yükle</string>
+    <string name="backup_success">Yedek başarıyla oluşturuldu</string>
+    <string name="backup_failed">Yedekleme başarısız</string>
+    <string name="restore_success">Ayarlar başarıyla geri yüklendi</string>
+    <string name="restore_failed">Geri yükleme başarısız</string>
+    <string name="backup_file_not_found">Yedek dosyası bulunamadı</string>
+
+    <string name="storage_analyzer_title">Depolama Çözümleyici</string>
+    <string name="storage_used_format">Kullanılan: %1$s / %2$s</string>
+    <string name="storage_free_format">Boş: %s</string>
+    <string name="storage_available_format">%s%% kullanılabilir</string>
+    <string name="storage_quick_cleanup">Hızlı Temizlik</string>
+    <string name="storage_emergency_cleanup">Acil Temizlik</string>
+    <string name="storage_view_details">Ayrıntıları Görüntüle</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Uyarı</string>
+    <string name="storage_status_critical">Kritik</string>
+    <string name="storage_internal">Dahili Depolama</string>
+    <string name="storage_external">Harici Depolama</string>
+    <string name="storage_system">Sistem Depolama</string>
+
+
     <string name="dashboard_delete_all_message">Tüm sonuçlar silinsin mi?</string>
     <string name="dashboard_settings_category">Panel</string>
     <string name="dashboard_motd_title">Geliştiriciden bir mesaj</string>

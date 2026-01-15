@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Zálohování &amp; Obnovení</string>
+    <string name="backup_create_title">Vytvořit zálohu</string>
+    <string name="backup_create_summary">Uložit všechna nastavení do souboru</string>
+    <string name="backup_restore_title">Obnovit ze zálohy</string>
+    <string name="backup_restore_summary">Načíst nastavení ze záložního souboru</string>
+    <string name="backup_success">Záloha byla úspěšně vytvořena</string>
+    <string name="backup_failed">Zálohování selhalo</string>
+    <string name="restore_success">Nastavení byla úspěšně obnovena</string>
+    <string name="restore_failed">Obnovení selhalo</string>
+    <string name="backup_file_not_found">Nebyl nalezen žádný záložní soubor</string>
+
+    <string name="storage_analyzer_title">Analyzátor úložiště</string>
+    <string name="storage_used_format">Využito: %1$s / %2$s</string>
+    <string name="storage_free_format">Volné: %s</string>
+    <string name="storage_available_format">%s%% k dispozici</string>
+    <string name="storage_quick_cleanup">Rychlé čištění</string>
+    <string name="storage_emergency_cleanup">Nouzové čištění</string>
+    <string name="storage_view_details">Zobrazit podrobnosti</string>
+    <string name="storage_status_normal">Normální</string>
+    <string name="storage_status_warning">Varování</string>
+    <string name="storage_status_critical">Kritické</string>
+    <string name="storage_internal">Interní úložiště</string>
+    <string name="storage_external">Externí úložiště</string>
+    <string name="storage_system">Systémové úložiště</string>
+
+
     <string name="dashboard_delete_all_message">Smazat výsledky ve všech nástrojích?</string>
     <string name="dashboard_settings_category">Panel nástrojů</string>
     <string name="dashboard_motd_title">Zpráva od vývojáře</string>

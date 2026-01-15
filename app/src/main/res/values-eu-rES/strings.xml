@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Babeskopia &amp; Berreskuratu</string>
+    <string name="backup_create_title">Sortu Babeskopia</string>
+    <string name="backup_create_summary">Gorde ezarpen guztiak fitxategi batean</string>
+    <string name="backup_restore_title">Berreskuratu Babeskopia</string>
+    <string name="backup_restore_summary">Kargatu ezarpenak babeskopia fitxategi batetik</string>
+    <string name="backup_success">Babeskopia ongi sortu da</string>
+    <string name="backup_failed">Babeskopiak huts egin du</string>
+    <string name="restore_success">Ezarpenak ongi berreskuratu dira</string>
+    <string name="restore_failed">Berreskuratzeak huts egin du</string>
+    <string name="backup_file_not_found">Ez da babeskopia fitxategirik aurkitu</string>
+    <string name="storage_analyzer_title">Biltegiratze Analizatzailea</string>
+    <string name="storage_used_format">Erabilita: %1$s / %2$s</string>
+    <string name="storage_free_format">Libre: %s</string>
+    <string name="storage_available_format">%s%% erabilgarri</string>
+    <string name="storage_quick_cleanup">Garbiketa Azkarra</string>
+    <string name="storage_emergency_cleanup">Larrialdi Garbiketa</string>
+    <string name="storage_view_details">Ikusi Xehetasunak</string>
+    <string name="storage_status_normal">Normala</string>
+    <string name="storage_status_warning">Abisua</string>
+    <string name="storage_status_critical">Kritikoa</string>
+    <string name="storage_internal">Barne Biltegiratzea</string>
+    <string name="storage_external">Kanpo Biltegiratzea</string>
+    <string name="storage_system">Sistemaren Biltegiratzea</string>
+
+
+
     <string name="dashboard_delete_all_message">Erraminta guztietako emaitzak ezabatu?</string>
     <string name="dashboard_settings_category">Panela</string>
     <string name="dashboard_motd_title">Garatzaileko mezua</string>

@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Нөөц хуулбар &amp; Сэргээх</string>
+    <string name="backup_create_title">Нөөц хуулбар үүсгэх</string>
+    <string name="backup_create_summary">Бүх тохиргоог файлд хадгалах</string>
+    <string name="backup_restore_title">Нөөц хуулбараа сэргээх</string>
+    <string name="backup_restore_summary">Нөөц хуулбарын файлаас тохиргоог ачаалах</string>
+    <string name="backup_success">Нөөц хуулбар амжилттай үүсгэгдлээ</string>
+    <string name="backup_failed">Нөөц хуулбар амжилтгүй боллоо</string>
+    <string name="restore_success">Тохиргоо амжилттай сэргээгдлээ</string>
+    <string name="restore_failed">Сэргээх амжилтгүй боллоо</string>
+    <string name="backup_file_not_found">Нөөц хуулбарын файл олдсонгүй</string>
+    <string name="storage_analyzer_title">Хадгалах байршлын шинжээч</string>
+    <string name="storage_used_format">Ашигласан: %1$s / %2$s</string>
+    <string name="storage_free_format">Чөлөөт: %s</string>
+    <string name="storage_available_format">%s%% боломжтой</string>
+    <string name="storage_quick_cleanup">Түргэн цэвэрлэгээ</string>
+    <string name="storage_emergency_cleanup">Яаралтай цэвэрлэгээ</string>
+    <string name="storage_view_details">Дэлгэрэнгүй үзэх</string>
+    <string name="storage_status_normal">Ердийн</string>
+    <string name="storage_status_warning">Анхааруулга</string>
+    <string name="storage_status_critical">Ноцтой</string>
+    <string name="storage_internal">Дотоод хадгалах байршил</string>
+    <string name="storage_external">Гадаад хадгалах байршил</string>
+    <string name="storage_system">Системийн хадгалах байршил</string>
+
+
     <string name="dashboard_delete_all_message">Бүх хэрэгслийн үр дүнг устгах уу?</string>
     <string name="dashboard_settings_category">Хяналтын самбар</string>
     <string name="dashboard_motd_title">Хөгжүүлэгчийн мессеж</string>

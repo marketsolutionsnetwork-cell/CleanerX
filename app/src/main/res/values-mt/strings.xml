@@ -1,2 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>
+
+    <!-- فایل: values-mt/strings.xml -->
+    <string name="backup_category">Backup &amp; Ripristina</string>
+    <string name="backup_create_title">Oħloq Backup</string>
+    <string name="backup_create_summary">Ħlief is-settings kollha f\'fajl</string>
+    <string name="backup_restore_title">Irpristina Backup</string>
+    <string name="backup_restore_summary">Iġbor settings minn fajl ta\' backup</string>
+    <string name="backup_success">Backup maħluqa b\'suċċess</string>
+    <string name="backup_failed">Backup falliet</string>
+    <string name="restore_success">Settings irpristinati b\'suċċess</string>
+    <string name="restore_failed">Irpristinar falliet</string>
+    <string name="backup_file_not_found">L-ebda fajl ta\' backup ma nstab</string>
+
+    <string name="storage_analyzer_title">Analista ta\' Ħażna</string>
+    <string name="storage_used_format">Użat: %1$s / %2$s</string>
+    <string name="storage_free_format">Liberu: %s</string>
+    <string name="storage_available_format">%s%% disponibbli</string>
+    <string name="storage_quick_cleanup">Tindif Malajr</string>
+    <string name="storage_emergency_cleanup">Tindif ta\' Emerġenza</string>
+    <string name="storage_view_details">Ara d-Dettalji</string>
+    <string name="storage_status_normal">Normali</string>
+    <string name="storage_status_warning">Twissija</string>
+    <string name="storage_status_critical">Kritiku</string>
+    <string name="storage_internal">Ħażna Interna</string>
+    <string name="storage_external">Ħażna Esterna</string>
+    <string name="storage_system">Ħażna tas-Sistema</string>
+
+</resources>

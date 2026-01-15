@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">پاشەکەوتکردن &amp; گەڕاندنەوە</string>
+    <string name="backup_create_title">پاشەکەوت دروست بکە</string>
+    <string name="backup_create_summary">هەموو ڕێکخستنەکان لە فایلێکدا پاشەکەوت بکە</string>
+    <string name="backup_restore_title">لە پاشەکەوتەوە گەڕێنەوە</string>
+    <string name="backup_restore_summary">ڕێکخستنەکان لە فایلی پاشەکەوتەوە بار بکە</string>
+    <string name="backup_success">پاشەکەوت بە سەرکەوتوویی دروست کرا</string>
+    <string name="backup_failed">پاشەکەوتکردن سەرکەوتوو نەبوو</string>
+    <string name="restore_success">ڕێکخستنەکان بە سەرکەوتوویی گەڕێنرانەوە</string>
+    <string name="restore_failed">گەڕاندنەوە سەرکەوتوو نەبوو</string>
+    <string name="backup_file_not_found">هیچ فایلێکی پاشەکەوت نەدۆزرایەوە</string>
+
+    <string name="storage_analyzer_title">شیکاریی کۆگا</string>
+    <string name="storage_used_format">بەکارهێنراو: %1$s / %2$s</string>
+    <string name="storage_free_format">بەتاڵ: %s</string>
+    <string name="storage_available_format">%s%% بەردەستە</string>
+    <string name="storage_quick_cleanup">پاککردنەوەی خێرا</string>
+    <string name="storage_emergency_cleanup">پاککردنەوەی فریایی</string>
+    <string name="storage_view_details">وردەکارییەکان ببینە</string>
+    <string name="storage_status_normal">ئاسایی</string>
+    <string name="storage_status_warning">ئاگاداری</string>
+    <string name="storage_status_critical">گرنگ</string>
+    <string name="storage_internal">کۆگای ناوەکی</string>
+    <string name="storage_external">کۆگای دەرەکی</string>
+    <string name="storage_system">کۆگای سیستەم</string>
+
+
     <!-- This file is intentionally minimal for the Kurdish (Turkey) locale -->
     <!-- It will inherit most strings from the default values/strings.xml -->
     <!-- Only add specific Kurdish translations here when available -->

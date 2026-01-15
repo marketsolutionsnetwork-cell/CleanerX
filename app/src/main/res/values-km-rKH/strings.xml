@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">បម្រុងយក &amp; ស្ដារ</string>
+    <string name="backup_create_title">បង្កើតការបម្រុងយក</string>
+    <string name="backup_create_summary">រក្សាទុកការកំណត់ទាំងអស់នៅក្នុងឯកសារ</string>
+    <string name="backup_restore_title">ស្ដារពីការបម្រុងយក</string>
+    <string name="backup_restore_summary">ផ្ទុកការកំណត់ពីឯកសារបម្រុងយក</string>
+    <string name="backup_success">ការបម្រុងយកត្រូវបានបង្កើតដោយជោគជ័យ</string>
+    <string name="backup_failed">ការបម្រុងយកបានបរាជ័យ</string>
+    <string name="restore_success">ការកំណត់ត្រូវបានស្ដារដោយជោគជ័យ</string>
+    <string name="restore_failed">ការស្ដារបានបរាជ័យ</string>
+    <string name="backup_file_not_found">រកមិនឃើញឯកសារបម្រុងយក</string>
+
+    <string name="storage_analyzer_title">ឧបករណ៍វិភាគឃ្លាំងផ្ទុក</string>
+    <string name="storage_used_format">បានប្រើ: %1$s / %2$s</string>
+    <string name="storage_free_format">ទំនេរ: %s</string>
+    <string name="storage_available_format">%s%% អាចប្រើបាន</string>
+    <string name="storage_quick_cleanup">សំអាតរហ័ស</string>
+    <string name="storage_emergency_cleanup">សំអាតបន្ទាន់</string>
+    <string name="storage_view_details">មើលព័ត៌មានលម្អិត</string>
+    <string name="storage_status_normal">ធម្មតា</string>
+    <string name="storage_status_warning">ការព្រមាន</string>
+    <string name="storage_status_critical">សំខាន់</string>
+    <string name="storage_internal">ឃ្លាំងផ្ទុកខាងក្នុង</string>
+    <string name="storage_external">ឃ្លាំងផ្ទុកខាងក្រៅ</string>
+    <string name="storage_system">ឃ្លាំងផ្ទុកប្រព័ន្ធ</string>
+
+
     <string name="dashboard_delete_all_message">លុបលទ្ធផលនៅក្នុងឧបករណ៍ទាំងអស់ឬ?</string>
     <string name="dashboard_settings_category">ផ្ទាំងគ្រប់គ្រង</string>
     <string name="dashboard_motd_title">សារពីអ្នកអភិវឌ្ឍន៍</string>

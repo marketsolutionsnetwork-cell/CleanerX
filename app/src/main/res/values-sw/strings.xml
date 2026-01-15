@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Hifadhi Salio &amp; Rejesha</string>
+    <string name="backup_create_title">Unda Hifadhi Salio</string>
+    <string name="backup_create_summary">Hifadhi mipangilio yote kwenye faili</string>
+    <string name="backup_restore_title">Rejesha kutoka Hifadhi Salio</string>
+    <string name="backup_restore_summary">Pakia mipangilio kutoka faili la hifadhi salio</string>
+    <string name="backup_success">Hifadhi salio imeundwa kwa mafanikio</string>
+    <string name="backup_failed">Hifadhi salio imeshindwa</string>
+    <string name="restore_success">Mipangilio imerejeshwa kwa mafanikio</string>
+    <string name="restore_failed">Rejesho imeshindwa</string>
+    <string name="backup_file_not_found">Hakuna faili la hifadhi salio lililopatikana</string>
+
+    <string name="storage_analyzer_title">Kichambua Hifadhi</string>
+    <string name="storage_used_format">Imetumika: %1$s / %2$s</string>
+    <string name="storage_free_format">Inayopatikana: %s</string>
+    <string name="storage_available_format">%s%% inapatikana</string>
+    <string name="storage_quick_cleanup">Usafishaji wa Haraka</string>
+    <string name="storage_emergency_cleanup">Usafishaji wa Dharura</string>
+    <string name="storage_view_details">Angalia Maelezo</string>
+    <string name="storage_status_normal">Kawaida</string>
+    <string name="storage_status_warning">Onyo</string>
+    <string name="storage_status_critical">Muhimu</string>
+    <string name="storage_internal">Hifadhi ya Ndani</string>
+    <string name="storage_external">Hifadhi ya Nje</string>
+    <string name="storage_system">Hifadhi ya Mfumo</string>
+
     <string name="dashboard_delete_all_message">Futa matokeo katika zana zote?</string>
     <string name="dashboard_settings_category">Dashibodi</string>
     <string name="dashboard_motd_title">Ujumbe kutoka kwa msanidi programu</string>

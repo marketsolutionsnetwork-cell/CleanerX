@@ -1,5 +1,35 @@
 <?xml version='1.0' encoding="utf-8"?>
 <resources>
+
+
+
+
+    <string name="backup_category">Rezervo &amp; Restaŭro</string>
+    <string name="backup_create_title">Krei Rezervon</string>
+    <string name="backup_create_summary">Konservi ĉiujn agordojn en dosiero</string>
+    <string name="backup_restore_title">Restaŭri Rezervon</string>
+    <string name="backup_restore_summary">Ŝargi agordojn el rezerva dosiero</string>
+    <string name="backup_success">Rezervo sukcese kreita</string>
+    <string name="backup_failed">Rezervo malsukcesis</string>
+    <string name="restore_success">Agordoj sukcese restaŭritaj</string>
+    <string name="restore_failed">Restaŭro malsukcesis</string>
+    <string name="backup_file_not_found">Neniu rezerva dosiero trovita</string>
+    <string name="storage_analyzer_title">Konserveja Analizilo</string>
+    <string name="storage_used_format">Uzata: %1$s / %2$s</string>
+    <string name="storage_free_format">Libera: %s</string>
+    <string name="storage_available_format">%s%% havebla</string>
+    <string name="storage_quick_cleanup">Rapida Purigo</string>
+    <string name="storage_emergency_cleanup">Urĝa Purigo</string>
+    <string name="storage_view_details">Vidi Detalojn</string>
+    <string name="storage_status_normal">Normala</string>
+    <string name="storage_status_warning">Averto</string>
+    <string name="storage_status_critical">Kritika</string>
+    <string name="storage_internal">Interna Konservejo</string>
+    <string name="storage_external">Ekstera Konservejo</string>
+    <string name="storage_system">Sistema Konservejo</string>
+
+
+
     <string name="dashboard_delete_all_message">Ĉu forigi rezultojn en ĉiuj iloj?</string>
     <string name="dashboard_settings_category">Stirpanelo</string>
     <string name="dashboard_motd_title">Mesaĝo de la programisto</string>

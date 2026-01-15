@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Backup &amp; Restauro</string>
+    <string name="backup_create_title">Criar Backup</string>
+    <string name="backup_create_summary">Salvar todas as configurações em um arquivo</string>
+    <string name="backup_restore_title">Restaurar Backup</string>
+    <string name="backup_restore_summary">Carregar configurações de um arquivo de backup</string>
+    <string name="backup_success">Backup criado com sucesso</string>
+    <string name="backup_failed">Falha no backup</string>
+    <string name="restore_success">Configurações restauradas com sucesso</string>
+    <string name="restore_failed">Falha na restauração</string>
+    <string name="backup_file_not_found">Nenhum arquivo de backup encontrado</string>
+    <string name="storage_analyzer_title">Analisador de Armazenamento</string>
+    <string name="storage_used_format">Usado: %1$s / %2$s</string>
+    <string name="storage_free_format">Livre: %s</string>
+    <string name="storage_available_format">%s%% disponível</string>
+    <string name="storage_quick_cleanup">Limpeza Rápida</string>
+    <string name="storage_emergency_cleanup">Limpeza de Emergência</string>
+    <string name="storage_view_details">Ver Detalhes</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Aviso</string>
+    <string name="storage_status_critical">Crítico</string>
+    <string name="storage_internal">Armazenamento Interno</string>
+    <string name="storage_external">Armazenamento Externo</string>
+    <string name="storage_system">Armazenamento do Sistema</string>
+
+
+
     <string name="dashboard_delete_all_message">Apagar os resultados em todas as ferramentas?</string>
     <string name="dashboard_settings_category">Painel</string>
     <string name="dashboard_motd_title">Uma mensagem do programador </string>

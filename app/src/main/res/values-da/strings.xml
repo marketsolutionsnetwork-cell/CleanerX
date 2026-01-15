@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Sikkerhedskopiering &amp; Gendan</string>
+    <string name="backup_create_title">Opret sikkerhedskopi</string>
+    <string name="backup_create_summary">Gem alle indstillinger til en fil</string>
+    <string name="backup_restore_title">Gendan fra sikkerhedskopi</string>
+    <string name="backup_restore_summary">Indlæs indstillinger fra en sikkerhedskopifil</string>
+    <string name="backup_success">Sikkerhedskopi oprettet</string>
+    <string name="backup_failed">Sikkerhedskopiering mislykkedes</string>
+    <string name="restore_success">Indstillinger gendannet</string>
+    <string name="restore_failed">Gendan mislykkedes</string>
+    <string name="backup_file_not_found">Ingen sikkerhedskopifil fundet</string>
+
+    <string name="storage_analyzer_title">Lagerpladsanalysator</string>
+    <string name="storage_used_format">Brugt: %1$s / %2$s</string>
+    <string name="storage_free_format">Ledigt: %s</string>
+    <string name="storage_available_format">%s%% tilgængeligt</string>
+    <string name="storage_quick_cleanup">Hurtigrydning</string>
+    <string name="storage_emergency_cleanup">Nødrydning</string>
+    <string name="storage_view_details">Vis detaljer</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Advarsel</string>
+    <string name="storage_status_critical">Kritisk</string>
+    <string name="storage_internal">Intern lagerplads</string>
+    <string name="storage_external">Ekstern lagerplads</string>
+    <string name="storage_system">Systemlagerplads</string>
+
     <string name="dashboard_delete_all_message">Slet resultater i alle værktøjer?</string>
     <string name="dashboard_settings_category">Kontrolpanel</string>
     <string name="dashboard_motd_title">En besked fra udvikleren</string>

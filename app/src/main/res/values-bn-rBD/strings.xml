@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">ব্যাকআপ ও পুনরুদ্ধার</string>
+    <string name="backup_create_title">ব্যাকআপ তৈরি করুন</string>
+    <string name="backup_create_summary">সমস্ত সেটিংস একটি ফাইলে সংরক্ষণ করুন</string>
+    <string name="backup_restore_title">ব্যাকআপ থেকে পুনরুদ্ধার করুন</string>
+    <string name="backup_restore_summary">ব্যাকআপ ফাইল থেকে সেটিংস লোড করুন</string>
+    <string name="backup_success">ব্যাকআপ সফলভাবে তৈরি হয়েছে</string>
+    <string name="backup_failed">ব্যাকআপ ব্যর্থ হয়েছে</string>
+    <string name="restore_success">সেটিংস সফলভাবে পুনরুদ্ধার হয়েছে</string>
+    <string name="restore_failed">পুনরুদ্ধার ব্যর্থ হয়েছে</string>
+    <string name="backup_file_not_found">কোনো ব্যাকআপ ফাইল পাওয়া যায়নি</string>
+
+    <string name="storage_analyzer_title">স্টোরেজ বিশ্লেষক</string>
+    <string name="storage_used_format">ব্যবহৃত: %1$s / %2$s</string>
+    <string name="storage_free_format">ফ্রি: %s</string>
+    <string name="storage_available_format">%s%% উপলব্ধ</string>
+    <string name="storage_quick_cleanup">দ্রুত সাফাই</string>
+    <string name="storage_emergency_cleanup">জরুরী সাফাই</string>
+    <string name="storage_view_details">বিস্তারিত দেখুন</string>
+    <string name="storage_status_normal">স্বাভাবিক</string>
+    <string name="storage_status_warning">সতর্কতা</string>
+    <string name="storage_status_critical">সংকটপূর্ণ</string>
+    <string name="storage_internal">অভ্যন্তরীণ স্টোরেজ</string>
+    <string name="storage_external">বাহ্যিক স্টোরেজ</string>
+    <string name="storage_system">সিস্টেম স্টোরেজ</string>
+
+
     <string name="dashboard_delete_all_message">সব টুলের ফলাফল মুছতে চান?</string>
     <string name="dashboard_settings_category">ড্যাশবোর্ড</string>
     <string name="dashboard_motd_title">বিকাশকারীর থেকে একটি বার্তা</string>

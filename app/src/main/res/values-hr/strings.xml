@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Sigurnosna kopija &amp; Obnova</string>
+    <string name="backup_create_title">Izradi sigurnosnu kopiju</string>
+    <string name="backup_create_summary">Spremi sve postavke u datoteku</string>
+    <string name="backup_restore_title">Obnovi sigurnosnu kopiju</string>
+    <string name="backup_restore_summary">Učitaj postavke iz sigurnosne kopije</string>
+    <string name="backup_success">Sigurnosna kopija uspješno izrađena</string>
+    <string name="backup_failed">Izrada sigurnosne kopije nije uspjela</string>
+    <string name="restore_success">Postavke uspješno obnovljene</string>
+    <string name="restore_failed">Obnova nije uspjela</string>
+    <string name="backup_file_not_found">Sigurnosna kopija nije pronađena</string>
+    <string name="storage_analyzer_title">Analizator pohrane</string>
+    <string name="storage_used_format">Korišteno: %1$s / %2$s</string>
+    <string name="storage_free_format">Slobodno: %s</string>
+    <string name="storage_available_format">%s%% dostupno</string>
+    <string name="storage_quick_cleanup">Brzo čišćenje</string>
+    <string name="storage_emergency_cleanup">Hitno čišćenje</string>
+    <string name="storage_view_details">Prikaži detalje</string>
+    <string name="storage_status_normal">Normalno</string>
+    <string name="storage_status_warning">Upozorenje</string>
+    <string name="storage_status_critical">Kritično</string>
+    <string name="storage_internal">Interna pohrana</string>
+    <string name="storage_external">Externa pohrana</string>
+    <string name="storage_system">Sistemska pohrana</string>
+
+
+
     <string name="dashboard_delete_all_message">Izbrisati rezultate u svim alatima?</string>
     <string name="dashboard_settings_category">Nadzorna ploča</string>
     <string name="dashboard_motd_title">Poruka od razvojnog programera</string>

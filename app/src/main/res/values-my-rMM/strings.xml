@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">ဗဟိုသိုမှီးရန် &amp; ပြန်လည်ရယူရန်</string>
+    <string name="backup_create_title">ဗဟိုသိုမှီးခြင်း ဖန်တီးရန်</string>
+    <string name="backup_create_summary">ပြင်ဆင်ချက်အားလုံးကို ဖိုင်တွင် သိမ်းရန်</string>
+    <string name="backup_restore_title">ဗဟိုသိုမှီးခြင်းကို ပြန်လည်ရယူရန်</string>
+    <string name="backup_restore_summary">ဗဟိုသိုမှီးထားသည့်ဖိုင်မှ ပြင်ဆင်ချက်များကို ဖွင့်ရန်</string>
+    <string name="backup_success">ဗဟိုသိုမှီးခြင်း အောင်မြင်စွာ ဖန်တီးပြီးပါပြီ</string>
+    <string name="backup_failed">ဗဟိုသိုမှီးခြင်း မအောင်မြင်ပါ</string>
+    <string name="restore_success">ပြင်ဆင်ချက်များ အောင်မြင်စွာ ပြန်လည်ရယူပြီးပါပြီ</string>
+    <string name="restore_failed">ပြန်လည်ရယူခြင်း မအောင်မြင်ပါ</string>
+    <string name="backup_file_not_found">ဗဟိုသိုမှီးထားသည့်ဖိုင် မတွေ့ပါ</string>
+    <string name="storage_analyzer_title">သိုလှောင်မှု ခွဲခြမ်းစိတ်ဖြာရန်</string>
+    <string name="storage_used_format">သုံးပြီး: %1$s / %2$s</string>
+    <string name="storage_free_format">လွတ်: %s</string>
+    <string name="storage_available_format">%s%% ရရှိနိုင်သည်</string>
+    <string name="storage_quick_cleanup">အမြန်ရှင်းလင်းရန်</string>
+    <string name="storage_emergency_cleanup">အရေးပေါ်ရှင်းလင်းရန်</string>
+    <string name="storage_view_details">အသေးစိတ်ကြည့်ရန်</string>
+    <string name="storage_status_normal">ပုံမှန်</string>
+    <string name="storage_status_warning">သတိပေးချက်</string>
+    <string name="storage_status_critical">အရေးကြီး</string>
+    <string name="storage_internal">အတွင်းပိုင်း သိုလှောင်မှု</string>
+    <string name="storage_external">အပြင်ပိုင်း သိုလှောင်မှု</string>
+    <string name="storage_system">စနစ် သိုလှောင်မှု</string>
+
+
+
     <string name="dashboard_delete_all_message">ကိရိယာအားလုံးရှိ ရလဒ်များကို ဖျက်မလား?</string>
     <string name="dashboard_settings_category">ဒက်ရှ်ဘုတ်</string>
     <string name="dashboard_motd_title">တီထွင်သူမှ သတင်းစကား</string>

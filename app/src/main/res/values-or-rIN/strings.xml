@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">ବ୍ୟାକଅପ୍ ଏବଂ ପୁନସ୍ଥାପନ</string>
+    <string name="backup_create_title">ବ୍ୟାକଅପ୍ ସୃଷ୍ଟି କରନ୍ତୁ</string>
+    <string name="backup_create_summary">ସମସ୍ତ ସେଟିଂସ୍ ଏକ ଫାଇଲରେ ସଞ୍ଚୟ କରନ୍ତୁ</string>
+    <string name="backup_restore_title">ବ୍ୟାକଅପ୍ ରୁ ପୁନସ୍ଥାପନ କରନ୍ତୁ</string>
+    <string name="backup_restore_summary">ବ୍ୟାକଅପ୍ ଫାଇଲରୁ ସେଟିଂସ୍ ଲୋଡ୍ କରନ୍ତୁ</string>
+    <string name="backup_success">ବ୍ୟାକଅପ୍ ସଫଳତାର ସହିତ ସୃଷ୍ଟି ହେଲା</string>
+    <string name="backup_failed">ବ୍ୟାକଅପ୍ ବିଫଳ ହେଲା</string>
+    <string name="restore_success">ସେଟିଂସ୍ ସଫଳତାର ସହିତ ପୁନସ୍ଥାପିତ ହେଲା</string>
+    <string name="restore_failed">ପୁନସ୍ଥାପନ ବିଫଳ ହେଲା</string>
+    <string name="backup_file_not_found">କୌଣସି ବ୍ୟାକଅପ୍ ଫାଇଲ୍ ମିଳିଲା ନାହିଁ</string>
+
+    <string name="storage_analyzer_title">ସ୍ଟୋରେଜ୍ ବିଶ୍ଳେଷକ</string>
+    <string name="storage_used_format">ବ୍ୟବହୃତ: %1$s / %2$s</string>
+    <string name="storage_free_format">ମୁକ୍ତ: %s</string>
+    <string name="storage_available_format">%s%% ଉପଲବ୍ଧ</string>
+    <string name="storage_quick_cleanup">ଦ୍ରୁତ ସଫା କରିବା</string>
+    <string name="storage_emergency_cleanup">ଜରୁରୀକାଳୀନ ସଫା କରିବା</string>
+    <string name="storage_view_details">ବିବରଣୀ ଦେଖନ୍ତୁ</string>
+    <string name="storage_status_normal">ସାଧାରଣ</string>
+    <string name="storage_status_warning">ସତର୍କତା</string>
+    <string name="storage_status_critical">ଗୁରୁତର</string>
+    <string name="storage_internal">ଆଭ୍ୟନ୍ତରୀଣ ସ୍ଟୋରେଜ୍</string>
+    <string name="storage_external">ବାହ୍ୟ ସ୍ଟୋରେଜ୍</string>
+    <string name="storage_system">ସିଷ୍ଟମ୍ ସ୍ଟୋରେଜ୍</string>
+
+
     <string name="dashboard_delete_all_message">ସମସ୍ତ ଟୁଲ୍‌ର ଫଳାଫଳ ଡିଲିଟ୍ କରିବେ?</string>
     <string name="dashboard_settings_category">ଡ୍ୟାସବୋର୍ଡ</string>
     <string name="dashboard_motd_title">ବିକାଶକଙ୍କ ଠାରୁ ଏକ ସନ୍ଦେଶ</string>

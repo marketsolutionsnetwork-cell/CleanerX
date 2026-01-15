@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Saqlaw &amp; Qayta tiklew</string>
+    <string name="backup_create_title">Saqlaw jaratıw</string>
+    <string name="backup_create_summary">Ha\'mme sazlamalardı faylga saqlaw</string>
+    <string name="backup_restore_title">Saqlawdan qayta tiklew</string>
+    <string name="backup_restore_summary">Sazlamalardı saqlaw faylınan jüklew</string>
+    <string name="backup_success">Saqlaw tabıslı jaratıldı</string>
+    <string name="backup_failed">Saqlaw jaratıw sátsiz boldı</string>
+    <string name="restore_success">Sazlamalar tabıslı qayta tikleni</string>
+    <string name="restore_failed">Qayta tiklew sátsiz boldı</string>
+    <string name="backup_file_not_found">Saqlaw faylı tabılmadı</string>
+
+    <string name="storage_analyzer_title">Saqlaw orının analizatorı</string>
+    <string name="storage_used_format">Paydalanılǵan: %1$s / %2$s</string>
+    <string name="storage_free_format">Bos: %s</string>
+    <string name="storage_available_format">%s%% bar</string>
+    <string name="storage_quick_cleanup">Tez tazalaw</string>
+    <string name="storage_emergency_cleanup">Shápáli tazalaw</string>
+    <string name="storage_view_details">Tolıq ma\'lıwmat</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Eskertiw</string>
+    <string name="storage_status_critical">Kritikalıq</string>
+    <string name="storage_internal">Ishekki jazıw</string>
+    <string name="storage_external">Sırtqı jazıw</string>
+    <string name="storage_system">Sistema jazıwı</string>
+
     <string name="dashboard_delete_all_message">Nátiyjeler barlıq ásbaplardan óshirilsin be?</string>
     <string name="dashboard_settings_category">Basqarıw paneli</string>
     <string name="dashboard_motd_title">Islep shıǵıwshıdan xabar</string>

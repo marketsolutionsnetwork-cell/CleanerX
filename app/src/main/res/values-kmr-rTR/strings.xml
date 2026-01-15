@@ -1,2 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>
+    <string name="backup_category">Peyvek &amp; Vegera destpêkê</string>
+    <string name="backup_create_title">Peyvek çêke</string>
+    <string name="backup_create_summary">Hemî mîhengên di pelê de tomar ke</string>
+    <string name="backup_restore_title">Ji peyvekê vegerîne</string>
+    <string name="backup_restore_summary">Mîhengên ji pelê peyvekê bar ke</string>
+    <string name="backup_success">Peyvek bi serkeftî hate çêkirin</string>
+    <string name="backup_failed">Peyvek çêkirin têk çû</string>
+    <string name="restore_success">Mîheng bi serkeftî hatin vegerandin</string>
+    <string name="restore_failed">Vegerandin têk çû</string>
+    <string name="backup_file_not_found">Pelek peyvekê nehate dîtin</string>
+
+    <string name="storage_analyzer_title">Nirxandina embarê</string>
+    <string name="storage_used_format">Bikaranîn: %1$s / %2$s</string>
+    <string name="storage_free_format">Vala: %s</string>
+    <string name="storage_available_format">%s%% berdest</string>
+    <string name="storage_quick_cleanup">Paqijkirina bilez</string>
+    <string name="storage_emergency_cleanup">Paqijkirina bilez a acîl</string>
+    <string name="storage_view_details">Hûrgihiyan bibîne</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Hişyarî</string>
+    <string name="storage_status_critical">Krîtîk</string>
+    <string name="storage_internal">Embara navxweyî</string>
+    <string name="storage_external">Embara derveyî</string>
+    <string name="storage_system">Embara pergala</string>
+</resources>

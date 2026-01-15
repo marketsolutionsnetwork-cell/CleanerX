@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Backup &amp; Pulihkan</string>
+    <string name="backup_create_title">Buat Backup</string>
+    <string name="backup_create_summary">Simpan semua pengaturan ke file</string>
+    <string name="backup_restore_title">Pulihkan Backup</string>
+    <string name="backup_restore_summary">Muat pengaturan dari file backup</string>
+    <string name="backup_success">Backup berhasil dibuat</string>
+    <string name="backup_failed">Backup gagal</string>
+    <string name="restore_success">Pengaturan berhasil dipulihkan</string>
+    <string name="restore_failed">Pemulihan gagal</string>
+    <string name="backup_file_not_found">File backup tidak ditemukan</string>
+    <string name="storage_analyzer_title">Analisis Penyimpanan</string>
+    <string name="storage_used_format">Digunakan: %1$s / %2$s</string>
+    <string name="storage_free_format">Bebas: %s</string>
+    <string name="storage_available_format">%s%% tersedia</string>
+    <string name="storage_quick_cleanup">Pembersihan Cepat</string>
+    <string name="storage_emergency_cleanup">Pembersihan Darurat</string>
+    <string name="storage_view_details">Lihat Detail</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Peringatan</string>
+    <string name="storage_status_critical">Kritis</string>
+    <string name="storage_internal">Penyimpanan Internal</string>
+    <string name="storage_external">Penyimpanan Eksternal</string>
+    <string name="storage_system">Penyimpanan Sistem</string>
+
+
     <string name="dashboard_delete_all_message">Hapus hasil di semua alat?</string>
     <string name="dashboard_settings_category">Dasbor</string>
     <string name="dashboard_motd_title">Pesan dari pengembang</string>

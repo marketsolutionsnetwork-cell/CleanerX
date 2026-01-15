@@ -1,5 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+
+    <string name="backup_category">Còpia de seguretat &amp; Restauració</string>
+    <string name="backup_create_title">Crea còpia de seguretat</string>
+    <string name="backup_create_summary">Desa tots els ajustos en un fitxer</string>
+    <string name="backup_restore_title">Restaura des de còpia de seguretat</string>
+    <string name="backup_restore_summary">Carrega ajustos des d’un fitxer de còpia de seguretat</string>
+    <string name="backup_success">Còpia de seguretat creada amb èxit</string>
+    <string name="backup_failed">Ha fallat la còpia de seguretat</string>
+    <string name="restore_success">Ajustos restaurats amb èxit</string>
+    <string name="restore_failed">Ha fallat la restauració</string>
+    <string name="backup_file_not_found">No s’ha trobat cap fitxer de còpia de seguretat</string>
+
+    <string name="storage_analyzer_title">Analitzador d’emmagatzematge</string>
+    <string name="storage_used_format">Utilitzat: %1$s / %2$s</string>
+    <string name="storage_free_format">Lliure: %s</string>
+    <string name="storage_available_format">%s%% disponible</string>
+    <string name="storage_quick_cleanup">Neteja ràpida</string>
+    <string name="storage_emergency_cleanup">Neteja d’emergència</string>
+    <string name="storage_view_details">Mostra detalls</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Avís</string>
+    <string name="storage_status_critical">Crític</string>
+    <string name="storage_internal">Emmagatzematge intern</string>
+    <string name="storage_external">Emmagatzematge extern</string>
+    <string name="storage_system">Emmagatzematge del sistema</string>
+
+
+
     <string name="dashboard_delete_all_message">Voleu suprimir els resultats de totes les eines?</string>
     <string name="dashboard_settings_category">Tauler</string>
     <string name="dashboard_motd_title">Un missatge del desenvolupador</string>

@@ -1,2 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>
+
+    <string name="backup_category">Бекап &amp; Враќање</string>
+    <string name="backup_create_title">Креирај бекап</string>
+    <string name="backup_create_summary">Зачувај ги сите поставки во датотека</string>
+    <string name="backup_restore_title">Врати бекап</string>
+    <string name="backup_restore_summary">Вчитај поставки од бекап датотека</string>
+    <string name="backup_success">Бекапот е успешно креиран</string>
+    <string name="backup_failed">Бекапот не е успешен</string>
+    <string name="restore_success">Поставките се успешно вратени</string>
+    <string name="restore_failed">Враќањето не е успешно</string>
+    <string name="backup_file_not_found">Не е пронајдена бекап датотека</string>
+    <string name="storage_analyzer_title">Анализатор на складиште</string>
+    <string name="storage_used_format">Искористено: %1$s / %2$s</string>
+    <string name="storage_free_format">Слободно: %s</string>
+    <string name="storage_available_format">%s%% достапно</string>
+    <string name="storage_quick_cleanup">Брзо чистење</string>
+    <string name="storage_emergency_cleanup">Итно чистење</string>
+    <string name="storage_view_details">Види детали</string>
+    <string name="storage_status_normal">Нормално</string>
+    <string name="storage_status_warning">Предупредување</string>
+    <string name="storage_status_critical">Критично</string>
+    <string name="storage_internal">Внатрешно складиште</string>
+    <string name="storage_external">Надворешно складиште</string>
+    <string name="storage_system">Системско складиште</string>
+
+
+</resources>

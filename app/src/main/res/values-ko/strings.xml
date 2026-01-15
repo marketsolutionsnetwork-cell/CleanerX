@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">백업 및 복원</string>
+    <string name="backup_create_title">백업 생성</string>
+    <string name="backup_create_summary">모든 설정을 파일로 저장</string>
+    <string name="backup_restore_title">백업에서 복원</string>
+    <string name="backup_restore_summary">백업 파일에서 설정 불러오기</string>
+    <string name="backup_success">백업이 성공적으로 생성되었습니다</string>
+    <string name="backup_failed">백업 실패</string>
+    <string name="restore_success">설정이 성공적으로 복원되었습니다</string>
+    <string name="restore_failed">복원 실패</string>
+    <string name="backup_file_not_found">백업 파일을 찾을 수 없습니다</string>
+
+    <string name="storage_analyzer_title">저장소 분석기</string>
+    <string name="storage_used_format">사용됨: %1$s / %2$s</string>
+    <string name="storage_free_format">여유: %s</string>
+    <string name="storage_available_format">%s%% 사용 가능</string>
+    <string name="storage_quick_cleanup">빠른 정리</string>
+    <string name="storage_emergency_cleanup">긴급 정리</string>
+    <string name="storage_view_details">자세히 보기</string>
+    <string name="storage_status_normal">정상</string>
+    <string name="storage_status_warning">경고</string>
+    <string name="storage_status_critical">위험</string>
+    <string name="storage_internal">내부 저장소</string>
+    <string name="storage_external">외부 저장소</string>
+    <string name="storage_system">시스템 저장소</string>
+
     <string name="dashboard_delete_all_message">모든 도구의 결과를 삭제할까요?</string>
     <string name="dashboard_settings_category">대시보드</string>
     <string name="dashboard_motd_title">개발자의 메시지</string>

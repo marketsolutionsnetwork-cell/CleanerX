@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">காப்பு &amp; மீட்டமைப்பு</string>
+    <string name="backup_create_title">காப்பு உருவாக்கு</string>
+    <string name="backup_create_summary">அனைத்து அமைப்புகளையும் ஒரு கோப்பில் சேமிக்கவும்</string>
+    <string name="backup_restore_title">காப்பிலிருந்து மீட்டமை</string>
+    <string name="backup_restore_summary">காப்புக் கோப்பிலிருந்து அமைப்புகளை ஏற்றவும்</string>
+    <string name="backup_success">காப்பு வெற்றிகரமாக உருவாக்கப்பட்டது</string>
+    <string name="backup_failed">காப்பு உருவாக்கம் தோல்வியடைந்தது</string>
+    <string name="restore_success">அமைப்புகள் வெற்றிகரமாக மீட்டமைக்கப்பட்டன</string>
+    <string name="restore_failed">மீட்டமைப்பு தோல்வியடைந்தது</string>
+    <string name="backup_file_not_found">காப்புக் கோப்பு கிடைக்கவில்லை</string>
+
+    <string name="storage_analyzer_title">சேமிப்பு பகுப்பாய்வி</string>
+    <string name="storage_used_format">பயன்படுத்தப்பட்டது: %1$s / %2$s</string>
+    <string name="storage_free_format">இலவசம்: %s</string>
+    <string name="storage_available_format">%s%% கிடைக்கக்கூடியது</string>
+    <string name="storage_quick_cleanup">விரைவான சுத்தம்</string>
+    <string name="storage_emergency_cleanup">அவசர சுத்தம்</string>
+    <string name="storage_view_details">விவரங்களைக் காண்க</string>
+    <string name="storage_status_normal">இயல்பு</string>
+    <string name="storage_status_warning">எச்சரிக்கை</string>
+    <string name="storage_status_critical">முக்கியமான</string>
+    <string name="storage_internal">உள் சேமிப்பு</string>
+    <string name="storage_external">வெளி சேமிப்பு</string>
+    <string name="storage_system">கணினி சேமிப்பு</string>
+
+
     <string name="dashboard_delete_all_message">அனைத்து கருவிகளிலும் முடிவுகளை நீக்கவா?</string>
     <string name="dashboard_settings_category">டாஷ்போர்டு</string>
     <string name="dashboard_motd_title">உருவாக்குநரிடமிருந்து ஒரு செய்தி</string>

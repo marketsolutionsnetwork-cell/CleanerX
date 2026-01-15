@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Isipele &amp; Buyisela</string>
+    <string name="backup_create_title">Dala Isipele</string>
+    <string name="backup_create_summary">Gcina zonke izilungiselelo kufayela</string>
+    <string name="backup_restore_title">Buyisela Isipele</string>
+    <string name="backup_restore_summary">Layisha izilungiselelo kusuka kufayela lesipele</string>
+    <string name="backup_success">Isipele sidalwe ngempumelelo</string>
+    <string name="backup_failed">Isipele asiphumelelanga</string>
+    <string name="restore_success">Izilungiselelo zibuyiselwe ngempumelelo</string>
+    <string name="restore_failed">Ukuvuselela akuzange kuphumelele</string>
+    <string name="backup_file_not_found">Ayikho ifayela lesipele elitholiwe</string>
+    <string name="storage_analyzer_title">Isihlaziyi Sokugcina</string>
+    <string name="storage_used_format">Kusetshenzisiwe: %1$s / %2$s</string>
+    <string name="storage_free_format">Kukhululekile: %s</string>
+    <string name="storage_available_format">%s%% iyatholakala</string>
+    <string name="storage_quick_cleanup">Ukuhlanzwa Okusheshayo</string>
+    <string name="storage_emergency_cleanup">Ukuhlanzwa Okuphuthumayo</string>
+    <string name="storage_view_details">Buka Imininingwane</string>
+    <string name="storage_status_normal">Okujwayelekile</string>
+    <string name="storage_status_warning">Isixwayiso</string>
+    <string name="storage_status_critical">Okubalulekile</string>
+    <string name="storage_internal">Ukugcinwa Kwangaphakathi</string>
+    <string name="storage_external">Ukugcinwa Kwangaphandle</string>
+    <string name="storage_system">Ukugcinwa Kwesistimu</string>
+
+
+
     <string name="dashboard_delete_all_message">Susa imiphumela kuwo wonke amathuluzi?</string>
     <string name="dashboard_settings_category">Ibhodi lokuphatha</string>
     <string name="dashboard_motd_title">Umlayezo ovela kumthuthukisi</string>

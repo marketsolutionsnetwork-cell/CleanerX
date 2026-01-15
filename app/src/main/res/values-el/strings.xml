@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Αντίγραφο ασφαλείας &amp; Επαναφορά</string>
+    <string name="backup_create_title">Δημιουργία Αντιγράφου</string>
+    <string name="backup_create_summary">Αποθήκευση όλων των ρυθμίσεων σε αρχείο</string>
+    <string name="backup_restore_title">Επαναφορά Αντιγράφου</string>
+    <string name="backup_restore_summary">Φόρτωση ρυθμίσεων από αρχείο αντιγράφου ασφαλείας</string>
+    <string name="backup_success">Το αντίγραφο ασφαλείας δημιουργήθηκε με επιτυχία</string>
+    <string name="backup_failed">Η δημιουργία αντιγράφου απέτυχε</string>
+    <string name="restore_success">Οι ρυθμίσεις επαναφέρθηκαν με επιτυχία</string>
+    <string name="restore_failed">Η επαναφορά απέτυχε</string>
+    <string name="backup_file_not_found">Δεν βρέθηκε αρχείο αντιγράφου ασφαλείας</string>
+    <string name="storage_analyzer_title">Αнализаτής Αποθηκευτικού Χώρου</string>
+    <string name="storage_used_format">Χρησιμοποιείται: %1$s / %2$s</string>
+    <string name="storage_free_format">Ελεύθερο: %s</string>
+    <string name="storage_available_format">%s%% διαθέσιμο</string>
+    <string name="storage_quick_cleanup">Γρήγορο Καθαρισμό</string>
+    <string name="storage_emergency_cleanup">Επείγων Καθαρισμός</string>
+    <string name="storage_view_details">Προβολή Λεπτομερειών</string>
+    <string name="storage_status_normal">Κανονική</string>
+    <string name="storage_status_warning">Προειδοποίηση</string>
+    <string name="storage_status_critical">Κρίσιμη</string>
+    <string name="storage_internal">Εσωτερικός Αποθηκευτικός Χώρος</string>
+    <string name="storage_external">Εξωτερικός Αποθηκευτικός Χώρος</string>
+    <string name="storage_system">Αποθηκευτικός Χώρος Συστήματος</string>
+
+
     <string name="dashboard_delete_all_message">Διαγραφή αποτελεσμάτων σε όλα τα εργαλεία;</string>
     <string name="dashboard_settings_category">Πίνακας εργαλείων</string>
     <string name="dashboard_motd_title">Ένα μήνυμα από τον προγραμματιστή</string>

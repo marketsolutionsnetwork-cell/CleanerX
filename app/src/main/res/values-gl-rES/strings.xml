@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Copia de seguranza &amp; Restauración</string>
+    <string name="backup_create_title">Crear copia de seguranza</string>
+    <string name="backup_create_summary">Gardar todos os axustes nun ficheiro</string>
+    <string name="backup_restore_title">Restaurar desde copia de seguranza</string>
+    <string name="backup_restore_summary">Cargar axustes desde un ficheiro de copia de seguranza</string>
+    <string name="backup_success">Copia de seguranza creada correctamente</string>
+    <string name="backup_failed">Fallou a copia de seguranza</string>
+    <string name="restore_success">Axustes restaurados correctamente</string>
+    <string name="restore_failed">Fallou a restauración</string>
+    <string name="backup_file_not_found">Non se atopou ningún ficheiro de copia de seguranza</string>
+
+    <string name="storage_analyzer_title">Analizador de almacenamento</string>
+    <string name="storage_used_format">Usado: %1$s / %2$s</string>
+    <string name="storage_free_format">Libre: %s</string>
+    <string name="storage_available_format">%s%% dispoñible</string>
+    <string name="storage_quick_cleanup">Limpeza rápida</string>
+    <string name="storage_emergency_cleanup">Limpeza de emerxencia</string>
+    <string name="storage_view_details">Ver detalles</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Aviso</string>
+    <string name="storage_status_critical">Crítico</string>
+    <string name="storage_internal">Almacenamento interno</string>
+    <string name="storage_external">Almacenamento externo</string>
+    <string name="storage_system">Almacenamento do sistema</string>
+
+
     <string name="dashboard_delete_all_message">Eliminar os resultados de todas as ferramentas?</string>
     <string name="dashboard_settings_category">Panel de control</string>
     <string name="dashboard_motd_title">Unha mensaxe do desenvolvedor</string>

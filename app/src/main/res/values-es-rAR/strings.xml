@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Copia de Seguridad y Restauración</string>
+    <string name="backup_create_title">Crear Copia de Seguridad</string>
+    <string name="backup_create_summary">Guardar toda la configuración en un archivo</string>
+    <string name="backup_restore_title">Restaurar Copia de Seguridad</string>
+    <string name="backup_restore_summary">Cargar configuración desde un archivo de respaldo</string>
+    <string name="backup_success">Copia de seguridad creada exitosamente</string>
+    <string name="backup_failed">Error al crear la copia de seguridad</string>
+    <string name="restore_success">Configuración restaurada exitosamente</string>
+    <string name="restore_failed">Error al restaurar</string>
+    <string name="backup_file_not_found">No se encontró ningún archivo de respaldo</string>
+
+    <string name="storage_analyzer_title">Analizador de Almacenamiento</string>
+    <string name="storage_used_format">Usado: %1$s / %2$s</string>
+    <string name="storage_free_format">Libre: %s</string>
+    <string name="storage_available_format">%s%% disponible</string>
+    <string name="storage_quick_cleanup">Limpieza Rápida</string>
+    <string name="storage_emergency_cleanup">Limpieza de Emergencia</string>
+    <string name="storage_view_details">Ver Detalles</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Advertencia</string>
+    <string name="storage_status_critical">Crítico</string>
+    <string name="storage_internal">Almacenamiento Interno</string>
+    <string name="storage_external">Almacenamiento Externo</string>
+    <string name="storage_system">Almacenamiento del Sistema</string>
+
+
     <string name="dashboard_delete_all_message">¿Borrar los resultados en todas las herramientas?</string>
     <string name="dashboard_settings_category">Panel de control</string>
     <string name="dashboard_motd_title">Un mensaje del desarrollador</string>

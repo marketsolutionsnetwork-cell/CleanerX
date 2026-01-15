@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">גיבוי &amp; שחזור</string>
+    <string name="backup_create_title">צור גיבוי</string>
+    <string name="backup_create_summary">שמור את כל ההגדרות לקובץ</string>
+    <string name="backup_restore_title">שחזר גיבוי</string>
+    <string name="backup_restore_summary">טען הגדרות מקובץ גיבוי</string>
+    <string name="backup_success">גיבוי נוצר בהצלחה</string>
+    <string name="backup_failed">יצירת הגיבוי נכשלה</string>
+    <string name="restore_success">הגדרות שוחזרו בהצלחה</string>
+    <string name="restore_failed">השחזור נכשל</string>
+    <string name="backup_file_not_found">לא נמצא קובץ גיבוי</string>
+    <string name="storage_analyzer_title">מנתח אחסון</string>
+    <string name="storage_used_format">בשימוש: %1$s / %2$s</string>
+    <string name="storage_free_format">פנוי: %s</string>
+    <string name="storage_available_format">%s%% פנוי</string>
+    <string name="storage_quick_cleanup">ניקוי מהיר</string>
+    <string name="storage_emergency_cleanup">ניקוי חירום</string>
+    <string name="storage_view_details">הצג פרטים</string>
+    <string name="storage_status_normal">רגיל</string>
+    <string name="storage_status_warning">אזהרה</string>
+    <string name="storage_status_critical">קריטי</string>
+    <string name="storage_internal">אחסון פנימי</string>
+    <string name="storage_external">אחסון חיצוני</string>
+    <string name="storage_system">אחסון מערכת</string>
+
+
+
     <string name="dashboard_delete_all_message">למחוק תוצאות בכל הכלים?</string>
     <string name="dashboard_settings_category">לוח בקרה</string>
     <string name="dashboard_motd_title">הודעה מהמפתח</string>

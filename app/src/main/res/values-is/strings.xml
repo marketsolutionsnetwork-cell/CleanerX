@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+
+    <string name="backup_category">Öryggisafrit &amp; Endurheimt</string>
+    <string name="backup_create_title">Búa til öryggisafrit</string>
+    <string name="backup_create_summary">Vista allar stillingar í skrá</string>
+    <string name="backup_restore_title">Endurheimta öryggisafrit</string>
+    <string name="backup_restore_summary">Hlaða stillingum úr öryggisafritsskránni</string>
+    <string name="backup_success">Öryggisafrit tókst að búa til</string>
+    <string name="backup_failed">Öryggisafrit tókst ekki</string>
+    <string name="restore_success">Stillingar endurheimtar</string>
+    <string name="restore_failed">Endurheimt tókst ekki</string>
+    <string name="backup_file_not_found">Engin öryggisafritsskrá fundin</string>
+    <string name="storage_analyzer_title">Geymslu greinir</string>
+    <string name="storage_used_format">Notað: %1$s / %2$s</string>
+    <string name="storage_free_format">Laust: %s</string>
+    <string name="storage_available_format">%s%% laust</string>
+    <string name="storage_quick_cleanup">Flýtihreinsun</string>
+    <string name="storage_emergency_cleanup">Neyðarhreinsun</string>
+    <string name="storage_view_details">Skoða nánar</string>
+    <string name="storage_status_normal">Eðlilegt</string>
+    <string name="storage_status_warning">Viðvörun</string>
+    <string name="storage_status_critical">Alvarlegt</string>
+    <string name="storage_internal">Innri geymsla</string>
+    <string name="storage_external">Ytri geymsla</string>
+    <string name="storage_system">Kerfisgeymsla</string>
+
+
     <string name="dashboard_delete_all_message">Eyða niðurstöðum í öllum tækjum?</string>
     <string name="dashboard_settings_category">Stjórnborð</string>
     <string name="dashboard_motd_title">Skilaboð frá þróunaraðila</string>

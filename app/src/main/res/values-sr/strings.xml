@@ -1,5 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">Бекап &amp; Враћање</string>
+    <string name="backup_create_title">Направи бекап</string>
+    <string name="backup_create_summary">Сачувај сва подешавања у фајл</string>
+    <string name="backup_restore_title">Врати из бекапа</string>
+    <string name="backup_restore_summary">Учитај подешавања из бекап фајла</string>
+    <string name="backup_success">Бекап је успешно направљен</string>
+    <string name="backup_failed">Прављење бекапа није успело</string>
+    <string name="restore_success">Подешавања су успешно враћена</string>
+    <string name="restore_failed">Враћање није успело</string>
+    <string name="backup_file_not_found">Бекап фајл није пронађен</string>
+
+    <string name="storage_analyzer_title">Анализатор складишта</string>
+    <string name="storage_used_format">Искоришћено: %1$s / %2$s</string>
+    <string name="storage_free_format">Слободно: %s</string>
+    <string name="storage_available_format">%s%% доступно</string>
+    <string name="storage_quick_cleanup">Брзо чишћење</string>
+    <string name="storage_emergency_cleanup">Хитно чишћење</string>
+    <string name="storage_view_details">Погледај детаље</string>
+    <string name="storage_status_normal">Нормално</string>
+    <string name="storage_status_warning">Упозорење</string>
+    <string name="storage_status_critical">Критично</string>
+    <string name="storage_internal">Интерна меморија</string>
+    <string name="storage_external">Спољна меморија</string>
+    <string name="storage_system">Системска меморија</string>
+
+
     <string name="dashboard_delete_all_message">Избрисати резултате у свим алаткама?</string>
     <string name="dashboard_settings_category">Командна табла</string>
     <string name="dashboard_motd_title">Порука од аутора</string>

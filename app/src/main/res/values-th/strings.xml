@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">สำรองข้อมูล &amp; กู้คืน</string>
+    <string name="backup_create_title">สร้างการสำรองข้อมูล</string>
+    <string name="backup_create_summary">บันทึกการตั้งค่าทั้งหมดลงในไฟล์</string>
+    <string name="backup_restore_title">กู้คืนจากการสำรองข้อมูล</string>
+    <string name="backup_restore_summary">โหลดการตั้งค่าจากไฟล์สำรองข้อมูล</string>
+    <string name="backup_success">สำรองข้อมูลสำเร็จ</string>
+    <string name="backup_failed">สำรองข้อมูลล้มเหลว</string>
+    <string name="restore_success">กู้คืนการตั้งค่าสำเร็จ</string>
+    <string name="restore_failed">กู้คืนล้มเหลว</string>
+    <string name="backup_file_not_found">ไม่พบไฟล์สำรองข้อมูล</string>
+
+    <string name="storage_analyzer_title">ตัววิเคราะห์พื้นที่จัดเก็บ</string>
+    <string name="storage_used_format">ใช้ไป: %1$s / %2$s</string>
+    <string name="storage_free_format">ว่าง: %s</string>
+    <string name="storage_available_format">%s%% พร้อมใช้งาน</string>
+    <string name="storage_quick_cleanup">ทำความสะอาดอย่างรวดเร็ว</string>
+    <string name="storage_emergency_cleanup">ทำความสะอาดฉุกเฉิน</string>
+    <string name="storage_view_details">ดูรายละเอียด</string>
+    <string name="storage_status_normal">ปกติ</string>
+    <string name="storage_status_warning">คำเตือน</string>
+    <string name="storage_status_critical">วิกฤต</string>
+    <string name="storage_internal">พื้นที่จัดเก็บภายใน</string>
+    <string name="storage_external">พื้นที่จัดเก็บภายนอก</string>
+    <string name="storage_system">พื้นที่จัดเก็บระบบ</string>
+
+
     <string name="dashboard_delete_all_message">ลบการรายงานผลทั้งหมดหรือไม่?</string>
     <string name="dashboard_settings_category">แดชบอร์ด</string>
     <string name="dashboard_motd_title">ข้อความจากผู้พัฒนา</string>

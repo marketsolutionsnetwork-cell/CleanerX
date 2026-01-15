@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <string name="backup_category">Säkerhetskopiering &amp; Återställning</string>
+    <string name="backup_create_title">Skapa säkerhetskopia</string>
+    <string name="backup_create_summary">Spara alla inställningar till en fil</string>
+    <string name="backup_restore_title">Återställ från säkerhetskopia</string>
+    <string name="backup_restore_summary">Ladda inställningar från en säkerhetskopia</string>
+    <string name="backup_success">Säkerhetskopia skapad</string>
+    <string name="backup_failed">Säkerhetskopiering misslyckades</string>
+    <string name="restore_success">Inställningar återställda</string>
+    <string name="restore_failed">Återställning misslyckades</string>
+    <string name="backup_file_not_found">Ingen säkerhetskopia hittades</string>
+
+    <string name="storage_analyzer_title">Lagringsanalysator</string>
+    <string name="storage_used_format">Använt: %1$s / %2$s</string>
+    <string name="storage_free_format">Ledigt: %s</string>
+    <string name="storage_available_format">%s%% tillgängligt</string>
+    <string name="storage_quick_cleanup">Snabbrensning</string>
+    <string name="storage_emergency_cleanup">Nödrensning</string>
+    <string name="storage_view_details">Visa detaljer</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Varning</string>
+    <string name="storage_status_critical">Kritisk</string>
+    <string name="storage_internal">Intern lagring</string>
+    <string name="storage_external">Extern lagring</string>
+    <string name="storage_system">Systemlagring</string>
+
+
     <string name="dashboard_delete_all_message">Ta bort resultat i alla verktyg?</string>
     <string name="dashboard_settings_category">Kontrollpanel</string>
     <string name="dashboard_motd_title">Ett meddelande från utvecklaren</string>

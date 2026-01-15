@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+
+    <string name="backup_category">ബാക്കപ്പ് &amp; പുനഃസ്ഥാപനം</string>
+    <string name="backup_create_title">ബാക്കപ്പ് സൃഷ്ടിക്കുക</string>
+    <string name="backup_create_summary">എല്ലാ ക്രമീകരണങ്ങളും ഒരു ഫയലിലേക്ക് സംരക്ഷിക്കുക</string>
+    <string name="backup_restore_title">ബാക്കപ്പ് പുനഃസ്ഥാപിക്കുക</string>
+    <string name="backup_restore_summary">ഒരു ബാക്കപ്പ് ഫയലിൽ നിന്ന് ക്രമീകരണങ്ങൾ ലോഡ് ചെയ്യുക</string>
+    <string name="backup_success">ബാക്കപ്പ് വിജയകരമായി സൃഷ്ടിച്ചു</string>
+    <string name="backup_failed">ബാക്കപ്പ് പരാജയപ്പെട്ടു</string>
+    <string name="restore_success">ക്രമീകരണങ്ങൾ വിജയകരമായി പുനഃസ്ഥാപിച്ചു</string>
+    <string name="restore_failed">പുനഃസ്ഥാപനം പരാജയപ്പെട്ടു</string>
+    <string name="backup_file_not_found">ബാക്കപ്പ് ഫയൽ കണ്ടെത്തിയില്ല</string>
+    <string name="storage_analyzer_title">സ്റ്റോറേജ് അനലൈസർ</string>
+    <string name="storage_used_format">ഉപയോഗിച്ചു: %1$s / %2$s</string>
+    <string name="storage_free_format">സ്വതന്ത്രം: %s</string>
+    <string name="storage_available_format">%s%% ലഭ്യമാണ്</string>
+    <string name="storage_quick_cleanup">ദ്രുത ക്ലീനപ്പ്</string>
+    <string name="storage_emergency_cleanup">അടിയന്തര ക്ലീനപ്പ്</string>
+    <string name="storage_view_details">വിശദാംശങ്ങൾ കാണുക</string>
+    <string name="storage_status_normal">സാധാരണ</string>
+    <string name="storage_status_warning">മുന്നറിയിപ്പ്</string>
+    <string name="storage_status_critical">വിമർശനാത്മകം</string>
+    <string name="storage_internal">ആന്തരിക സ്റ്റോറേജ്</string>
+    <string name="storage_external">ബാഹ്യ സ്റ്റോറേജ്</string>
+    <string name="storage_system">സിസ്റ്റം സ്റ്റോറേജ്</string>
+
+
     <string name="dashboard_delete_all_message">എല്ലാ ടൂളുകളിലെ ഫലങ്ങൾ ഇല്ലാതാക്കണോ?</string>
     <string name="dashboard_settings_category">ഡാഷ്‌ബോർഡ്</string>
     <string name="dashboard_motd_title">ഡെവലപ്പറിൽ നിന്നുള്ള സന്ദേശം</string>
