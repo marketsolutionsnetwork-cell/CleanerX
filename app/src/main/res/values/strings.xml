@@ -39,6 +39,7 @@
 
     <string name="onboarding_versus_title">Cleanerx / Cleanerx</string>
     <string name="onboarding_versus_body1">Cleanerx (aka. Cleanerx 2) is the successor to Cleanerx (aka. Cleanerx 1). A new app, optimized for modern Android.</string>
+    <string name="onboarding_versus_body5">Both versions are designed to serve users, but this version has significant improvements.</string>
     <string name="onboarding_versus_body2">It\'s predecessor\'s architecture is over 7 years old and not designed for the challenges of newer Android versions. A complete redesign was necessary to continue development.</string>
     <string name="onboarding_versus_body3">Consider switching to Cleanerx for improved results.</string>
     <string name="onboarding_versus_body4">Cleanerx 1\'s \"pro status\" is unfortunately not transferable to Cleanerx. After 12 years of free updates, a new purchase is required to sustain development (feed the developer).</string>
