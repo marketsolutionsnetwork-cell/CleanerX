@@ -55,6 +55,7 @@
     <string name="onboarding_setup_body1">Cleanerx will search all accessible data areas.</string>
     <string name="onboarding_setup_body2">What is accessible depends on your device, Android version and granted permissions.</string>
     <string name="onboarding_setup_body3">Start using Cleanerx by setting up access to areas that should be searched.</string>
+    <string name="onboarding_setup_complete_message">You\'re all set and ready to go!</string>
     <string name="onboarding_setup_continue_action">Set up access</string>
 
     <string name="settings_privacy_policy_label">Privacy policy</string>
