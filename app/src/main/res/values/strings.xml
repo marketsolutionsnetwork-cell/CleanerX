@@ -45,7 +45,7 @@
     <string name="onboarding_versus_continue_action">Continue</string>
 
     <string name="onboarding_privacy_title">Privacy</string>
-    <string name="onboarding_privacy_body1">Cleanerx has no ads and does not sell user data.</string>
+    <string name="onboarding_privacy_body1">CleanerX is an independent fork of SD Maid SE. It has no ads and does not sell user data.</string>
     <string name="onboarding_privacy_bugreport_toggle_body">Bug reports are sent when errors occur and may contain details about apps and files on your device. Reports help me fix bugs and improve the app.</string>
     <string name="onboarding_privacy_bugreport_toggle">Allow automatic bug reports</string>
     <string name="onboarding_privacy_bugreport_toggle_hint">These options can be changed in the settings.</string>
