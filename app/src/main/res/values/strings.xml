@@ -1,4 +1,65 @@
 <resources>
+
+
+
+
+
+    <string name="backup_category">Backup &amp; Restore</string>
+    <string name="backup_create_title">Create Backup</string>
+    <string name="backup_create_summary">Save all settings to a file</string>
+    <string name="backup_restore_title">Restore Backup</string>
+    <string name="backup_restore_summary">Load settings from a backup file</string>
+    <string name="backup_success">Backup created successfully</string>
+    <string name="backup_failed">Backup failed</string>
+    <string name="restore_success">Settings restored successfully</string>
+    <string name="restore_failed">Restore failed</string>
+    <string name="backup_file_not_found">No backup file found</string>
+
+
+    <!-- Storage Analyzer -->
+    <string name="storage_analyzer_title">Storage Analyzer</string>
+    <string name="storage_used_format">Used: %1$s / %2$s</string>
+    <string name="storage_free_format">Free: %s</string>
+    <string name="storage_available_format">%s%% available</string>
+    <string name="storage_quick_cleanup">Quick Cleanup</string>
+    <string name="storage_emergency_cleanup">Emergency Cleanup</string>
+    <string name="storage_view_details">View Details</string>
+    <string name="storage_status_normal">Normal</string>
+    <string name="storage_status_warning">Warning</string>
+    <string name="storage_status_critical">Critical</string>
+    <string name="storage_internal">Internal Storage</string>
+    <string name="storage_external">External Storage</string>
+    <string name="storage_system">System Storage</string>
+
+
+
+
+    <!-- Storage related strings -->
+    <string name="general_just_now">Just now</string>
+    <string name="storage_percent_default">0%</string>
+    <string name="storage_info_default">0% available</string>
+    <string name="storage_low_warning">Storage space is running low</string>
+    <string name="progress_default">0%</string>
+    <string name="status_ready">Ready to scan</string>
+    <string name="status_tap_to_scan">Tap scan to begin</string>
+
+    <!-- Stats strings -->
+    <string name="stats_space_saved">5.2 GB</string>
+    <string name="stats_space_saved_label">Space Saved</string>
+    <string name="stats_apps_cleaned">124</string>
+    <string name="stats_apps_cleaned_label">Apps Cleaned</string>
+    <string name="stats_scan_time">45s</string>
+    <string name="stats_scan_time_label">Avg Scan Time</string>
+
+    <!-- Beta version strings -->
+    <string name="beta_label">Beta</string>
+    <string name="version_beta">v?.?.?-beta?</string>
+
+    <!-- General actions -->
+    <string name="general_details_action">DETAILS</string>
+
+
+
     <string name="dashboard_delete_all_message">Delete results in all tools?</string>
     <string name="dashboard_settings_category">Dashboard</string>
     <string name="dashboard_motd_title">A message from the developer</string>

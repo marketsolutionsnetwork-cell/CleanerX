@@ -40,7 +40,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Storage Analyzer"
+                android:text="@string/storage_analyzer_title"
                 android:textColor="?colorOnSurface"
                 android:textSize="18sp"
                 android:textStyle="bold"/>
@@ -49,7 +49,7 @@
                 android:id="@+id/lastUpdated"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Just now"
+                android:text="@string/general_just_now"
                 android:textColor="?colorOnSurfaceVariant"
                 android:textSize="12sp"
                 android:layout_marginEnd="8dp"/>
@@ -59,7 +59,7 @@
                 style="@style/Widget.Material3.Button.TextButton"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Refresh"
+                android:text="@string/general_refresh_action"
                 app:icon="@drawable/ic_baseline_refresh_24"/>
         </LinearLayout>
 
@@ -78,7 +78,7 @@
                 android:orientation="vertical">
 
                 <com.google.android.material.progressindicator.LinearProgressIndicator
-                    android:id="@+id/usage_bar"
+                    android:id="@+id/storageProgress"
                     android:layout_width="match_parent"
                     android:layout_height="12dp"
                     android:layout_marginBottom="8dp"/>
@@ -94,7 +94,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="Used: 0 GB / 0 GB"
+                        android:text="@string/storage_used_format"
                         android:textColor="?colorOnSurface"
                         android:textSize="14sp"
                         android:textStyle="bold"/>
@@ -103,7 +103,7 @@
                         android:id="@+id/storagePercent"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="0%"
+                        android:text="@string/storage_percent_default"
                         android:textColor="?colorPrimary"
                         android:textSize="20sp"
                         android:textStyle="bold"/>
@@ -115,7 +115,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Free: 0 GB"
+                    android:text="@string/storage_free_format"
                     android:textColor="?colorOnSurfaceVariant"
                     android:textSize="12sp"/>
             </LinearLayout>
@@ -140,7 +140,7 @@
                     android:id="@+id/storageInfo"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="0% available"
+                    android:text="@string/storage_info_default"
                     android:textColor="?colorOnSurfaceVariant"
                     android:textSize="12sp"/>
 
@@ -153,7 +153,7 @@
                     android:background="@drawable/bg_chip_normal"
                     android:paddingHorizontal="12dp"
                     android:paddingVertical="4dp"
-                    android:text="Normal"
+                    android:text="@string/storage_status_normal"
                     android:textColor="@color/md_theme_onPrimaryContainer"
                     android:textSize="12sp"/>
             </LinearLayout>
@@ -170,7 +170,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginEnd="8dp"
-                    android:text="Clean Up"
+                    android:text="@string/storage_quick_cleanup"
                     app:icon="@drawable/ic_clean_24dp"/>
 
                 <com.google.android.material.button.MaterialButton
@@ -178,7 +178,7 @@
                     style="@style/Widget.Material3.Button.TextButton"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Details"
+                    android:text="@string/storage_view_details"
                     app:icon="@drawable/ic_baseline_info_24"/>
             </LinearLayout>
         </LinearLayout>
@@ -206,7 +206,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Storage space is running low"
+                android:text="@string/storage_low_warning"
                 android:textColor="?colorError"
                 android:textSize="14sp"
                 android:textStyle="bold"/>
@@ -216,7 +216,7 @@
                 style="@style/Widget.Material3.Button.TextButton"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="FREE UP"
+                android:text="@string/storage_emergency_cleanup"
                 android:textColor="?colorError"/>
         </LinearLayout>
     </LinearLayout>

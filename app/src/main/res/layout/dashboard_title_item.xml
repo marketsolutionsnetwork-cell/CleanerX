@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:background="@drawable/bg_gradient_header"
     android:paddingHorizontal="20dp"
-    android:paddingVertical="20dp">
-
+    android:paddingVertical="8dp">
 
     <!-- Mascot/Avatar -->
     <ImageView
@@ -25,7 +23,7 @@
     <LinearLayout
         android:id="@+id/title_container"
         android:layout_width="0dp"
-        android:layout_height="wrap_content"
+        android:layout_height="0dp"
         android:layout_marginStart="16dp"
         android:orientation="vertical"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -38,7 +36,7 @@
             style="@style/TextAppearance.Material3.HeadlineMedium"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="CleanerX"
+            android:text="@string/app_name"
             android:textColor="?colorOnSurface"
             android:textStyle="bold" />
 
@@ -48,7 +46,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
-            android:text="Smart cleaning assistant"
+            android:text="@string/slogan_message_4"
             android:textColor="?colorOnSurfaceVariant" />
     </LinearLayout>
 
@@ -86,7 +84,7 @@
                 style="@style/TextAppearance.Material3.LabelMedium"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="BETA"
+                android:text="@string/beta_label"
                 android:textColor="?colorOnTertiaryContainer"
                 android:textStyle="bold" />
         </LinearLayout>
@@ -97,7 +95,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"
-            android:text="v?.?.?-beta?"
+            android:text="@string/version_beta"
             android:textColor="?colorOnTertiaryContainer" />
     </LinearLayout>
 
@@ -124,7 +122,7 @@
                 style="@style/TextAppearance.Material3.TitleMedium"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="5.2 GB"
+                android:text="@string/stats_space_saved"
                 android:textColor="?colorPrimary"
                 android:textStyle="bold" />
 
@@ -132,7 +130,7 @@
                 style="@style/TextAppearance.Material3.BodySmall"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Space Saved"
+                android:text="@string/stats_space_saved_label"
                 android:textColor="?colorOnSurfaceVariant" />
         </LinearLayout>
 
@@ -151,7 +149,7 @@
                 style="@style/TextAppearance.Material3.TitleMedium"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="124"
+                android:text="@string/stats_apps_cleaned"
                 android:textColor="?colorSecondary"
                 android:textStyle="bold" />
 
@@ -159,7 +157,7 @@
                 style="@style/TextAppearance.Material3.BodySmall"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Apps Cleaned"
+                android:text="@string/stats_apps_cleaned_label"
                 android:textColor="?colorOnSurfaceVariant" />
         </LinearLayout>
 
@@ -177,7 +175,7 @@
                 style="@style/TextAppearance.Material3.TitleMedium"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="45s"
+                android:text="@string/stats_scan_time"
                 android:textColor="?colorTertiary"
                 android:textStyle="bold" />
 
@@ -185,10 +183,8 @@
                 style="@style/TextAppearance.Material3.BodySmall"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Avg Scan Time"
+                android:text="@string/stats_scan_time_label"
                 android:textColor="?colorOnSurfaceVariant" />
         </LinearLayout>
     </LinearLayout>
-
-
 </androidx.constraintlayout.widget.ConstraintLayout>

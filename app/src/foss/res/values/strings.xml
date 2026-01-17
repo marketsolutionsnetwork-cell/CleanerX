@@ -47,4 +47,32 @@
     <string name="storage_internal">Internal Storage</string>
     <string name="storage_external">External Storage</string>
     <string name="storage_system">System Storage</string>
+
+
+
+
+    <!-- Storage related strings -->
+    <string name="general_just_now">Just now</string>
+    <string name="storage_percent_default">0%</string>
+    <string name="storage_info_default">0% available</string>
+    <string name="storage_low_warning">Storage space is running low</string>
+    <string name="progress_default">0%</string>
+    <string name="status_ready">Ready to scan</string>
+    <string name="status_tap_to_scan">Tap scan to begin</string>
+
+    <!-- Stats strings -->
+    <string name="stats_space_saved">5.2 GB</string>
+    <string name="stats_space_saved_label">Space Saved</string>
+    <string name="stats_apps_cleaned">124</string>
+    <string name="stats_apps_cleaned_label">Apps Cleaned</string>
+    <string name="stats_scan_time">45s</string>
+    <string name="stats_scan_time_label">Avg Scan Time</string>
+
+    <!-- Beta version strings -->
+    <string name="beta_label">Beta</string>
+    <string name="version_beta">v?.?.?-beta?</string>
+
+    <!-- General actions -->
+    <string name="general_details_action">DETAILS</string>
+
 </resources>
