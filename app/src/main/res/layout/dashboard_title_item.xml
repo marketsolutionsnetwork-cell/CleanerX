@@ -3,68 +3,70 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content">
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_gradient_header"
+    android:paddingHorizontal="20dp"
+    android:paddingVertical="20dp">
 
-    <com.cleanerx.app.common.MascotView
+
+    <!-- Mascot/Avatar -->
+    <ImageView
         android:id="@+id/mascot_container"
-        android:layout_width="wrap_content"
-        android:layout_height="96dp"
-        android:contentDescription="Cleanerx mascot"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginEnd="16dp"
+        android:gravity="center"
+        android:src="@drawable/launch_screen"
         app:layout_constraintBottom_toBottomOf="@id/title_container"
-        app:layout_constraintEnd_toStartOf="@id/title_container"
-        app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="@id/title_container"
-        tools:ignore="HardcodedText" />
+        app:layout_constraintTop_toTopOf="@id/title_container" />
 
+    <!-- Title Container -->
     <LinearLayout
         android:id="@+id/title_container"
-        android:layout_width="wrap_content"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_margin="16dp"
-        android:gravity="center"
+        android:layout_marginStart="16dp"
         android:orientation="vertical"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/ribbon"
+        app:layout_constraintStart_toEndOf="@id/mascot_container"
         app:layout_constraintTop_toTopOf="parent">
 
-        <com.google.android.material.textview.MaterialTextView
+        <TextView
             android:id="@+id/title"
-            style="@style/TextAppearance.Material3.TitleLarge"
+            style="@style/TextAppearance.Material3.HeadlineMedium"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/app_name" />
+            android:text="CleanerX"
+            android:textColor="?colorOnSurface"
+            android:textStyle="bold" />
 
-        <com.google.android.material.textview.MaterialTextView
+        <TextView
             android:id="@+id/subtitle"
-            style="@style/TextAppearance.Material3.BodySmall"
+            style="@style/TextAppearance.Material3.BodyMedium"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            tools:text="@string/slogan_message_4" />
-
+            android:layout_marginTop="4dp"
+            android:text="Smart cleaning assistant"
+            android:textColor="?colorOnSurfaceVariant" />
     </LinearLayout>
 
+    <!-- Ribbon/Badge -->
     <LinearLayout
         android:id="@+id/ribbon"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
-        android:layout_marginTop="4dp"
-        android:layout_marginEnd="16dp"
-        android:background="@drawable/bg_ribbon"
-        android:backgroundTint="?colorTertiaryContainer"
+        android:background="@drawable/bg_ribbon_gradient"
         android:gravity="center"
         android:orientation="vertical"
-        android:paddingHorizontal="8dp"
-        android:paddingVertical="10dp"
-        android:visibility="gone"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="8dp"
+        android:visibility="visible"
         app:layout_constraintBottom_toBottomOf="@id/title_container"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0"
-        app:layout_constraintStart_toEndOf="@id/title_container"
-        app:layout_constraintTop_toTopOf="@id/title_container"
-        tools:visibility="visible">
+        app:layout_constraintTop_toTopOf="@id/title_container">
 
         <LinearLayout
             android:layout_width="wrap_content"
@@ -73,36 +75,119 @@
             android:orientation="horizontal">
 
             <ImageView
-                android:layout_width="12dp"
-                android:layout_height="12dp"
-                android:layout_marginEnd="2dp"
-                android:src="@drawable/ic_bug_report"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginEnd="4dp"
+                android:src="@drawable/ic_baseline_stars_24"
                 app:tint="?colorOnTertiaryContainer" />
 
-            <com.google.android.material.textview.MaterialTextView
+            <TextView
                 android:id="@+id/ribbon_primary"
                 style="@style/TextAppearance.Material3.LabelMedium"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Beta"
+                android:text="BETA"
                 android:textColor="?colorOnTertiaryContainer"
-                android:textSize="10sp"
-                android:textStyle="bold"
-                app:iconTint="?colorOnTertiaryContainer"
-                tools:ignore="HardcodedText,SpUsage" />
+                android:textStyle="bold" />
         </LinearLayout>
 
-        <com.google.android.material.textview.MaterialTextView
+        <TextView
             android:id="@+id/ribbon_secondary"
             style="@style/TextAppearance.Material3.LabelSmall"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_gravity="center"
+            android:layout_marginTop="2dp"
             android:text="v?.?.?-beta?"
-            android:textColor="?colorOnTertiaryContainer"
-            android:textSize="8dp"
-            app:iconTint="?colorOnTertiaryContainer"
-            tools:ignore="HardcodedText,SpUsage" />
+            android:textColor="?colorOnTertiaryContainer" />
+    </LinearLayout>
+
+    <!-- Stats Row -->
+    <LinearLayout
+        android:id="@+id/stats_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/title_container">
+
+        <!-- Space Saved -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/bg_rounded_surface"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                style="@style/TextAppearance.Material3.TitleMedium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5.2 GB"
+                android:textColor="?colorPrimary"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/TextAppearance.Material3.BodySmall"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Space Saved"
+                android:textColor="?colorOnSurfaceVariant" />
+        </LinearLayout>
+
+        <!-- Apps Cleaned -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_rounded_surface"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                style="@style/TextAppearance.Material3.TitleMedium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="124"
+                android:textColor="?colorSecondary"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/TextAppearance.Material3.BodySmall"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Apps Cleaned"
+                android:textColor="?colorOnSurfaceVariant" />
+        </LinearLayout>
+
+        <!-- Scan Time -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/bg_rounded_surface"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                style="@style/TextAppearance.Material3.TitleMedium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="45s"
+                android:textColor="?colorTertiary"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/TextAppearance.Material3.BodySmall"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Avg Scan Time"
+                android:textColor="?colorOnSurfaceVariant" />
+        </LinearLayout>
     </LinearLayout>
 
 

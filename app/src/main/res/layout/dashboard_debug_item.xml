@@ -1,138 +1,246 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     style="@style/BaseCardItem"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    app:cardBackgroundColor="?attr/colorSecondaryContainer"
-    tools:ignore="HardcodedText">
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginVertical="8dp"
+    app:cardBackgroundColor="?colorSurfaceContainer"
+    app:cardElevation="2dp"
+    app:cardCornerRadius="16dp"
+    app:strokeColor="?colorOutlineVariant"
+    app:strokeWidth="1dp">
 
-    <androidx.constraintlayout.widget.ConstraintLayout
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_margin="16dp">
+        android:orientation="vertical"
+        android:padding="16dp">
 
-        <ImageView
-            android:id="@+id/icon"
-            android:layout_width="24dp"
-            android:layout_height="24dp"
-            android:src="@drawable/ic_spider_thread_onsurface"
-            app:layout_constraintBottom_toBottomOf="@id/title"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="@id/title"
-            app:tint="?colorOnSecondaryContainer" />
-
-        <com.google.android.material.textview.MaterialTextView
-            android:id="@+id/title"
-            style="@style/TextAppearance.Material3.TitleMedium"
-            android:layout_width="0dp"
+        <!-- Header Section -->
+        <LinearLayout
+            android:id="@+id/header"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            android:text="Debug mode is enabled"
-            android:textColor="?colorOnSecondaryContainer"
-            app:layout_constraintStart_toEndOf="@id/icon"
-            app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintVertical_chainStyle="packed" />
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
 
+            <ImageView
+                android:id="@+id/icon"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_bug_report_24dp"
+                app:tint="?colorPrimary"
+                android:layout_marginEnd="12dp"/>
+
+            <TextView
+                android:id="@+id/title"
+                style="@style/TextAppearance.Material3.TitleMedium"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Debug mode is enabled"
+                android:textColor="?colorOnSurface"/>
+
+            <!-- Simple TextView instead of Chip -->
+            <TextView
+                android:id="@+id/debug_chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_primary"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="4dp"
+                android:text="DEBUG"
+                android:textColor="@color/md_theme_onPrimaryContainer"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <!-- Debug Options Section -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/title">
+            android:orientation="vertical">
 
-            <com.google.android.material.materialswitch.MaterialSwitch
-                android:id="@+id/trace_enabled"
-                style="@style/Widget.Material3.CompoundButton.MaterialSwitch"
+            <!-- Trace Mode Switch -->
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Enable trace mode"
-                android:textColor="?colorOnSecondaryContainer" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingVertical="8dp">
 
-            <com.google.android.material.materialswitch.MaterialSwitch
-                android:id="@+id/dryrun_enabled"
-                style="@style/Widget.Material3.CompoundButton.MaterialSwitch"
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Enable trace mode"
+                    android:textColor="?colorOnSurfaceVariant"
+                    style="@style/TextAppearance.Material3.BodyMedium"/>
+
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/trace_enabled"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <!-- Dry-run Mode Switch -->
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Dry-run mode (disable deletion)"
-                android:textColor="?colorOnSecondaryContainer" />
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingVertical="8dp">
 
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/areas_reload_action"
-                style="@style/Widget.Material3.Button.OutlinedButton"
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Dry-run mode (disable deletion)"
+                    android:textColor="?colorOnSurfaceVariant"
+                    style="@style/TextAppearance.Material3.BodyMedium"/>
+
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/dryrun_enabled"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <!-- Action Buttons Grid -->
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:text="Reload data areas"
-                android:textColor="?colorOnSecondaryContainer" />
+                android:layout_marginTop="16dp"
+                android:orientation="vertical"
+                android:background="@drawable/bg_rounded_surface"
+                android:padding="8dp">
 
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/pkgs_reload_action"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Reload apps"
-                android:textColor="?colorOnSecondaryContainer" />
+                <!-- Row 1 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
 
-            <com.google.android.material.textview.MaterialTextView
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/areas_reload_action"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="4dp"
+                        android:text="Reload data areas"
+                        app:icon="@drawable/ic_baseline_refresh_24"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/pkgs_reload_action"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="4dp"
+                        android:text="Reload apps"
+                        app:icon="@drawable/ic_baseline_apps_24"/>
+                </LinearLayout>
+
+                <!-- Row 2 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/root_test_action"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="4dp"
+                        android:text="Test root"
+                        app:icon="@drawable/ic_baseline_admin_panel_settings_24"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/shizuku_test_action"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="4dp"
+                        android:text="Test Shizuku"
+                        app:icon="@drawable/ic_baseline_security_24"/>
+                </LinearLayout>
+
+                <!-- Row 3 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/test_action"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Run tests"
+                        app:icon="@drawable/ic_baseline_play_arrow_24"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Status Indicators -->
+            <TextView
                 android:id="@+id/root_test_state"
-                style="@style/TextAppearance.Material3.BodyMedium"
+                style="@style/TextAppearance.Material3.BodySmall"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_margin="8dp"
-                android:textColor="?colorOnSecondaryContainer"
-                tools:text="Root test: Consent=true, Magisk=true, Service=LoremIpsum" />
+                android:layout_marginTop="16dp"
+                android:padding="12dp"
+                android:background="@drawable/bg_rounded_surface"
+                android:textColor="?colorOnSurfaceVariant"
+                tools:text="Root test: Consent=true, Magisk=true, Service=LoremIpsum"/>
 
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/root_test_action"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Test root"
-                android:textColor="?colorOnSecondaryContainer" />
-
-            <com.google.android.material.textview.MaterialTextView
+            <TextView
                 android:id="@+id/shizuku_test_state"
-                style="@style/TextAppearance.Material3.BodyMedium"
+                style="@style/TextAppearance.Material3.BodySmall"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_margin="8dp"
-                android:textColor="?colorOnSecondaryContainer"
-                tools:text="Shizuku test: Consent=true, Magisk=true, Service=LoremIpsum" />
+                android:padding="12dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_rounded_surface"
+                android:textColor="?colorOnSurfaceVariant"
+                tools:text="Shizuku test: Consent=true, Magisk=true, Service=LoremIpsum"/>
 
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/shizuku_test_action"
-                style="@style/Widget.Material3.Button.OutlinedButton"
+            <!-- Bottom Actions -->
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Test Shizuku"
-                android:textColor="?colorOnSecondaryContainer" />
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp">
 
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/test_action"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Run tests" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/logview_action"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="View log"
+                    app:icon="@drawable/ic_baseline_description_24"/>
 
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/logview_action"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="View log" />
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/acs_debug_action"
-                style="@style/Widget.Material3.Button.OutlinedButton"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Start ACS debug" />
-
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/acs_debug_action"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:text="Start ACS debug"
+                    app:icon="@drawable/ic_baseline_bug_report_24"/>
+            </LinearLayout>
         </LinearLayout>
-
-
-    </androidx.constraintlayout.widget.ConstraintLayout>
-
+    </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

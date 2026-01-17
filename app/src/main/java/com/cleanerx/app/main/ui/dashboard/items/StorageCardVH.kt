@@ -24,29 +24,27 @@ class StorageCardVH(parent: ViewGroup) :
         payloads: List<Any>
     ) -> Unit = binding { item ->
         // Update UI elements
-        updateProgressBar(item)
         updateTextViews(item)
         setClickListeners(item)
         updateUIState(item)
+        updateStorageVisual(item)
     }
 
-    private fun DashboardStorageItemBinding.updateProgressBar(item: Item) {
-        storageProgress.apply {
-            progress = item.percentUsed
+    private fun DashboardStorageItemBinding.updateStorageVisual(item: Item) {
+        // Instead of using a progress bar, we'll update text colors and display
+        // based on storage status
 
-            // Color coding based on storage level
+        // Update percentage text color
+        storagePercent.setTextColor(
             when {
-                item.percentUsed >= 90 -> {
-                    setIndicatorColor(ContextCompat.getColor(context, R.color.storage_critical))
-                }
-                item.percentUsed >= 75 -> {
-                    setIndicatorColor(ContextCompat.getColor(context, R.color.storage_warning))
-                }
-                else -> {
-                    setIndicatorColor(ContextCompat.getColor(context, R.color.colorPrimary))
-                }
+                item.percentUsed >= 90 -> ContextCompat.getColor(context, R.color.storage_critical)
+                item.percentUsed >= 75 -> ContextCompat.getColor(context, R.color.storage_warning)
+                else -> ContextCompat.getColor(context, R.color.colorPrimary)
             }
-        }
+        )
+
+        // We can't show a visual bar without the usage_bar View
+        // Instead, we'll rely on text and status indicators
     }
 
     private fun DashboardStorageItemBinding.updateTextViews(item: Item) {
@@ -69,7 +67,7 @@ class StorageCardVH(parent: ViewGroup) :
             item.availablePercent
         )
 
-        // Status chip
+        // Status text view (not a Chip anymore)
         storageStatusChip.apply {
             text = when (item.status) {
                 StorageStatus.CRITICAL -> context.getString(R.string.storage_status_critical)
@@ -77,12 +75,21 @@ class StorageCardVH(parent: ViewGroup) :
                 StorageStatus.NORMAL -> context.getString(R.string.storage_status_normal)
             }
 
-            // Set chip background color
-            chipBackgroundColor = ColorStateList.valueOf(
+            // Set background color for TextView
+            backgroundTintList = ColorStateList.valueOf(
                 when (item.status) {
                     StorageStatus.CRITICAL -> ContextCompat.getColor(context, R.color.storage_critical_light)
                     StorageStatus.WARNING -> ContextCompat.getColor(context, R.color.storage_warning_light)
                     StorageStatus.NORMAL -> ContextCompat.getColor(context, R.color.storage_normal_light)
+                }
+            )
+
+            // Set text color
+            setTextColor(
+                when (item.status) {
+                    StorageStatus.CRITICAL -> ContextCompat.getColor(context, R.color.storage_critical)
+                    StorageStatus.WARNING -> ContextCompat.getColor(context, R.color.storage_warning)
+                    StorageStatus.NORMAL -> ContextCompat.getColor(context, R.color.colorPrimary)
                 }
             )
         }
@@ -105,18 +112,31 @@ class StorageCardVH(parent: ViewGroup) :
         // Quick action buttons
         cleanupButton.setOnClickListener { item.onQuickCleanup() }
         detailsButton.setOnClickListener { item.onViewDetails() }
+
+        // Quick cleanup button in warning section (if exists in binding)
+        try {
+            val quickCleanupBtn = root.findViewById<com.google.android.material.button.MaterialButton>(R.id.quickCleanupBtn)
+            quickCleanupBtn?.setOnClickListener { item.onQuickCleanup() }
+        } catch (e: Exception) {
+            // Button doesn't exist in layout
+        }
     }
 
     private fun DashboardStorageItemBinding.updateUIState(item: Item) {
         // Show/hide quick actions based on storage level
-        quickActionsGroup.isVisible = item.percentUsed >= 75
+        // Note: quickActionsGroup might not exist in binding if it's gone in XML
+        try {
+            val quickActionsGroup = root.findViewById<android.view.ViewGroup>(R.id.quickActionsGroup)
+            quickActionsGroup?.isVisible = item.percentUsed >= 75
+        } catch (e: Exception) {
+            // View doesn't exist
+        }
 
-        if (item.percentUsed >= 75) {
-            cleanupButton.text = if (item.percentUsed >= 90) {
-                context.getString(R.string.storage_emergency_cleanup)
-            } else {
-                context.getString(R.string.storage_quick_cleanup)
-            }
+        // Update button text based on storage level
+        cleanupButton.text = if (item.percentUsed >= 90) {
+            context.getString(R.string.storage_emergency_cleanup)
+        } else {
+            context.getString(R.string.storage_quick_cleanup)
         }
 
         // Update last updated time
@@ -128,10 +148,28 @@ class StorageCardVH(parent: ViewGroup) :
             StorageType.EXTERNAL -> context.getString(R.string.storage_external)
             StorageType.SYSTEM -> context.getString(R.string.storage_system)
         }
+
+        // Update storage type indicator icon
+        storageTypeIndicator.setImageResource(
+            when (item.storageType) {
+                StorageType.INTERNAL -> R.drawable.ic_baseline_storage_24
+                StorageType.EXTERNAL -> R.drawable.ic_baseline_sd_card_24
+                StorageType.SYSTEM -> R.drawable.ic_baseline_system_24
+            }
+        )
+
+        // Set tint color for storage type indicator
+        storageTypeIndicator.imageTintList = ColorStateList.valueOf(
+            when (item.status) {
+                StorageStatus.CRITICAL -> ContextCompat.getColor(context, R.color.storage_critical)
+                StorageStatus.WARNING -> ContextCompat.getColor(context, R.color.storage_warning)
+                StorageStatus.NORMAL -> ContextCompat.getColor(context, R.color.colorPrimary)
+            }
+        )
     }
 
     data class Item(
-        val storageType: StorageType,  // این پارامتر اجباری است
+        val storageType: StorageType,
         val total: Long,
         val used: Long,
         val free: Long,

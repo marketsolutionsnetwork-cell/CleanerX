@@ -1,171 +1,205 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     style="@style/BaseCardItem"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content">
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginVertical="8dp"
+    app:cardBackgroundColor="?colorSurfaceContainer"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="3dp"
+    app:strokeColor="?colorOutlineVariant"
+    app:strokeWidth="1dp">
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_margin="16dp"
-        tools:layout_height="300dp">
+        android:layout_height="wrap_content"
+        android:padding="16dp">
 
-        <ImageView
-            android:id="@+id/icon"
-            android:layout_width="20dp"
-            android:layout_height="20dp"
-            app:layout_constraintBottom_toBottomOf="@id/title"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="@id/title"
-            tools:src="@drawable/ic_recycle" />
-
-        <com.google.android.material.textview.MaterialTextView
-            android:id="@+id/title"
-            style="@style/TextAppearance.Material3.TitleMedium"
+        <!-- Header with Icon and Title -->
+        <LinearLayout
+            android:id="@+id/tool_header"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            app:layout_constraintEnd_toStartOf="@id/tool_loading_indicator"
-            app:layout_constraintStart_toEndOf="@id/icon"
-            app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintVertical_chainStyle="packed"
-            tools:text="@string/appcleaner_tool_name" />
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
 
-        <com.google.android.material.textview.MaterialTextView
+            <LinearLayout
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_circle_primary"
+                android:gravity="center"
+                android:layout_marginEnd="12dp">
+
+                <ImageView
+                    android:id="@+id/icon"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_scan_24dp"
+                    app:tint="?colorOnPrimary"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/title"
+                style="@style/TextAppearance.Material3.TitleMedium"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="App Cleaner"
+                android:textColor="?colorOnSurface"/>
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/tool_loading_indicator"
+                style="@style/Widget.Material3.CircularProgressIndicator.ExtraSmall"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:indeterminate="true"
+                android:visibility="gone"
+                app:indicatorColor="?colorPrimary"/>
+        </LinearLayout>
+
+        <!-- Description -->
+        <TextView
             android:id="@+id/description"
             style="@style/TextAppearance.Material3.BodySmall"
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            app:layout_constraintBottom_toTopOf="@+id/activity_container"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/title"
-            app:layout_constraintVertical_bias="0.0"
-            app:layout_constraintVertical_chainStyle="packed"
-            tools:text="@string/appcleaner_explanation_short" />
+            android:layout_marginTop="8dp"
+            android:layout_marginStart="52dp"
+            android:text="Clean unused app data and cache"
+            android:textColor="?colorOnSurfaceVariant"
+            app:layout_constraintTop_toBottomOf="@id/tool_header"/>
 
-        <com.google.android.material.progressindicator.CircularProgressIndicator
-            android:id="@+id/tool_loading_indicator"
-            style="@style/Widget.Material3.CircularProgressIndicator.ExtraSmall"
-            android:layout_width="16dp"
-            android:layout_height="16dp"
-            android:indeterminate="true"
-            app:indicatorSize="16dp"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintTop_toTopOf="parent"
-            app:trackThickness="3dp" />
-
-        <androidx.constraintlayout.widget.ConstraintLayout
+        <!-- Progress Container -->
+        <androidx.cardview.widget.CardView
             android:id="@+id/activity_container"
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:background="@drawable/dashboard_progress_row_bg"
-            app:layout_constraintBottom_toTopOf="@id/action_container"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
+            app:cardBackgroundColor="?colorSurfaceContainerLow"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
             app:layout_constraintTop_toBottomOf="@id/description">
 
-            <com.cleanerx.app.common.progress.ProgressBarView
-                android:id="@+id/progress_bar"
-                android:layout_width="0dp"
+            <LinearLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:visibility="visible"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
+                android:orientation="vertical"
+                android:padding="16dp">
 
-            <com.google.android.material.textview.MaterialTextView
-                android:id="@+id/status_primary"
-                style="@style/TextAppearance.Material3.BodyMedium"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginHorizontal="8dp"
-                app:layout_constraintBottom_toTopOf="@id/status_secondary"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent"
-                app:layout_constraintVertical_chainStyle="packed"
-                tools:text="Scanning" />
+                <!-- Progress Bar -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
 
-            <com.google.android.material.textview.MaterialTextView
-                android:id="@+id/status_secondary"
-                style="@style/TextAppearance.Material3.BodySmall"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginHorizontal="8dp"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/status_primary"
-                tools:text="/storage/emulated/0" />
+                    <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/progress_bar"
+                        android:layout_width="0dp"
+                        android:layout_height="8dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="12dp"
+                        app:indicatorColor="?colorPrimary"
+                        app:trackColor="?colorSurfaceVariant"/>
 
-        </androidx.constraintlayout.widget.ConstraintLayout>
+                    <TextView
+                        android:id="@+id/progress_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0%"
+                        android:textColor="?colorPrimary"
+                        android:textSize="14sp"
+                        android:textStyle="bold"/>
+                </LinearLayout>
 
-        <androidx.constraintlayout.widget.ConstraintLayout
+                <!-- Status Texts -->
+                <TextView
+                    android:id="@+id/status_primary"
+                    style="@style/TextAppearance.Material3.BodyMedium"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Ready to scan"
+                    android:textColor="?colorOnSurface"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/status_secondary"
+                    style="@style/TextAppearance.Material3.BodySmall"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Tap scan to begin"
+                    android:textColor="?colorOnSurfaceVariant"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Action Buttons -->
+        <LinearLayout
             android:id="@+id/action_container"
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:paddingTop="12dp"
-            app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent">
+            android:layout_marginTop="16dp"
+            android:gravity="center_vertical"
+            app:layout_constraintTop_toBottomOf="@id/activity_container">
 
+            <!-- Details Button -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/details_action"
-                style="@style/SDMButton.Icon"
-                android:layout_width="48dp"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                app:icon="@drawable/ic_eye_24"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toStartOf="@id/delete_action"
-                app:layout_constraintHorizontal_bias="0.0"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
+                android:text="DETAILS"
+                android:textColor="?colorOnSurfaceVariant"
+                app:icon="@drawable/ic_baseline_arrow_forward_24"
+                app:iconTint="?colorOnSurfaceVariant"/>
 
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1"/>
+
+            <!-- Delete Button -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/delete_action"
-                style="@style/DashboardCardButton.Filled"
+                style="@style/Widget.Material3.Button.OutlinedButton"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginEnd="4dp"
-                android:backgroundTint="?colorError"
-                android:text="@string/general_delete_action"
-                android:textColor="?colorOnError"
-                app:icon="@drawable/ic_delete"
-                app:iconTint="?colorOnError"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toStartOf="@id/scan_action"
-                app:layout_constraintTop_toTopOf="parent" />
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:text="DELETE"
+                android:textColor="?colorError"
+                app:icon="@drawable/ic_baseline_delete_24"
+                app:iconTint="?colorError" />
 
+            <!-- Scan Button -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/scan_action"
-                style="@style/DashboardCardButton.Filled"
+                style="@style/Widget.Material3.Button"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/general_scan_action"
-                app:icon="@drawable/ic_folder_search_24"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
+                android:layout_height="40dp"
+                android:text="SCAN"
+                app:backgroundTint="?colorPrimary"
+                app:icon="@drawable/ic_baseline_search_24"
+                app:iconTint="?colorOnPrimary"/>
 
+            <!-- Cancel Button -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/cancel_action"
-                style="@style/DashboardCardButton.Outlined"
+                style="@style/Widget.Material3.Button.TextButton"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/general_cancel_action"
-                android:visibility="invisible"
-                app:icon="@drawable/ic_cancel"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
-
-        </androidx.constraintlayout.widget.ConstraintLayout>
+                android:layout_marginStart="8dp"
+                android:text="CANCEL"
+                android:visibility="gone"
+                android:textColor="?colorOnSurfaceVariant"/>
+        </LinearLayout>
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
