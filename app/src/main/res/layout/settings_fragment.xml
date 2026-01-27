@@ -1,15 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     style="@style/BaseScreen"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurfaceVariant">
+
+    <!-- Background decorative elements -->
+    <ImageView
+        android:id="@+id/bg_top_right"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/bg_circle_decoration"
+        android:alpha="0.1"
+        app:tint="?attr/colorPrimary"
+        android:layout_gravity="top|end"
+        tools:srcCompat="@drawable/ic_launcher_foreground" />
+
+    <ImageView
+        android:id="@+id/bg_bottom_left"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/bg_circle_decoration"
+        android:alpha="0.08"
+        app:tint="?attr/colorSecondary"
+        android:layout_gravity="bottom|start"
+        tools:srcCompat="@drawable/ic_launcher_foreground" />
 
     <com.google.android.material.appbar.AppBarLayout
         android:id="@+id/appbarlayout"
-        style="@style/SDMAppBar"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:background="?attr/colorSurface"
+        android:elevation="4dp"
+        app:liftOnScroll="true">
 
         <com.google.android.material.appbar.MaterialToolbar
             android:id="@+id/toolbar"
@@ -17,13 +43,19 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             app:navigationIcon="@drawable/ic_baseline_arrow_back_24"
-            app:title="@string/general_settings_title" />
+            app:title="@string/general_settings_title"
+            app:titleCentered="false"
+            android:background="?attr/colorSurface" />
+
     </com.google.android.material.appbar.AppBarLayout>
 
     <FrameLayout
         android:id="@+id/content_frame"
-        app:layout_behavior="@string/appbar_scrolling_view_behavior"
         android:layout_width="match_parent"
-        android:layout_height="match_parent" />
+        android:layout_height="match_parent"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="24dp"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

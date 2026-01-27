@@ -1,16 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     style="@style/BaseScreen"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurfaceVariant">
+
+    <!-- Background decorative elements -->
+    <ImageView
+        android:id="@+id/bg_top_right"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/bg_circle_decoration"
+        android:alpha="0.1"
+        app:tint="?attr/colorPrimary"
+        android:layout_gravity="top|end"
+        tools:srcCompat="@drawable/ic_launcher_foreground" />
+
+    <ImageView
+        android:id="@+id/bg_bottom_left"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/bg_circle_decoration"
+        android:alpha="0.08"
+        app:tint="?attr/colorSecondary"
+        android:layout_gravity="bottom|start"
+        tools:srcCompat="@drawable/ic_launcher_foreground" />
 
     <com.google.android.material.appbar.AppBarLayout
         android:id="@+id/appbarlayout"
-        style="@style/SDMAppBar"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:background="?attr/colorSurface"
+        android:elevation="4dp"
+        app:liftOnScroll="true">
 
         <com.google.android.material.appbar.MaterialToolbar
             android:id="@+id/toolbar"
@@ -18,34 +43,59 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             app:menu="@menu/menu_systemcleaner_customfilter_list"
+            app:title="@string/systemcleaner_tool_name"
             app:subtitle="@string/systemcleaner_filter_custom_label"
-            app:title="@string/systemcleaner_tool_name" />
+            app:titleCentered="false"
+            android:background="?attr/colorSurface" />
     </com.google.android.material.appbar.AppBarLayout>
 
-    <LinearLayout
+    <!-- Empty state card -->
+    <com.google.android.material.card.MaterialCardView
         android:id="@+id/empty_overlay"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:layout_margin="32dp"
         android:visibility="gone"
+        app:cardBackgroundColor="?attr/colorSurface"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="4dp"
+        app:cardUseCompatPadding="true"
         tools:visibility="visible">
 
-        <com.google.android.material.textview.MaterialTextView
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/systemcleaner_customfilter_create_hint" />
+            android:orientation="vertical"
+            android:padding="32dp"
+            android:gravity="center">
 
-    </LinearLayout>
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginBottom="16dp"
+                android:src="@drawable/filter_plus"
+                app:tint="?attr/colorOnSurfaceVariant"
+                android:alpha="0.5" />
+
+            <com.google.android.material.textview.MaterialTextView
+                style="@style/TextAppearance.Material3.BodyLarge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/systemcleaner_customfilter_create_hint"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/list"
-        style="@style/BaseRecyclerList"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:clipToPadding="false"
         android:contentDescription="SystemCleaner custom filters"
-        android:paddingVertical="8dp"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="8dp"
         android:paddingBottom="100dp"
         app:layout_behavior="@string/appbar_scrolling_view_behavior"
         tools:ignore="HardcodedText"
@@ -65,19 +115,13 @@
             android:layout_height="wrap_content"
             android:layout_margin="32dp"
             android:contentDescription="@string/systemcleaner_customfilter_create_action"
-            app:shapeAppearance="@style/Widget.Material3.FloatingActionButton.Primary"
             app:srcCompat="@drawable/filter_plus" />
-
     </FrameLayout>
 
     <com.cleanerx.app.common.progress.ProgressOverlayView
         android:id="@+id/loading_overlay"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:layout_margin="64dp"
-        android:visibility="gone"
-        app:layout_behavior=".common.ui.BelowAppBarBehavior"
-        tools:visibility="visible" />
+        android:layout_height="match_parent"
+        app:layout_behavior=".common.ui.BelowAppBarBehavior" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
