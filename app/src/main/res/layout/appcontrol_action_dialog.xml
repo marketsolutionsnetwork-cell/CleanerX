@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:minHeight="56dp"
-    android:backgroundTint="?attr/colorSurfaceContainerHighest"
-    android:orientation="vertical">
+    android:orientation="vertical"
+    android:background="?attr/colorSurface">
 
+    <!-- Header section -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:backgroundTint="?colorSurfaceVariant"
-        android:gravity="center_vertical"
-        android:orientation="vertical"
-        android:paddingVertical="8dp"
-        android:paddingStart="16dp"
-        android:paddingEnd="16dp">
+        android:background="?attr/colorSurface"
+        android:paddingTop="20dp"
+        android:paddingBottom="16dp"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp">
 
         <ImageView
             android:id="@+id/icon"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
             android:src="@drawable/ic_default_app_icon_24"
-            app:layout_constraintBottom_toBottomOf="@id/tertiary"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="@id/primary" />
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription" />
 
-        <TextView
+        <com.google.android.material.textview.MaterialTextView
             android:id="@+id/primary"
-            style="@style/TextAppearance.Material3.BodyMedium"
+            style="@style/TextAppearance.Material3.BodyLarge"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
@@ -43,13 +43,14 @@
             app:layout_constraintVertical_chainStyle="packed"
             tools:text="Cleanerx" />
 
-        <TextView
+        <com.google.android.material.textview.MaterialTextView
             android:id="@+id/secondary"
-            style="@style/TextAppearance.Material3.BodySmall"
+            style="@style/TextAppearance.Material3.BodyMedium"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
             android:ellipsize="end"
-            android:singleLine="true"
+            android:maxLines="2"
             android:textIsSelectable="true"
             app:layout_constraintBottom_toTopOf="@id/tertiary"
             app:layout_constraintEnd_toEndOf="@id/primary"
@@ -57,13 +58,15 @@
             app:layout_constraintTop_toBottomOf="@id/primary"
             tools:text="Lorem ipsum dolorum si amet" />
 
-        <TextView
+        <com.google.android.material.textview.MaterialTextView
             android:id="@+id/tertiary"
-            style="@style/TextAppearance.Material3.LabelSmall"
+            style="@style/TextAppearance.Material3.LabelMedium"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
             android:ellipsize="end"
             android:singleLine="true"
+            android:textColor="?attr/colorOnSurfaceVariant"
             app:layout_constraintBottom_toTopOf="@id/tag_container"
             app:layout_constraintEnd_toEndOf="@id/primary"
             app:layout_constraintStart_toStartOf="@id/primary"
@@ -74,41 +77,41 @@
             android:id="@+id/tag_container"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
+            android:layout_marginTop="12dp"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintStart_toStartOf="@id/primary"
             app:layout_constraintTop_toBottomOf="@id/tertiary"
-            app:layout_goneMarginBottom="8dp" />
+            app:layout_goneMarginBottom="0dp" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
+    <!-- Divider -->
     <View
         android:layout_width="match_parent"
-        android:layout_height="2dp"
-        android:background="?colorSurfaceVariant" />
+        android:layout_height="1dp"
+        android:background="?attr/colorOutline" />
 
+    <!-- Actions section -->
     <FrameLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="200dp"
+        android:paddingTop="16dp"
         android:paddingBottom="16dp">
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/recyclerview"
-            style="@style/BaseRecyclerList"
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
             android:visibility="gone"
-            app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
             tools:visibility="visible" />
 
         <com.cleanerx.app.common.progress.ProgressOverlayView
             android:id="@+id/loading_overlay"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:layout_gravity="center_vertical"
-            android:layout_marginTop="24dp" />
+            android:layout_gravity="center_vertical" />
     </FrameLayout>
+
 </LinearLayout>
