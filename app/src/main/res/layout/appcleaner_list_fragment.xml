@@ -4,35 +4,84 @@
     xmlns:tools="http://schemas.android.com/tools"
     style="@style/BaseScreen"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurfaceVariant">
 
+    <!-- Background decorative elements -->
+    <ImageView
+        android:id="@+id/bg_top_left"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/bg_circle_decoration"
+        android:alpha="0.1"
+        app:tint="?attr/colorPrimary"
+        android:layout_gravity="start|top"
+        tools:srcCompat="@drawable/ic_launcher_foreground" />
+
+    <ImageView
+        android:id="@+id/bg_bottom_right"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:src="@drawable/bg_circle_decoration"
+        android:alpha="0.08"
+        app:tint="?attr/colorSecondary"
+        android:layout_gravity="bottom|end"
+        tools:srcCompat="@drawable/ic_launcher_foreground" />
+
+    <!-- App Bar Layout with card style -->
     <com.google.android.material.appbar.AppBarLayout
         android:id="@+id/appbarlayout"
-        style="@style/SDMAppBar"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:background="@android:color/transparent"
+        app:elevation="0dp">
 
-        <com.google.android.material.appbar.MaterialToolbar
-            android:id="@+id/toolbar"
-            style="@style/SDMToolbar"
+        <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            app:subtitle="@string/general_details_label"
-            app:title="@string/appcleaner_tool_name" />
+            app:cardBackgroundColor="?attr/colorSurface"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="4dp">
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbar"
+                style="@style/SDMToolbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:subtitle="@string/general_details_label"
+                app:title="@string/appcleaner_tool_name" />
+
+        </com.google.android.material.card.MaterialCardView>
+
     </com.google.android.material.appbar.AppBarLayout>
 
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/list"
-        style="@style/BaseRecyclerList"
+    <!-- RecyclerView inside a card -->
+    <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:clipToPadding="false"
-        android:contentDescription="App junk results"
-        android:paddingVertical="8dp"
-        app:layout_behavior="@string/appbar_scrolling_view_behavior"
-        tools:ignore="HardcodedText"
-        tools:listitem="@layout/appcleaner_list_item" />
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        app:cardBackgroundColor="?attr/colorSurface"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="2dp"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
 
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/list"
+            style="@style/BaseRecyclerList"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:contentDescription="App junk results"
+            android:paddingVertical="8dp"
+            tools:ignore="HardcodedText"
+            tools:listitem="@layout/appcleaner_list_item" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Loading Overlay -->
     <com.cleanerx.app.common.progress.ProgressOverlayView
         android:id="@+id/loading_overlay"
         android:layout_width="match_parent"
