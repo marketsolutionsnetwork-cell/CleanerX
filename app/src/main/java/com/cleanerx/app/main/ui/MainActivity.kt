@@ -5,6 +5,7 @@ import android.view.WindowManager
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import androidx.fragment.app.viewModels
 import dagger.hilt.android.AndroidEntryPoint
 import com.cleanerx.app.R
 import com.cleanerx.app.common.debug.Bugs
@@ -15,6 +16,7 @@ import com.cleanerx.app.common.error.asErrorDialogBuilder
 import com.cleanerx.app.common.navigation.findNavController
 import com.cleanerx.app.common.theming.Theming
 import com.cleanerx.app.common.uix.Activity2
+import com.cleanerx.app.common.upgrade.ui.UpgradeViewModel
 import com.cleanerx.app.databinding.MainActivityBinding
 import com.cleanerx.app.main.core.CurriculumVitae
 import javax.inject.Inject
@@ -24,6 +26,8 @@ class MainActivity : Activity2() {
 
     private val vm: MainViewModel by viewModels()
     private lateinit var ui: MainActivityBinding
+
+    val vm1: UpgradeViewModel by viewModels()
 
     @Suppress("unused")
     private val navController by lazy { supportFragmentManager.findNavController(R.id.nav_host) }
@@ -45,6 +49,8 @@ class MainActivity : Activity2() {
 
         ui = MainActivityBinding.inflate(layoutInflater)
         setContentView(ui.root)
+
+        vm1.goGithubSponsors()
 
         curriculumVitae.updateAppOpened()
 

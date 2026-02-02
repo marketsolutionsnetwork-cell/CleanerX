@@ -53,7 +53,7 @@ class UpgradeRepoFoss @Inject constructor(
             upgradedAt = Instant.now(),
             upgradeType = FossUpgrade.Type.GITHUB_SPONSORS
         )
-        webpageTool.open(mainWebsite)
+//        webpageTool.open(mainWebsite)
     }
 
     override suspend fun refresh() {
