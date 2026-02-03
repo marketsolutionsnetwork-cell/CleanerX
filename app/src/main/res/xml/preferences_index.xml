@@ -71,37 +71,6 @@
     <PreferenceCategory android:title="@string/settings_category_other_label">
 
         <Preference
-            android:icon="@drawable/ic_baseline_stars_24"
-            android:key="core.sponsor.development"
-            app:isPreferenceVisible="false"
-            app:singleLineTitle="false"
-            app:summary="@string/settings_sponsor_development_summary"
-            app:title="@string/settings_sponsor_development_title"
-            tools:isPreferenceVisible="true" />
-
-        <Preference
-            android:icon="@drawable/ic_baseline_contact_support_24"
-            app:fragment="com.cleanerx.app.main.ui.settings.support.SupportFragment"
-            app:summary="@string/settings_support_description"
-            app:title="@string/settings_support_label" />
-
-        <com.cleanerx.app.common.preferences.IntentPreference
-            android:icon="@drawable/ic_changelog_onsurface"
-            android:key="core.changelog"
-            android:title="@string/changelog_label"
-            app:summary="v?.?.?">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://github.com/d4rken-org/Cleanerx/releases" />
-        </com.cleanerx.app.common.preferences.IntentPreference>
-
-        <Preference
-            android:icon="@drawable/ic_heart"
-            app:fragment="com.cleanerx.app.main.ui.settings.acks.AcknowledgementsFragment"
-            app:summary="@string/general_thank_you_label"
-            app:title="@string/settings_acknowledgements_label" />
-
-        <Preference
             android:icon="@drawable/ic_baseline_privacy_tip_24"
             android:key="core.privacy"
             app:summary="@string/settings_privacy_policy_desc"

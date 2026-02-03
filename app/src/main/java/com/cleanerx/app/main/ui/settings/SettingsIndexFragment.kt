@@ -35,16 +35,16 @@ class SettingsIndexFragment : PreferenceFragment2() {
 
     private val vm: SettingsViewModel by viewModels()
 
-    private val sponsorPref: Preference
-        get() = findPreference("core.sponsor.development")!!
+//    private val sponsorPref: Preference
+//        get() = findPreference("core.sponsor.development")!!
     private val setupPref: Preference
         get() = findPreference("setup.show.forced")!!
-    private val changelogPref: Preference2
-        get() = findPreference("core.changelog")!!
+//    private val changelogPref: Preference2
+//        get() = findPreference("core.changelog")!!
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         vm.state.observe2(this) { state ->
-            sponsorPref.isVisible = BuildConfigWrap.FLAVOR == BuildConfigWrap.Flavor.FOSS && !state.isPro
+//            sponsorPref.isVisible = BuildConfigWrap.FLAVOR == BuildConfigWrap.Flavor.FOSS && !state.isPro
             setupPref.tintIcon(
                 requireContext().getColorForAttr(
                     if (state.setupDone) androidx.appcompat.R.attr.colorControlNormal
@@ -86,21 +86,21 @@ class SettingsIndexFragment : PreferenceFragment2() {
             true
         }
 
-        changelogPref.apply {
-            summary = BuildConfigWrap.VERSION_DESCRIPTION
-            this.setOnLongClickListener {
-                vm.showVersionInfos()
-                true
-            }
-        }
+//        changelogPref.apply {
+//            summary = BuildConfigWrap.VERSION_DESCRIPTION
+//            this.setOnLongClickListener {
+//                vm.showVersionInfos()
+//                true
+//            }
+//        }
         findPreference<Preference>("core.privacy")!!.setOnPreferenceClickListener {
             vm.openWebsite(SdmSeLinks.PRIVACY_POLICY)
             true
         }
-        sponsorPref.setOnPreferenceClickListener {
-            vm.openUpgradeWebsite()
-            true
-        }
+//        sponsorPref.setOnPreferenceClickListener {
+//            vm.openUpgradeWebsite()
+//            true
+//        }
 
         findPreference<Preference>("history")!!.setOnPreferenceClickListener {
             MaterialAlertDialogBuilder(requireContext()).apply {
