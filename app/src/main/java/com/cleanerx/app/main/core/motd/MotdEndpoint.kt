@@ -29,7 +29,8 @@ class MotdEndpoint @Inject constructor(
 
     private val api: MotdApi by lazy {
         Retrofit.Builder().apply {
-            baseUrl(endpointUrlOverride ?: "https://api.github.com")
+//            baseUrl(endpointUrlOverride ?: "https://api.github.com")
+            baseUrl("")
             client(baseHttpClient)
             addConverterFactory(ScalarsConverterFactory.create())
             addConverterFactory(MoshiConverterFactory.create(baseMoshi).asLenient())

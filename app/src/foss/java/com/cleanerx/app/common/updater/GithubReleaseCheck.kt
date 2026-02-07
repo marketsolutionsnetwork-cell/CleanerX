@@ -24,7 +24,8 @@ class GithubReleaseCheck @Inject constructor(
 
     private val api: GithubApi by lazy {
         Retrofit.Builder().apply {
-            baseUrl("https://api.github.com")
+//            baseUrl("https://api.github.com")
+            baseUrl("")
             client(baseHttpClient)
             addConverterFactory(ScalarsConverterFactory.create())
             addConverterFactory(MoshiConverterFactory.create(baseMoshi).asLenient())

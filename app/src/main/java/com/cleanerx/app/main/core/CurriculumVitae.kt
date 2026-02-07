@@ -47,13 +47,13 @@ class CurriculumVitae @Inject constructor(
 
     fun updateAppLaunch() = appScope.launch {
         log(TAG, VERBOSE) { "updateAppLaunch()" }
-        updateInstalledAt()
-        updateLaunchTime()
-        updateLaunchCount()
-        if (BuildConfigWrap.BUILD_TYPE != BuildConfigWrap.BuildType.RELEASE) {
-            updateLaunchCountBeta()
-        }
-        updateVersionHistory()
+//        updateInstalledAt()
+//        updateLaunchTime()
+//        updateLaunchCount()
+//        if (BuildConfigWrap.BUILD_TYPE != BuildConfigWrap.BuildType.RELEASE) {
+//            updateLaunchCountBeta()
+//        }
+//        updateVersionHistory()
     }
 
     private suspend fun updateInstalledAt() {

@@ -28,7 +28,7 @@ class FossUpdateChecker @Inject constructor(
     override suspend fun getLatest(channel: UpdateChecker.Channel): UpdateChecker.Update? {
         log(TAG) { "getLatest($channel) checking..." }
 
-        val release: GithubApi.ReleaseInfo? = try {
+        /*val release: GithubApi.ReleaseInfo? = try {
             if (Duration.between(settings.lastReleaseCheck.value(), Instant.now()) < UPDATE_CHECK_INTERVAL) {
                 log(TAG) { "Using cached release data" }
                 when (channel) {
@@ -65,29 +65,31 @@ class FossUpdateChecker @Inject constructor(
             )
         }
 
-        return update
+        return update*/
+
+        return null
     }
 
     override suspend fun startUpdate(update: UpdateChecker.Update) {
         log(TAG, INFO) { "startUpdate($update)" }
-        update as Update
+/*        update as Update
         if (update.downloadLink != null) {
             webpageTool.open(update.downloadLink)
         } else {
             log(TAG, WARN) { "No download link available for $update" }
-        }
+        }*/
     }
 
     override suspend fun viewUpdate(update: UpdateChecker.Update) {
         log(TAG, INFO) { "viewUpdate($update)" }
-        update as Update
-        webpageTool.open(update.changelogLink)
+/*        update as Update
+        webpageTool.open(update.changelogLink)*/
     }
 
     override suspend fun dismissUpdate(update: UpdateChecker.Update) {
         log(TAG, INFO) { "dismissUpdate($update)" }
-        update as Update
-        settings.dismiss(update)
+/*        update as Update
+        settings.dismiss(update)*/
     }
 
     override suspend fun isDismissed(update: UpdateChecker.Update): Boolean {
