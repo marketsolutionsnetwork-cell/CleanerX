@@ -43,15 +43,15 @@ class DefaultExclusions @Inject constructor(
 
         private val DATA = mutableSetOf(
             DefaultExclusion(
-                "https://github.com/d4rken-org/Cleanerx/issues/618",
+                "https://github.com/marketsolutionsnetwork-cell/CleanerX/issues/618",
                 PkgExclusion("com.starfinanz.mobile.android.pushtan".toPkgId(), setOf(Exclusion.Tag.APPCLEANER)),
             ),
             DefaultExclusion(
-                "https://github.com/d4rken-org/Cleanerx/issues/618",
+                "https://github.com/marketsolutionsnetwork-cell/CleanerX/issues/618",
                 PkgExclusion("de.zollsoft.impfapp".toPkgId(), setOf(Exclusion.Tag.APPCLEANER)),
             ),
             DefaultExclusion(
-                "https://github.com/d4rken-org/Cleanerx/issues/1331",
+                "https://github.com/marketsolutionsnetwork-cell/CleanerX/issues/1331",
                 PathExclusion(LocalPath.build("data", "rootfs"), setOf(Exclusion.Tag.SYSTEMCLEANER)),
             ),
         )

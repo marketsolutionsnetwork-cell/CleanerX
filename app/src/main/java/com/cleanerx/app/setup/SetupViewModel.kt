@@ -81,7 +81,7 @@ class SetupViewModel @Inject constructor(
                                     }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://github.com/d4rken-org/Cleanerx/wiki/Setup#storage-access-framework")
+                                    webpageTool.open("https://github.com/marketsolutionsnetwork-cell/CleanerX/wiki/Setup#storage-access-framework")
                                 },
                             ).takeIf { it.state.paths.isNotEmpty() }
 
@@ -97,7 +97,7 @@ class SetupViewModel @Inject constructor(
                                     }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://github.com/d4rken-org/Cleanerx/wiki/Setup#manage-storage")
+                                    webpageTool.open("https://github.com/marketsolutionsnetwork-cell/CleanerX/wiki/Setup#manage-storage")
                                 },
                             )
 
@@ -114,7 +114,7 @@ class SetupViewModel @Inject constructor(
                                     }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://github.com/d4rken-org/Cleanerx/wiki/Setup#root-access")
+                                    webpageTool.open("https://github.com/marketsolutionsnetwork-cell/CleanerX/wiki/Setup#root-access")
                                 },
                             )
 
@@ -130,7 +130,7 @@ class SetupViewModel @Inject constructor(
                                     }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://github.com/d4rken-org/Cleanerx/wiki/Setup#usage-statistics")
+                                    webpageTool.open("https://github.com/marketsolutionsnetwork-cell/CleanerX/wiki/Setup#usage-statistics")
                                 }
                             )
 
@@ -156,13 +156,13 @@ class SetupViewModel @Inject constructor(
                                     }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://github.com/d4rken-org/Cleanerx/wiki/Setup#accessibility-service")
+                                    webpageTool.open("https://github.com/marketsolutionsnetwork-cell/CleanerX/wiki/Setup#accessibility-service")
                                 },
                                 onRestrictionsShow = {
                                     events.postValue(SetupEvents.ShowOurDetailsPage(state.liftRestrictionsIntent))
                                 },
                                 onRestrictionsHelp = {
-                                    webpageTool.open("https://github.com/d4rken-org/Cleanerx/wiki/Setup#acs-appops-restrictions")
+                                    webpageTool.open("https://github.com/marketsolutionsnetwork-cell/CleanerX/wiki/Setup#acs-appops-restrictions")
                                 },
                             )
 
@@ -178,7 +178,7 @@ class SetupViewModel @Inject constructor(
                                     }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://github.com/d4rken-org/Cleanerx/wiki/Setup#notifications")
+                                    webpageTool.open("https://github.com/marketsolutionsnetwork-cell/CleanerX/wiki/Setup#notifications")
                                 }
                             )
 
@@ -192,7 +192,7 @@ class SetupViewModel @Inject constructor(
                                     launch { shizukuSetupModule.toggleUseShizuku(it) }
                                 },
                                 onHelp = {
-                                    webpageTool.open("https://github.com/d4rken-org/Cleanerx/wiki/Setup#shizuku")
+                                    webpageTool.open("https://github.com/marketsolutionsnetwork-cell/CleanerX/wiki/Setup#shizuku")
                                 },
                                 onOpen = {
                                     state.pkg.getLaunchIntent(context)?.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)?.let {

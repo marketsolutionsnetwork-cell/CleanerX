@@ -7,7 +7,7 @@
         android:title="@string/documentation_label">
         <intent
             android:action="android.intent.action.VIEW"
-            android:data="https://github.com/d4rken-org/Cleanerx/wiki" />
+            android:data="https://github.com/marketsolutionsnetwork-cell/CleanerX/wiki" />
     </com.cleanerx.app.common.preferences.IntentPreference>
     <com.cleanerx.app.common.preferences.IntentPreference
         android:icon="@drawable/ic_github_onsurface"
@@ -15,7 +15,7 @@
         android:title="@string/issue_tracker_label">
         <intent
             android:action="android.intent.action.VIEW"
-            android:data="https://github.com/d4rken-org/Cleanerx/issues" />
+            android:data="https://github.com/marketsolutionsnetwork-cell/CleanerX/issues" />
     </com.cleanerx.app.common.preferences.IntentPreference>
     <com.cleanerx.app.common.preferences.IntentPreference
         android:icon="@drawable/ic_discord_onsurface"

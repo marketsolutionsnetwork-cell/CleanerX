@@ -3,7 +3,7 @@
 Contributions are welcome!
 There are a few ways you can contribute and a few things to consider.
 
-If you are unsure about something, come [chat on Discord](https://discord.gg/8Fjy6PTfXu) or [create a discussion](https://github.com/d4rken-org/cleanerx/discussions).
+If you are unsure about something, come [chat on Discord](https://discord.gg/8Fjy6PTfXu) or [create a discussion](https://github.com/marketsolutionsnetwork-cell/CleanerX/discussions).
 
 ### Translations
 
@@ -24,11 +24,11 @@ You can either open an issue ticket and wait for someone to add it or directly c
 
 Example issue ticket:
 
-https://github.com/d4rken-org/cleanerx/issues?q=is%3Aissue+label%3A%22c%3A+ClutterDB%22+is%3Aclosed
+https://github.com/marketsolutionsnetwork-cell/CleanerX/issues?q=is%3Aissue+label%3A%22c%3A+ClutterDB%22+is%3Aclosed
 
 Example entry in the database:
 
-https://github.com/d4rken-org/cleanerx/blob/c99805a73d4338c3a8adb809d1d6820d3c27c2b0/app/src/main/assets/clutter/db_clutter_markers.json#L12545-L12548
+https://github.com/marketsolutionsnetwork-cell/CleanerX/blob/c99805a73d4338c3a8adb809d1d6820d3c27c2b0/app/src/main/assets/clutter/db_clutter_markers.json#L12545-L12548
 
 ### Code
 

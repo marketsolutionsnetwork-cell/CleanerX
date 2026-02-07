@@ -48,7 +48,7 @@ class DataAreasFragment : Fragment3(R.layout.data_areas_fragment) {
                             setMessage(R.string.data_areas_description)
                             setNeutralButton(com.cleanerx.app.common.R.string.general_more_info_action) { _, _ ->
                                 // TODO more direct link
-                                webpageTool.open("https://github.com/d4rken-org/Cleanerx/wiki")
+                                webpageTool.open("https://github.com/marketsolutionsnetwork-cell/CleanerX/wiki")
                             }
                         }.show()
                         true

@@ -50,7 +50,7 @@ suspend fun StepContext.clickClearCache(
 
         when {
             hasApiLevel(30) && pkg.isSystemApp -> {
-                // https://github.com/d4rken-org/Cleanerx/issues/1178
+                // https://github.com/marketsolutionsnetwork-cell/CleanerX/issues/1178
                 log(tag, WARN) { "Locked system app, can't click clear cache for ${pkg.installId}" }
                 throw LockedAppCacheException("Locked system app, can't clear cache: ${pkg.installId}")
             }
