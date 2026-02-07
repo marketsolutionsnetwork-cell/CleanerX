@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- other preferences -->
+
+    <SwitchPreferenceCompat
+        android:key="pref_recycle_bin_enabled"
+        android:title="Enable Recycle Bin"
+        android:summary="Move deleted files to Trash so you can restore them within 24 hours"
+        android:defaultValue="false" />
+
+    <!-- more preferences -->
+</androidx.preference.PreferenceScreen>

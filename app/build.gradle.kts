@@ -188,6 +188,7 @@ dependencies {
     implementation(project(":app-common-io"))
     implementation(project(":app-common-pkgs"))
     implementation(project(":app-common-shell"))
+    implementation(project(":app-common-trash"))
 
     addDI()
     addCoroutines()
